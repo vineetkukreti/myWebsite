@@ -82,13 +82,22 @@ const portfolioData = {
       description: 'Created website for the Asian Physics Olympiad 2022, commissioned by the Indian government. Achieved top Google rankings.'
     }
   ],
-  education: {
-    degree: 'B.Tech (Hons.) in Computer Science Engineering',
-    institution: 'Graphic Era University, Dehradun',
-    date: 'Aug 2020 - Jun 2024',
-    grade: '8.5 CGPA',
-    specialization: 'Machine Learning & Artificial Intelligence'
-  },
+  education: [
+    {
+      degree: 'M.Tech in Artificial Intelligence & Machine Learning',
+      institution: 'BITS Pilani (Work Integrated Learning Programme)',
+      date: 'Sep 2026 - 2028',
+      grade: 'In Progress',
+      specialization: 'AI & Machine Learning'
+    },
+    {
+      degree: 'B.Tech (Hons.) in Computer Science Engineering',
+      institution: 'Graphic Era University, Dehradun',
+      date: 'Aug 2020 - Jun 2024',
+      grade: '8.5 CGPA',
+      specialization: 'Machine Learning & Artificial Intelligence'
+    }
+  ],
   achievements: [
     { text: 'Published 3 research papers in IEEE International Conferences on AI & Machine Learning', icon: 'fas fa-file-alt' },
     { text: 'Hold 3 patents in AI/ML applications developed during undergraduate research', icon: 'fas fa-lightbulb' },
@@ -1018,18 +1027,19 @@ function populateEducation() {
   const achievements = portfolioData.achievements;
 
   container.innerHTML = `
+    ${edu.map(e => `
     <div class="education-card">
       <div class="edu-icon"><i class="fas fa-graduation-cap"></i></div>
       <div class="edu-details">
-        <h3 class="edu-degree">${edu.degree}</h3>
-        <p class="edu-institution">${edu.institution}</p>
+        <h3 class="edu-degree">${e.degree}</h3>
+        <p class="edu-institution">${e.institution}</p>
         <div class="edu-meta">
-          <span class="edu-date"><i class="fas fa-calendar"></i> ${edu.date}</span>
-          <span class="edu-grade"><i class="fas fa-star"></i> ${edu.grade}</span>
+          <span class="edu-date"><i class="fas fa-calendar"></i> ${e.date}</span>
+          <span class="edu-grade"><i class="fas fa-star"></i> ${e.grade}</span>
         </div>
-        <span class="edu-specialization">${edu.specialization}</span>
+        <span class="edu-specialization">${e.specialization}</span>
       </div>
-    </div>
+    </div>`).join('')}
     <div class="achievements-grid">
       ${achievements.map(a => `
         <div class="achievement-item">
