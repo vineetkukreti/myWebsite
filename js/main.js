@@ -48,12 +48,13 @@ const portfolioData = {
       ]
     },
     {
-      title: 'Machine Learning Intern',
+      title: 'ML / AI Engineer',
       company: 'Teknocrat Services Ltd (UK)',
       date: 'Oct 2023 - Feb 2024',
-      description: 'Supported the ML team with model training and experiments, technical documentation and structuring research papers.',
+      description: 'Worked as an ML/AI engineer on model training, LLM experimentation and applied research for a UK-based team.',
       bullets: [
-        'Model training and experiments in Python and LangChain',
+        'Trained and evaluated ML models and built LLM prototypes in Python and LangChain',
+        'Wrote technical documentation and structured research write-ups for the team',
         'Became a Kaggle Notebooks Expert during this period'
       ]
     },
