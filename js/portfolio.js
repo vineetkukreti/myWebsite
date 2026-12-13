@@ -4,7 +4,6 @@
  document.querySelectorAll('a[href^="work/"]').forEach(a=>a.addEventListener('click',()=>window.gtag?.('event','project_open',{path:a.getAttribute('href')})));
  const shortcut=document.querySelector('.command-trigger kbd');
  if(shortcut)shortcut.textContent=/Mac|iPhone|iPad/.test(navigator.platform)?'⌘ K':'Ctrl K';
- const reduced=matchMedia('(prefers-reduced-motion: reduce)').matches;
  const menu=document.querySelector('#mobile-menu'),toggle=document.querySelector('#menu-toggle');
  const closeMenu=()=>{menu.hidden=true;toggle.setAttribute('aria-expanded','false');toggle.setAttribute('aria-label','Open navigation menu')};
  toggle.addEventListener('click',()=>{const open=menu.hidden;menu.hidden=!open;toggle.setAttribute('aria-expanded',String(open));toggle.setAttribute('aria-label',open?'Close navigation menu':'Open navigation menu')});
@@ -15,7 +14,7 @@
   window.gtag?.('event','video_play',{project:b.dataset.filmTitle});
   if(!/^work\/assets\/(demos|generated|showcase)\/[a-z0-9.-]+\.mp4$/.test(b.dataset.film))return;
   document.querySelector('#film-title').textContent=b.dataset.filmTitle||'Project demo';document.querySelector('#film-kind').textContent=b.dataset.filmKind||'Project demo';
-  document.querySelector('#film-note').textContent=b.dataset.filmKind==='Animated overview'?'Animated project explanation, not a live application recording.':'Existing project demonstration. Explore the full project for context.';
+  document.querySelector('#film-note').textContent=b.dataset.filmKind==='Animated overview'?'Animated project explanation, not a live application recording.':'Project video.';
   player.src=b.dataset.film;player.poster=b.dataset.poster||'';film.showModal();player.play().catch(()=>{});
  }));
  const closeFilm=()=>{player.pause();film.close()};document.querySelector('[data-close-film]').addEventListener('click',closeFilm);
@@ -28,7 +27,6 @@
  document.addEventListener('keydown',e=>{if((e.ctrlKey||e.metaKey)&&e.key.toLowerCase()==='k'){e.preventDefault();command.open?command.close():openCommand()}if(e.key==='Escape'){closeMenu();if(command.open){e.preventDefault();command.close()}else if(film.open){e.preventDefault();closeFilm()}}});
  let toastTimer;function toast(text){const el=document.querySelector('#site-toast');el.textContent=text;el.classList.add('is-visible');clearTimeout(toastTimer);toastTimer=setTimeout(()=>el.classList.remove('is-visible'),3500)}
  document.querySelector('#copy-email').addEventListener('click',async()=>{try{await navigator.clipboard.writeText('vineetkukreti34@gmail.com');toast('Email copied. Let’s make something useful.')}catch{toast('Email: vineetkukreti34@gmail.com')}});
- if('IntersectionObserver'in window&&!reduced){document.body.classList.add('js-ready');const io=new IntersectionObserver(entries=>entries.forEach(e=>{if(e.isIntersecting){e.target.classList.add('is-visible');io.unobserve(e.target)}}),{rootMargin:'0px 0px 40px 0px',threshold:.07});document.querySelectorAll('.reveal').forEach(e=>io.observe(e))}
  let visibleMs=0,lastTick=performance.now();
  const engagement=setInterval(()=>{
   const now=performance.now();
