@@ -65,10 +65,10 @@ const portfolioData = {
       description: 'Provided expert knowledge and assistance in various subject areas.'
     },
     {
-      title: 'Data Science Intern',
+      title: 'Data Scientist (Full-time)',
       company: 'Insignia Consultancy Solutions',
       date: 'Jul - Oct 2023',
-      description: 'Gained hands-on experience in data science techniques and methodologies.'
+      description: 'Full-time data science role: built data analysis and machine learning workflows in Python for client projects.'
     },
     {
       title: 'Teaching Assistant',
