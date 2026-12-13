@@ -1,0 +1,65 @@
+[
+  {
+    "area": "Generative AI",
+    "skills": "Retrieval-augmented generation (RAG), AI agents, LangChain, LangGraph, MCP, OpenAI",
+    "example": "In Pinecone RAG, users upload documents and ask questions. The application retrieves passages from the documents to ground the model’s answers.",
+    "link": "work/projects/pinecone-rag-application.html",
+    "label": "Pinecone RAG"
+  },
+  {
+    "area": "Healthcare AI",
+    "skills": "Clinical NLP, medical scribing, structured extraction, OCR, electronic medical records",
+    "example": "At Akhil Systems, I built a medical scribe that turns patient conversations into structured notes for doctors to review. It has processed more than 12,000 visits across 30 hospitals.",
+    "link": "#experience",
+    "label": "My role at Akhil Systems"
+  },
+  {
+    "area": "Machine learning",
+    "skills": "Python, PyTorch, TensorFlow, deep learning, transfer learning, computer vision",
+    "example": "My co-authors and I studied how the choice of a pretrained model affects farm insect image classification. In a separate paper, we used random forest regression to predict forest fires.",
+    "link": "#papers",
+    "label": "IEEE publications"
+  },
+  {
+    "area": "Language and speech",
+    "skills": "Neural machine translation, Hugging Face, QLoRA, speech recognition and synthesis",
+    "example": "For Kafal AI, I built a corpus of 12,890 Garhwali and Hindi sentence pairs. I fine-tune mT5, byT5 and NLLB models and test translations across dialects with native speakers.",
+    "link": "#currently",
+    "label": "Kafal AI research"
+  },
+  {
+    "area": "LLM evaluation",
+    "skills": "RAGAS, DeepEval, Langfuse, faithfulness, hallucination detection, cost monitoring",
+    "example": "I use RAGAS and DeepEval to check whether model outputs are supported by their source material. I use Langfuse to trace requests through the clinical AI platform.",
+    "link": "#experience",
+    "label": "Clinical AI platform"
+  },
+  {
+    "area": "Data engineering",
+    "skills": "ETL pipelines, PostgreSQL, Neo4j, Cypher, knowledge graphs, vector search, Pinecone",
+    "example": "I built pipelines to combine more than 100,000 biomedical records for cancer research. Researchers can ask questions in plain language and the platform translates them into Cypher queries.",
+    "link": "#healthcare-ai",
+    "label": "Healthcare AI Knowledge Platform"
+  },
+  {
+    "area": "Backend engineering",
+    "skills": "Python, FastAPI, Django, asyncio, REST APIs, Redis, microservices",
+    "example": "I built more than 60 REST endpoints for MediCareAI. The FastAPI backend supports separate workflows for patients, doctors and hospitals.",
+    "link": "work/projects/medicare.html",
+    "label": "MediCareAI"
+  },
+  {
+    "area": "Cloud and MLOps",
+    "skills": "AWS, Azure ML, Google Cloud, Docker, CI/CD, model registries",
+    "example": "At Akhil Systems, I designed a multi-tenant clinical AI platform on AWS and Azure ML. At South Guild Tech, I deployed FastAPI microservices in Docker containers.",
+    "link": "#experience",
+    "label": "Deployment experience"
+  },
+  {
+    "area": "Computer science",
+    "skills": "Data structures, algorithms, object-oriented programming, relational databases",
+    "example": "I’ve solved more than 300 problems on LeetCode and 500 on Code360. I built DSA Tracker to schedule reviews using spaced repetition and track practice over time.",
+    "link": "work/projects/dsa-tracker.html",
+    "label": "DSA Tracker"
+  }
+]

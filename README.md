@@ -31,6 +31,7 @@ node --check js/desktop.js
 ```
 
 - `data/profile.json`: preserved experience, education, patent and project source content.
+- `data/expertise.json` holds the visible skill groups, examples and links. Run `python3 scripts/build-portfolio.py` after editing it.
 - `components/desktop.html`: desktop interface markup.
 - `scripts/build-portfolio.py`: generates the homepage from the profile, component and project catalog.
 - `css/portfolio.css`: responsive editorial layout, typography and dialogs.
