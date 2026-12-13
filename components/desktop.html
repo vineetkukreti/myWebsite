@@ -1,0 +1,36 @@
+    <!-- Interactive public project desktop -->
+    <section class="desktop-section" id="desktop" aria-labelledby="desktop-heading">
+        <div class="section-header">
+            <span class="section-tag"><i class="fas fa-desktop" aria-hidden="true"></i> MY WORKSPACE</span>
+            <h2 class="section-title" id="desktop-heading">Explore my desktop.</h2>
+            <p class="section-description">Open a folder. Find a project. See what I’m building.</p>
+        </div>
+        <div class="project-desktop" id="project-desktop" aria-label="Interactive public project desktop">
+            <div class="desk-wallpaper" aria-hidden="true"><span></span><span></span><span></span></div>
+            <div class="desk-menubar"><span><b class="desk-symbol">▦</b> Vineet’s Desktop <span class="desk-public">PUBLIC PROJECTS</span></span><time id="desk-clock"></time></div>
+            <div class="desk-icons"><button class="desk-icon desk-cyan" data-desk-open="current"><svg viewBox="0 0 64 56" fill="none" aria-hidden="true"><path d="M5 13a6 6 0 0 1 6-6h15l7 7h20a6 6 0 0 1 6 6v25a6 6 0 0 1-6 6H11a6 6 0 0 1-6-6V13Z" fill="currentColor" opacity=".55"/><path d="M5 22a6 6 0 0 1 6-6h42a6 6 0 0 1 6 6l-3 23a6 6 0 0 1-6 6H14a6 6 0 0 1-6-6L5 22Z" fill="currentColor"/><path d="M12 23h39" stroke="white" stroke-opacity=".25" stroke-width="2" stroke-linecap="round"/></svg><span>Current projects</span></button><button class="desk-icon desk-blue" data-desk-open="all"><svg viewBox="0 0 64 56" fill="none" aria-hidden="true"><path d="M5 13a6 6 0 0 1 6-6h15l7 7h20a6 6 0 0 1 6 6v25a6 6 0 0 1-6 6H11a6 6 0 0 1-6-6V13Z" fill="currentColor" opacity=".55"/><path d="M5 22a6 6 0 0 1 6-6h42a6 6 0 0 1 6 6l-3 23a6 6 0 0 1-6 6H14a6 6 0 0 1-6-6L5 22Z" fill="currentColor"/><path d="M12 23h39" stroke="white" stroke-opacity=".25" stroke-width="2" stroke-linecap="round"/></svg><span>All projects</span></button><button class="desk-icon desk-purple" data-desk-open="agents"><svg viewBox="0 0 64 56" fill="none" aria-hidden="true"><path d="M5 13a6 6 0 0 1 6-6h15l7 7h20a6 6 0 0 1 6 6v25a6 6 0 0 1-6 6H11a6 6 0 0 1-6-6V13Z" fill="currentColor" opacity=".55"/><path d="M5 22a6 6 0 0 1 6-6h42a6 6 0 0 1 6 6l-3 23a6 6 0 0 1-6 6H14a6 6 0 0 1-6-6L5 22Z" fill="currentColor"/><path d="M12 23h39" stroke="white" stroke-opacity=".25" stroke-width="2" stroke-linecap="round"/></svg><span>AI & agents</span></button><button class="desk-icon desk-mint" data-desk-open="healthcare"><svg viewBox="0 0 64 56" fill="none" aria-hidden="true"><path d="M5 13a6 6 0 0 1 6-6h15l7 7h20a6 6 0 0 1 6 6v25a6 6 0 0 1-6 6H11a6 6 0 0 1-6-6V13Z" fill="currentColor" opacity=".55"/><path d="M5 22a6 6 0 0 1 6-6h42a6 6 0 0 1 6 6l-3 23a6 6 0 0 1-6 6H14a6 6 0 0 1-6-6L5 22Z" fill="currentColor"/><path d="M12 23h39" stroke="white" stroke-opacity=".25" stroke-width="2" stroke-linecap="round"/></svg><span>Healthcare</span></button><button class="desk-icon desk-amber" data-desk-open="research"><svg viewBox="0 0 64 56" fill="none" aria-hidden="true"><path d="M5 13a6 6 0 0 1 6-6h15l7 7h20a6 6 0 0 1 6 6v25a6 6 0 0 1-6 6H11a6 6 0 0 1-6-6V13Z" fill="currentColor" opacity=".55"/><path d="M5 22a6 6 0 0 1 6-6h42a6 6 0 0 1 6 6l-3 23a6 6 0 0 1-6 6H14a6 6 0 0 1-6-6L5 22Z" fill="currentColor"/><path d="M12 23h39" stroke="white" stroke-opacity=".25" stroke-width="2" stroke-linecap="round"/></svg><span>Research</span></button><button class="desk-icon desk-rose" data-desk-open="videos"><svg viewBox="0 0 64 56" fill="none" aria-hidden="true"><path d="M5 13a6 6 0 0 1 6-6h15l7 7h20a6 6 0 0 1 6 6v25a6 6 0 0 1-6 6H11a6 6 0 0 1-6-6V13Z" fill="currentColor" opacity=".55"/><path d="M5 22a6 6 0 0 1 6-6h42a6 6 0 0 1 6 6l-3 23a6 6 0 0 1-6 6H14a6 6 0 0 1-6-6L5 22Z" fill="currentColor"/><path d="M12 23h39" stroke="white" stroke-opacity=".25" stroke-width="2" stroke-linecap="round"/></svg><span>Videos & demos</span></button></div>
+            <div class="desk-welcome" aria-hidden="true"><span>MAKE YOURSELF AT HOME.</span><strong>A window into<br>what I’m building<span>.</span></strong><p>Pick a folder to explore.</p></div>
+            <section class="desk-window" id="desk-window" role="region" aria-label="Project explorer window" hidden>
+                <div class="desk-window-titlebar" id="desk-window-titlebar">
+                    <span class="desk-window-label"><span aria-hidden="true">▤</span><span id="desk-window-title">File Explorer</span></span>
+                    <div class="desk-window-controls">
+                        <button id="desk-minimize" aria-label="Minimize project window">−</button>
+                        <button id="desk-maximize" aria-label="Maximize project window" aria-pressed="false">□</button>
+                        <button id="desk-close" aria-label="Close project window">×</button>
+                    </div>
+                </div>
+                <div class="desk-window-toolbar">
+                    <button id="desk-back" aria-label="Back in project explorer" disabled>←</button>
+                    <button id="desk-home" aria-label="Open all project folders">⌂</button>
+                    <nav id="desk-breadcrumbs" aria-label="Project folder path"></nav>
+                </div>
+                <div class="desk-search-row"><span aria-hidden="true">⌕</span><input id="desk-search" type="search" aria-label="Search desktop projects" placeholder="Search this folder…"><span class="desk-search-hint">PROJECT EXPLORER</span></div>
+                <div id="desk-view" class="desk-window-view" tabindex="-1"></div>
+                <div class="desk-window-status"><span id="desk-status" role="status" aria-live="polite">Ready</span><a href="work/">Full project explorer ↗</a></div>
+            </section>
+            <div class="desk-taskbar"><span class="desk-taskbar-note">YOUR NEXT CLICK COULD BE AN IDEA.</span><div class="desk-dock" aria-label="Desktop shortcuts"><button class="desk-dock-home" id="desk-show-desktop" aria-label="Show desktop">▦</button><span></span><button data-desk-open="all" aria-label="Open Projects folder"><svg viewBox="0 0 64 56" fill="none" aria-hidden="true"><path d="M5 13a6 6 0 0 1 6-6h15l7 7h20a6 6 0 0 1 6 6v25a6 6 0 0 1-6 6H11a6 6 0 0 1-6-6V13Z" fill="currentColor" opacity=".55"/><path d="M5 22a6 6 0 0 1 6-6h42a6 6 0 0 1 6 6l-3 23a6 6 0 0 1-6 6H14a6 6 0 0 1-6-6L5 22Z" fill="currentColor"/><path d="M12 23h39" stroke="white" stroke-opacity=".25" stroke-width="2" stroke-linecap="round"/></svg></button><button data-desk-open="videos" aria-label="Open Videos folder">▷</button><button id="desk-restore" aria-label="Restore project window" hidden>▤<i></i></button><a href="work/" aria-label="Open full project explorer">↗</a></div><span class="desk-taskbar-signature">VINEET / WORKSPACE</span></div>
+        </div>
+        <p class="desktop-fallback">A playful way to explore my public work. <a href="work/">Prefer a list? Open the project explorer ↗</a></p>
+        <noscript><p class="desktop-fallback">Enable JavaScript to open desktop folders, or <a href="work/">browse all projects here</a>.</p></noscript>
+    </section>
+

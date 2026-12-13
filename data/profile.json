@@ -1,0 +1,1032 @@
+{
+  "experiences": [
+    {
+      "title": "AI/ML Engineer",
+      "company": "Akhil Systems",
+      "date": "Jul 2026 - Present",
+      "startDate": "2026-07-01",
+      "description": "Clinical GenAI for Miracle HIS & Augastam EMR, used by a HIS vendor with 600+ hospital clients.",
+      "bullets": [
+        "Built an AI medical scribe live in 30 hospitals, processing 12,000+ patient visits in 85+ languages into structured EMR sections",
+        "Shipped voice dictation, OCR extraction from prescriptions and discharge summaries, and clinical summarisation with doctor review",
+        "Designed the multi-tenant AI platform (FastAPI, MCP) on AWS and Azure ML with Langfuse observability and RAGAS/DeepEval evaluation"
+      ],
+      "current": true
+    },
+    {
+      "title": "AI/ML Engineer",
+      "company": "South Guild Tech",
+      "date": "Feb 2024 - Jul 2026",
+      "description": "IIT-alumni-founded AI startup: healthcare and enterprise AI for US and Indian clients.",
+      "bullets": [
+        "Developed NLP-to-Cypher pipeline achieving 98.8% accuracy (88/89 queries) on Neo4j knowledge graph",
+        "Designed unified ETL pipelines processing 100K+ biomedical records for cancer research",
+        "Deployed scalable microservices using FastAPI and Docker, reducing clinician research time by 60%"
+      ]
+    },
+    {
+      "title": "ML / AI Engineer (Full-time)",
+      "company": "Teknocrat Services Ltd (UK)",
+      "date": "Oct 2023 - Feb 2024",
+      "description": "Full-time ML/AI engineering role: worked on model training, LLM experimentation and applied research for a UK-based team.",
+      "bullets": [
+        "Trained and evaluated ML models and built LLM prototypes in Python and LangChain",
+        "Wrote technical documentation and structured research write-ups for the team",
+        "Became a Kaggle Notebooks Expert during this period"
+      ]
+    },
+    {
+      "title": "Subject Matter Expert",
+      "company": "Chegg Inc.",
+      "date": "Feb 2023 - Apr 2024",
+      "description": "Provided expert knowledge and assistance in various subject areas."
+    },
+    {
+      "title": "Data Scientist (Full-time)",
+      "company": "Insignia Consultancy Solutions",
+      "date": "Jul - Oct 2023",
+      "description": "Full-time data science role: built data analysis and machine learning workflows in Python for client projects."
+    },
+    {
+      "title": "Teaching Assistant",
+      "company": "Coding Ninjas",
+      "date": "Feb - Mar 2023",
+      "description": "Provided clear explanations and resolved programming doubts for 110+ students, receiving a rating of 4.67/5."
+    },
+    {
+      "title": "Web Developer",
+      "company": "APhO 2022",
+      "date": "Dec 2021 - Jun 2022",
+      "description": "Created website for the Asian Physics Olympiad 2022, commissioned by the Indian government. Achieved top Google rankings."
+    }
+  ],
+  "education": [
+    {
+      "degree": "M.Tech in Artificial Intelligence & Machine Learning",
+      "institution": "BITS Pilani (Work Integrated Learning Programme)",
+      "date": "Sep 2026 - 2028",
+      "grade": "In Progress",
+      "specialization": "AI & Machine Learning"
+    },
+    {
+      "degree": "B.Tech (Hons.) in Computer Science Engineering",
+      "institution": "Graphic Era University, Dehradun",
+      "date": "Aug 2020 - Jun 2024",
+      "grade": "8.5 CGPA",
+      "specialization": "Machine Learning & Artificial Intelligence"
+    }
+  ],
+  "achievements": [
+    {
+      "text": "Published 3 research papers in IEEE International Conferences on AI & Machine Learning",
+      "icon": "fas fa-file-alt"
+    },
+    {
+      "text": "Hold 3 patents in AI/ML applications developed during undergraduate research",
+      "icon": "fas fa-lightbulb"
+    },
+    {
+      "text": "Awarded PMSS Scholarship (Prime Minister's Scholarship Scheme) for academic excellence",
+      "icon": "fas fa-award"
+    },
+    {
+      "text": "Vice President, IEEE Student Branch at Graphic Era Hill University",
+      "icon": "fas fa-users"
+    },
+    {
+      "text": "Co-founder & Technical Head, Shikar Club — entrepreneurship & innovation community",
+      "icon": "fas fa-rocket"
+    },
+    {
+      "text": "Kaggle Notebooks Expert — published notebooks on water potability prediction (91% accuracy), MNIST deep learning, and NLP embeddings",
+      "icon": "fab fa-kaggle"
+    }
+  ],
+  "skills": [
+    {
+      "name": "Python",
+      "icon": "fab fa-python",
+      "highlight": false
+    },
+    {
+      "name": "Machine Learning",
+      "icon": "fas fa-brain",
+      "highlight": false
+    },
+    {
+      "name": "Deep Learning",
+      "icon": "fas fa-network-wired",
+      "highlight": false
+    },
+    {
+      "name": "Healthcare AI",
+      "icon": "fas fa-heartbeat",
+      "highlight": true
+    },
+    {
+      "name": "NLP & LLMs",
+      "icon": "fas fa-language",
+      "highlight": false
+    },
+    {
+      "name": "RAG",
+      "icon": "fas fa-robot",
+      "highlight": true
+    },
+    {
+      "name": "Neo4j",
+      "icon": "fas fa-project-diagram",
+      "highlight": false
+    },
+    {
+      "name": "TensorFlow",
+      "icon": "fab fa-google",
+      "highlight": false
+    },
+    {
+      "name": "PyTorch",
+      "icon": "fas fa-fire",
+      "highlight": false
+    },
+    {
+      "name": "Computer Vision",
+      "icon": "fas fa-eye",
+      "highlight": false
+    },
+    {
+      "name": "Flask / FastAPI",
+      "icon": "fas fa-flask",
+      "highlight": false
+    },
+    {
+      "name": "Docker",
+      "icon": "fab fa-docker",
+      "highlight": false
+    },
+    {
+      "name": "PostgreSQL",
+      "icon": "fas fa-database",
+      "highlight": false
+    },
+    {
+      "name": "OpenAI / Claude",
+      "icon": "fas fa-wand-magic-sparkles",
+      "highlight": true
+    },
+    {
+      "name": "Kaggle Expert",
+      "icon": "fab fa-kaggle",
+      "highlight": true
+    },
+    {
+      "name": "LeetCode 300+",
+      "icon": "fas fa-code",
+      "highlight": true
+    },
+    {
+      "name": "Code360 500+",
+      "icon": "fas fa-laptop-code",
+      "highlight": true
+    }
+  ],
+  "featuredProjects": [
+    {
+      "id": "kafal-ai",
+      "category": "Neural Machine Translation",
+      "isCurrent": true,
+      "icon": "fas fa-language",
+      "title": "कafal AI · Garhwali Neural Machine Translation Platform",
+      "tagline": "End-to-end NMT research platform fine-tuning Seq2Seq LLMs (mT5, NLLB) for low-resource Himalayan languages.",
+      "description": "Research toolkit and full-stack web platform for Garhwali (gbm) ↔ Hindi (hi) neural translation. Features fine-tuned mT5, byT5, and NLLB-600M models via QLoRA, diagnostic linguistic capability tests, Sarvam AI speech integration (STT/TTS), and native speaker human-in-the-loop review.",
+      "tags": [
+        "PyTorch",
+        "Hugging Face",
+        "FastAPI",
+        "React",
+        "Azure",
+        "Sarvam AI",
+        "mT5 / NLLB"
+      ],
+      "impact": "Live on Azure | gbm ↔ hi NMT | Zero Leakage Benchmark",
+      "liveDemoUrl": "https://kafal-ai.politesea-ecd27702.uksouth.azurecontainerapps.io/",
+      "fullDescription": [
+        "Kafal AI is an end-to-end neural machine translation research platform and production web application engineered for Garhwali (gbm, Devanagari) ↔ Hindi (hi, Devanagari) translation — preserving and digitizing endangered Himalayan linguistic heritage through state-of-the-art AI.",
+        "The platform supports multilingual sequence-to-sequence fine-tuning across mT5-small, byT5-small, and NLLB-600M architectures using parameter-efficient QLoRA. Strict evaluation pipelines enforce zero train/test leakage and evaluate performance using SacreBLEU, chrF++, length-ratio filters, and dialect challenge sets (Srinagariya vs. Salani).",
+        "Deployed as a full-stack system on Azure Container Apps with a React + TypeScript + Vite frontend and a FastAPI backend. Integrated with Sarvam AI API (Saaras STT & Bulbul TTS) for bidirectional voice translation, backed by a collaborative Human-in-the-Loop (HITL) native speaker elicitation and annotation studio."
+      ],
+      "impactMetrics": [
+        {
+          "value": "gbm ↔ hi",
+          "label": "Language Pair",
+          "icon": "fas fa-language"
+        },
+        {
+          "value": "Live",
+          "label": "Azure Deployed",
+          "icon": "fas fa-cloud"
+        },
+        {
+          "value": "3 Models",
+          "label": "mT5 / byT5 / NLLB",
+          "icon": "fas fa-brain"
+        },
+        {
+          "value": "STT & TTS",
+          "label": "Sarvam AI Speech",
+          "icon": "fas fa-microphone-alt"
+        }
+      ],
+      "techStack": [
+        {
+          "name": "PyTorch",
+          "category": "Deep Learning"
+        },
+        {
+          "name": "Hugging Face",
+          "category": "Transformers"
+        },
+        {
+          "name": "FastAPI",
+          "category": "Backend"
+        },
+        {
+          "name": "React + TS",
+          "category": "Frontend"
+        },
+        {
+          "name": "Azure Apps",
+          "category": "Cloud DevOps"
+        },
+        {
+          "name": "Sarvam AI",
+          "category": "Voice & Speech"
+        },
+        {
+          "name": "QLoRA",
+          "category": "Fine-Tuning"
+        },
+        {
+          "name": "Docker",
+          "category": "Containers"
+        }
+      ],
+      "architectureSteps": [
+        {
+          "label": "Chatak Grammar & Lexicons",
+          "icon": "fas fa-book"
+        },
+        {
+          "label": "Leakage-Free Splits",
+          "icon": "fas fa-filter"
+        },
+        {
+          "label": "Seq2Seq / QLoRA Tuning",
+          "icon": "fas fa-brain"
+        },
+        {
+          "label": "FastAPI Engine",
+          "icon": "fas fa-server"
+        },
+        {
+          "label": "Sarvam Speech AI",
+          "icon": "fas fa-microphone"
+        },
+        {
+          "label": "Interactive Web Playground",
+          "icon": "fas fa-laptop-code"
+        }
+      ],
+      "engineeringHighlights": [
+        "Currently active research & development: architected complete data curation, gold validation, and model release pipelines across versions v1 through v4",
+        "Fine-tuned multilingual Seq2Seq models (mT5-small, byT5-small, NLLB-600M) with deterministic seeds and zero train/test benchmark leakage",
+        "Integrated Sarvam AI acoustic proxy models for automated Hindi/Garhwali Speech-to-Text (Saaras) and Text-to-Speech (Bulbul)",
+        "Built full-stack web studio with React, TypeScript, and Vite featuring diagnostic capability slice testing and blind second-review adjudication",
+        "Deployed production-ready containerized microservices on Azure Container Apps with automated health probes and uvicorn workers"
+      ],
+      "seniorSignals": [
+        {
+          "label": "NLP / NMT Research",
+          "icon": "fas fa-language"
+        },
+        {
+          "label": "Deep Learning / PyTorch",
+          "icon": "fas fa-brain"
+        },
+        {
+          "label": "Full-Stack Architecture",
+          "icon": "fas fa-cubes"
+        },
+        {
+          "label": "Speech AI Integration",
+          "icon": "fas fa-microphone"
+        },
+        {
+          "label": "Production Cloud (Azure)",
+          "icon": "fas fa-cloud"
+        }
+      ]
+    },
+    {
+      "id": "healthcare-ai",
+      "category": "Healthcare AI",
+      "icon": "fas fa-heartbeat",
+      "title": "Healthcare AI Knowledge Platform",
+      "tagline": "LLM + knowledge graph system enabling clinical insights and biomedical research.",
+      "description": "End-to-end AI platform that extracts biomedical data from research databases, builds gene-pathway knowledge graphs in Neo4j, processes oncology patient records, and enables AI-powered clinical question answering with cited sources.",
+      "tags": [
+        "Neo4j",
+        "RAG",
+        "LLM",
+        "Python",
+        "FastAPI",
+        "Claude",
+        "Cohere"
+      ],
+      "impact": "98.8% accuracy (88/89) | 5× faster retrieval",
+      "fullDescription": [
+        "Built an end-to-end, clinician-validated healthcare AI platform that unifies dermatopathology retrieval, oncology data processing, and biomedical knowledge graph construction. The system was validated by clinicians and presented at a medical conference.",
+        "Engineered an NLP-to-Cypher pipeline leveraging Cohere, Claude, and OpenAI for Neo4j knowledge graph queries — achieving 98.8% accuracy (88/89) and outperforming baseline LLM-only approaches. Enabled 5× faster clinical insight retrieval, reducing clinician research time by over 60%.",
+        "Built unified ETL pipelines integrating heterogeneous biomedical databases to support gastric cancer drug-target discovery, modelling gene-protein-pathway-mutation interactions across 100K+ records. Reduced manual oncology data processing by 80% while improving biomedical data accessibility by 65%."
+      ],
+      "impactMetrics": [
+        {
+          "value": "98.8%",
+          "label": "Accuracy (88/89)",
+          "icon": "fas fa-bullseye"
+        },
+        {
+          "value": "5×",
+          "label": "Faster Retrieval",
+          "icon": "fas fa-bolt"
+        },
+        {
+          "value": "100K+",
+          "label": "Records Processed",
+          "icon": "fas fa-dna"
+        },
+        {
+          "value": "80%",
+          "label": "Less Manual Work",
+          "icon": "fas fa-clock"
+        }
+      ],
+      "techStack": [
+        {
+          "name": "Python",
+          "category": "Language"
+        },
+        {
+          "name": "Neo4j",
+          "category": "Graph DB"
+        },
+        {
+          "name": "PostgreSQL",
+          "category": "Database"
+        },
+        {
+          "name": "FastAPI",
+          "category": "Backend"
+        },
+        {
+          "name": "Claude",
+          "category": "LLM"
+        },
+        {
+          "name": "Cohere",
+          "category": "Embeddings"
+        },
+        {
+          "name": "LangChain",
+          "category": "Framework"
+        },
+        {
+          "name": "Docker",
+          "category": "DevOps"
+        }
+      ],
+      "architectureSteps": [
+        {
+          "label": "Biomedical APIs",
+          "icon": "fas fa-database"
+        },
+        {
+          "label": "Async ETL Pipeline",
+          "icon": "fas fa-cogs"
+        },
+        {
+          "label": "PostgreSQL + Neo4j",
+          "icon": "fas fa-project-diagram"
+        },
+        {
+          "label": "Knowledge Graph",
+          "icon": "fas fa-brain"
+        },
+        {
+          "label": "LLM Query Engine",
+          "icon": "fas fa-search"
+        },
+        {
+          "label": "Clinical Insights",
+          "icon": "fas fa-chart-line"
+        }
+      ],
+      "engineeringHighlights": [
+        "Engineered NLP-to-Cypher pipeline leveraging Cohere, Claude, and OpenAI — 98.8% accuracy (88/89), outperforming baseline LLM-only approaches",
+        "Enabled 5× faster clinical insight retrieval, reducing clinician research time by over 60%",
+        "Built unified ETL pipeline integrating heterogeneous biomedical databases for gastric cancer drug-target discovery across 100K+ records",
+        "Modeled end-to-end gene interaction journeys across proteins, pathways, DNA elements, mutations, and regulatory mechanisms",
+        "System validated by clinicians and presented at a medical conference; deployed as production microservice architecture"
+      ],
+      "seniorSignals": [
+        {
+          "label": "AI Engineering",
+          "icon": "fas fa-robot"
+        },
+        {
+          "label": "Data Engineering",
+          "icon": "fas fa-database"
+        },
+        {
+          "label": "Knowledge Graphs",
+          "icon": "fas fa-project-diagram"
+        },
+        {
+          "label": "Healthcare Domain",
+          "icon": "fas fa-heartbeat"
+        },
+        {
+          "label": "System Architecture",
+          "icon": "fas fa-sitemap"
+        }
+      ],
+      "demoVideo": "assets/medicare_demo.webm"
+    },
+    {
+      "id": "enterprise-rag",
+      "category": "Enterprise AI",
+      "icon": "fas fa-search",
+      "title": "Enterprise RAG Knowledge System",
+      "tagline": "Production-grade enterprise AI search platform for internal document intelligence.",
+      "description": "Multi-model RAG system that ingests enterprise documents from SharePoint, enforces permission-based access controls, and answers questions using LLMs with real-time streaming responses.",
+      "tags": [
+        "FastAPI",
+        "Vector DB",
+        "OpenAI",
+        "Reranking",
+        "SharePoint"
+      ],
+      "impact": "Hours → seconds | Permission-aware search",
+      "fullDescription": [
+        "Designed and built a production-grade enterprise search platform that transforms how organizations find and use their internal knowledge. The system ingests documents from SharePoint and other enterprise sources, maintaining permission-based access controls throughout the entire retrieval pipeline.",
+        "The platform features a multi-model LLM pipeline across 4 AI providers: documents are chunked intelligently, embedded using state-of-the-art models, stored in a vector database, and retrieved using a reranking strategy that dramatically improves relevance over basic vector search.",
+        "Reduced document retrieval time from hours to seconds. Real-time streaming responses give users immediate feedback, while permission-aware search ensures employees only access documents they are authorized to view — a critical enterprise compliance requirement."
+      ],
+      "impactMetrics": [
+        {
+          "value": "Hours→Sec",
+          "label": "Retrieval Speed",
+          "icon": "fas fa-bolt"
+        },
+        {
+          "value": "100%",
+          "label": "Permission-Aware",
+          "icon": "fas fa-shield-alt"
+        },
+        {
+          "value": "4",
+          "label": "AI Providers",
+          "icon": "fas fa-layer-group"
+        },
+        {
+          "value": "Real-time",
+          "label": "Streaming",
+          "icon": "fas fa-stream"
+        }
+      ],
+      "techStack": [
+        {
+          "name": "Python",
+          "category": "Language"
+        },
+        {
+          "name": "FastAPI",
+          "category": "Backend"
+        },
+        {
+          "name": "OpenAI",
+          "category": "LLM"
+        },
+        {
+          "name": "Cohere",
+          "category": "Reranking"
+        },
+        {
+          "name": "Pinecone",
+          "category": "Vector DB"
+        },
+        {
+          "name": "SharePoint",
+          "category": "Source"
+        },
+        {
+          "name": "Redis",
+          "category": "Cache"
+        },
+        {
+          "name": "Docker",
+          "category": "DevOps"
+        }
+      ],
+      "architectureSteps": [
+        {
+          "label": "SharePoint Docs",
+          "icon": "fas fa-file-alt"
+        },
+        {
+          "label": "Ingestion Pipeline",
+          "icon": "fas fa-download"
+        },
+        {
+          "label": "Chunking + Embed",
+          "icon": "fas fa-cut"
+        },
+        {
+          "label": "Vector DB",
+          "icon": "fas fa-database"
+        },
+        {
+          "label": "Reranking",
+          "icon": "fas fa-sort-amount-up"
+        },
+        {
+          "label": "LLM Generation",
+          "icon": "fas fa-robot"
+        }
+      ],
+      "engineeringHighlights": [
+        "Implemented permission-aware vector search — access controls flow from SharePoint through the entire retrieval pipeline",
+        "Built multi-model orchestration layer supporting OpenAI, Claude, and open-source models with automatic fallback",
+        "Designed intelligent chunking strategy that preserves document structure and cross-references",
+        "Created real-time streaming pipeline delivering tokens to the UI as they are generated",
+        "Achieved sub-second retrieval across 100K+ document corpus with Cohere reranking"
+      ],
+      "seniorSignals": [
+        {
+          "label": "RAG Architecture",
+          "icon": "fas fa-brain"
+        },
+        {
+          "label": "LLM Orchestration",
+          "icon": "fas fa-robot"
+        },
+        {
+          "label": "Enterprise Systems",
+          "icon": "fas fa-building"
+        },
+        {
+          "label": "Search Infrastructure",
+          "icon": "fas fa-search"
+        },
+        {
+          "label": "Security & Permissions",
+          "icon": "fas fa-shield-alt"
+        }
+      ]
+    },
+    {
+      "id": "data-intelligence",
+      "category": "Data Intelligence",
+      "icon": "fas fa-chart-bar",
+      "title": "AI-Powered Data Intelligence Platform",
+      "tagline": "AI-assisted data processing and procurement analytics platform.",
+      "description": "Enterprise platform that ingests messy data files, normalizes schemas using AI-powered header detection, and performs real-time analytics with 20+ modules and streaming insights.",
+      "tags": [
+        "FastAPI",
+        "PostgreSQL",
+        "DuckDB",
+        "Pandas",
+        "Claude AI"
+      ],
+      "impact": "100MB+ datasets | 70% less manual prep",
+      "fullDescription": [
+        "Built an enterprise data platform that transforms messy, inconsistent data files into clean, analyzable datasets. The system uses AI-powered header detection to automatically identify column types, data formats, and schema structures — eliminating hours of manual data preparation.",
+        "The platform supports 20+ analytics modules covering statistical analysis, trend detection, anomaly identification, and predictive modeling. A streaming analytics engine processes data in real-time, delivering insights progressively as they are computed rather than waiting for batch completion.",
+        "Processed 100MB+ enterprise datasets from multiple sources with inconsistent formatting. Reduced manual data preparation time by 70% and achieved sub-second analytics queries using DuckDB's columnar engine."
+      ],
+      "impactMetrics": [
+        {
+          "value": "100MB+",
+          "label": "Dataset Scale",
+          "icon": "fas fa-database"
+        },
+        {
+          "value": "20+",
+          "label": "Analytics Modules",
+          "icon": "fas fa-chart-pie"
+        },
+        {
+          "value": "70%",
+          "label": "Less Manual Prep",
+          "icon": "fas fa-magic"
+        },
+        {
+          "value": "Sub-sec",
+          "label": "Query Speed",
+          "icon": "fas fa-bolt"
+        }
+      ],
+      "techStack": [
+        {
+          "name": "Python",
+          "category": "Language"
+        },
+        {
+          "name": "FastAPI",
+          "category": "Backend"
+        },
+        {
+          "name": "PostgreSQL",
+          "category": "Database"
+        },
+        {
+          "name": "DuckDB",
+          "category": "Analytics"
+        },
+        {
+          "name": "Pandas",
+          "category": "Data"
+        },
+        {
+          "name": "Claude AI",
+          "category": "LLM"
+        },
+        {
+          "name": "Redis",
+          "category": "Queue"
+        },
+        {
+          "name": "Docker",
+          "category": "DevOps"
+        }
+      ],
+      "architectureSteps": [
+        {
+          "label": "Enterprise Files",
+          "icon": "fas fa-file-upload"
+        },
+        {
+          "label": "AI Header Detection",
+          "icon": "fas fa-magic"
+        },
+        {
+          "label": "Schema Normalization",
+          "icon": "fas fa-table"
+        },
+        {
+          "label": "Data Warehouse",
+          "icon": "fas fa-warehouse"
+        },
+        {
+          "label": "Analytics Engine",
+          "icon": "fas fa-calculator"
+        },
+        {
+          "label": "Streaming Insights",
+          "icon": "fas fa-chart-line"
+        }
+      ],
+      "engineeringHighlights": [
+        "Built AI-powered header detection that correctly identifies column types and schemas from messy enterprise files",
+        "Designed schema normalization pipeline that handles 50+ different file formats and encodings",
+        "Implemented DuckDB-based analytics engine for in-process analytical queries at columnar speeds",
+        "Created streaming insights pipeline — analytics results are delivered progressively as they compute",
+        "Achieved 70% reduction in manual data preparation time across enterprise client datasets"
+      ],
+      "seniorSignals": [
+        {
+          "label": "Data Engineering",
+          "icon": "fas fa-database"
+        },
+        {
+          "label": "Backend Systems",
+          "icon": "fas fa-server"
+        },
+        {
+          "label": "Enterprise Automation",
+          "icon": "fas fa-cogs"
+        },
+        {
+          "label": "Analytics Infrastructure",
+          "icon": "fas fa-chart-bar"
+        },
+        {
+          "label": "AI Integration",
+          "icon": "fas fa-robot"
+        }
+      ]
+    },
+    {
+      "id": "forecasting",
+      "category": "Machine Learning",
+      "icon": "fas fa-chart-line",
+      "title": "AI Forecasting & Decision Intelligence",
+      "tagline": "ML pipeline for enterprise demand forecasting with automated model optimization.",
+      "description": "Forecasting pipeline that trains demand prediction models with automatic hyperparameter tuning, reduces 5,000 models to 50 via intelligent clustering, and integrates with enterprise ERP systems.",
+      "tags": [
+        "Python",
+        "statsmodels",
+        "pmdarima",
+        "multiprocessing"
+      ],
+      "impact": "75% faster training | 5K → 50 models",
+      "fullDescription": [
+        "Designed and built an ML pipeline that automates enterprise demand forecasting, replacing a manual process that required data scientists to individually tune thousands of time-series models across product-location combinations.",
+        "The system uses automatic hyperparameter tuning via pmdarima's auto-ARIMA to find optimal model parameters. Parallel model training using Python's multiprocessing reduced training time by 75%. Intelligent model clustering reduced the model count from 5,000 to 50 representative models while maintaining >95% forecast accuracy.",
+        "Enabled scalable product demand forecasting integrated with enterprise ERP systems. Dramatically reduced infrastructure costs and maintenance overhead through automated retraining triggers and drift detection."
+      ],
+      "impactMetrics": [
+        {
+          "value": "75%",
+          "label": "Faster Training",
+          "icon": "fas fa-tachometer-alt"
+        },
+        {
+          "value": "5K→50",
+          "label": "Model Reduction",
+          "icon": "fas fa-compress-arrows-alt"
+        },
+        {
+          "value": ">95%",
+          "label": "Accuracy",
+          "icon": "fas fa-check-circle"
+        },
+        {
+          "value": "Auto",
+          "label": "Hyperparameter Tuning",
+          "icon": "fas fa-sliders-h"
+        }
+      ],
+      "techStack": [
+        {
+          "name": "Python",
+          "category": "Language"
+        },
+        {
+          "name": "statsmodels",
+          "category": "ML"
+        },
+        {
+          "name": "pmdarima",
+          "category": "AutoML"
+        },
+        {
+          "name": "Pandas",
+          "category": "Data"
+        },
+        {
+          "name": "multiprocessing",
+          "category": "Compute"
+        },
+        {
+          "name": "NumPy",
+          "category": "Math"
+        },
+        {
+          "name": "Matplotlib",
+          "category": "Viz"
+        }
+      ],
+      "architectureSteps": [
+        {
+          "label": "ERP Data",
+          "icon": "fas fa-database"
+        },
+        {
+          "label": "Preprocessing",
+          "icon": "fas fa-filter"
+        },
+        {
+          "label": "Auto-ARIMA Training",
+          "icon": "fas fa-brain"
+        },
+        {
+          "label": "Model Evaluation",
+          "icon": "fas fa-balance-scale"
+        },
+        {
+          "label": "Forecast Generation",
+          "icon": "fas fa-chart-line"
+        },
+        {
+          "label": "Business Insights",
+          "icon": "fas fa-file-alt"
+        }
+      ],
+      "engineeringHighlights": [
+        "Implemented automatic hyperparameter tuning using pmdarima auto-ARIMA across thousands of time series",
+        "Built parallel model training pipeline using Python multiprocessing — 75% faster than sequential approach",
+        "Designed intelligent model clustering that reduced 5,000 individual models to 50 representative ones",
+        "Created model evaluation framework with automated accuracy benchmarking and drift detection",
+        "Deployed production pipeline processing ERP data feeds with automated retraining triggers"
+      ],
+      "seniorSignals": [
+        {
+          "label": "ML Engineering",
+          "icon": "fas fa-brain"
+        },
+        {
+          "label": "Time-Series Analysis",
+          "icon": "fas fa-chart-line"
+        },
+        {
+          "label": "Performance Optimization",
+          "icon": "fas fa-tachometer-alt"
+        },
+        {
+          "label": "Enterprise Integration",
+          "icon": "fas fa-plug"
+        },
+        {
+          "label": "MLOps",
+          "icon": "fas fa-infinity"
+        }
+      ]
+    }
+  ],
+  "patents": [
+    {
+      "title": "FIRE RENDER MODEL",
+      "number": "202211059773 A",
+      "description": "Real-time forest fire detection system using What Three Words technology for accurate location and swift response.",
+      "tags": [
+        "AI",
+        "Safety"
+      ]
+    },
+    {
+      "title": "SUPERB: VISION TOOL",
+      "number": "202211059770 A",
+      "description": "Smart glasses with AI technology to provide real-time data and navigation assistance for visually impaired individuals.",
+      "tags": [
+        "Assistive Tech",
+        "CV"
+      ]
+    },
+    {
+      "title": "Water Breeze Model",
+      "number": "202211004912 A",
+      "description": "Revolutionary system that harnesses condensation to provide a sustainable source of clean drinking water from sea or air.",
+      "tags": [
+        "Sustainability",
+        "IoT"
+      ]
+    }
+  ],
+  "allProjects": [
+    {
+      "title": "कafal AI · Garhwali Neural Machine Translation",
+      "category": "NLP & Research",
+      "description": "End-to-end NMT research platform and full-stack application for Garhwali (gbm) ↔ Hindi (hi) fine-tuning mT5, NLLB-600M, and byT5. Integrated with Sarvam AI speech (STT/TTS) and live on Azure.",
+      "metrics": [
+        "Live on Azure",
+        "gbm ↔ hi NMT",
+        "mT5 / NLLB Seq2Seq",
+        "Active Research"
+      ],
+      "tags": [
+        "PyTorch",
+        "HuggingFace",
+        "FastAPI",
+        "React",
+        "Azure",
+        "Sarvam AI"
+      ],
+      "featuredId": "kafal-ai"
+    },
+    {
+      "title": "PathAssist / DermaPath",
+      "category": "Healthcare AI",
+      "description": "AI dermatopathology knowledge system using LLMs + Neo4j knowledge graph. Achieved 98.8% accuracy, 5x faster retrieval for clinicians.",
+      "metrics": [
+        "98.8% Accuracy",
+        "5x Faster",
+        "60% Less Research Time"
+      ],
+      "tags": [
+        "Neo4j",
+        "Claude",
+        "FastAPI",
+        "Cohere"
+      ],
+      "featuredId": "healthcare-ai"
+    },
+    {
+      "title": "Navya Medical AI Pipeline",
+      "category": "Healthcare AI",
+      "description": "AI system extracting and structuring oncology patient data from clinical reports. Reduced manual processing by 80%, automated 100+ clinical fields.",
+      "metrics": [
+        "80% Less Manual Work",
+        "100+ Fields Extracted"
+      ],
+      "tags": [
+        "Claude AI",
+        "MongoDB",
+        "Neo4j",
+        "Pandas"
+      ]
+    },
+    {
+      "title": "Target Discovery Biomedical ETL",
+      "category": "Healthcare AI",
+      "description": "High-scale ETL system building a biomedical knowledge graph for cancer research. Integrated 5+ databases, processed 100K+ records with 96%+ success rate.",
+      "metrics": [
+        "100K+ Records",
+        "96%+ Success",
+        "5+ Databases"
+      ],
+      "tags": [
+        "asyncio",
+        "PostgreSQL",
+        "Neo4j"
+      ]
+    },
+    {
+      "title": "SharePoint Enterprise RAG System",
+      "category": "Enterprise AI",
+      "description": "Enterprise AI assistant answering questions from internal documents with permission-aware vector search and real-time streaming.",
+      "metrics": [
+        "Hours → Seconds",
+        "Permission-Aware"
+      ],
+      "tags": [
+        "FastAPI",
+        "Vector DB",
+        "OpenAI",
+        "Reranking"
+      ],
+      "featuredId": "enterprise-rag"
+    },
+    {
+      "title": "MAB Intelligence Analytics",
+      "category": "Data Engineering",
+      "description": "AI-powered procurement analytics processing 100MB+ datasets. Sub-second queries via Parquet streaming, 20+ analytics modules.",
+      "metrics": [
+        "100MB+ Datasets",
+        "20+ Analytics Modules",
+        "60-70% Less Prep"
+      ],
+      "tags": [
+        "DuckDB",
+        "FastAPI",
+        "Claude AI"
+      ],
+      "featuredId": "data-intelligence"
+    },
+    {
+      "title": "Asian Pacific Excel Automation",
+      "category": "Data Engineering",
+      "description": "Enterprise tool converting complex financial Excel master sheets into 16 bank-specific formats. Hours to seconds processing time.",
+      "metrics": [
+        "16 Bank Formats",
+        "20+ Sheet Master"
+      ],
+      "tags": [
+        "Pandas",
+        "OpenPyXL",
+        "FastAPI"
+      ]
+    },
+    {
+      "title": "MediCareAI Healthcare Platform",
+      "category": "Enterprise AI",
+      "description": "Full-stack AI healthcare system with medical chat, report analysis, and health insights. 60+ APIs, 12 backend modules, Apple Health integration.",
+      "metrics": [
+        "60+ APIs",
+        "12 Modules",
+        "Real-time Streaming"
+      ],
+      "tags": [
+        "Qdrant",
+        "Gemini",
+        "FastAPI",
+        "Cohere"
+      ]
+    },
+    {
+      "title": "ARIMA Product Forecasting",
+      "category": "ML Systems",
+      "description": "ML system forecasting product demand using time series models. Reduced training time 75%, model count from 5000 to 50 with >95% accuracy.",
+      "metrics": [
+        "75% Faster Training",
+        "5K → 50 Models",
+        ">95% Accuracy"
+      ],
+      "tags": [
+        "statsmodels",
+        "pmdarima",
+        "multiprocessing"
+      ],
+      "featuredId": "forecasting"
+    }
+  ]
+}
