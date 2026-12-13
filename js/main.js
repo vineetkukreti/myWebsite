@@ -48,10 +48,10 @@ const portfolioData = {
       ]
     },
     {
-      title: 'ML / AI Engineer',
+      title: 'ML / AI Engineer (Full-time)',
       company: 'Teknocrat Services Ltd (UK)',
       date: 'Oct 2023 - Feb 2024',
-      description: 'Worked as an ML/AI engineer on model training, LLM experimentation and applied research for a UK-based team.',
+      description: 'Full-time ML/AI engineering role: worked on model training, LLM experimentation and applied research for a UK-based team.',
       bullets: [
         'Trained and evaluated ML models and built LLM prototypes in Python and LangChain',
         'Wrote technical documentation and structured research write-ups for the team',
