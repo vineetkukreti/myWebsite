@@ -1,0 +1,218 @@
+{
+  "coolkit": {
+    "title": "coolkit",
+    "label": "Animated project overview",
+    "duration": "0:12",
+    "src": "assets/generated/coolkit.mp4",
+    "poster": "assets/generated/coolkit.jpg",
+    "hasInterfacePreview": true,
+    "previewNote": "Interface preview; backend not exercised"
+  },
+  "alpharustyrag": {
+    "title": "AlphaRustyRAG",
+    "label": "Animated project overview",
+    "duration": "0:12",
+    "src": "assets/generated/alpharustyrag.mp4",
+    "poster": "assets/generated/alpharustyrag.jpg",
+    "hasInterfacePreview": false,
+    "previewNote": "Workflow illustrated from local source review"
+  },
+  "clawbio": {
+    "title": "ClawBio",
+    "label": "Animated project overview",
+    "duration": "0:12",
+    "src": "assets/generated/clawbio.mp4",
+    "poster": "assets/generated/clawbio.jpg",
+    "hasInterfacePreview": false,
+    "previewNote": "Workflow illustrated from local source review"
+  },
+  "rajniti": {
+    "title": "Rajniti",
+    "label": "Animated project overview",
+    "duration": "0:12",
+    "src": "assets/generated/rajniti.mp4",
+    "poster": "assets/generated/rajniti.jpg",
+    "hasInterfacePreview": false,
+    "previewNote": "Workflow illustrated from local source review"
+  },
+  "arima": {
+    "title": "Product Demand Forecasting",
+    "label": "Animated project overview",
+    "duration": "0:12",
+    "src": "assets/generated/arima.mp4",
+    "poster": "assets/generated/arima.jpg",
+    "hasInterfacePreview": false,
+    "previewNote": "Workflow illustrated from local source review"
+  },
+  "auth-and-authentication": {
+    "title": "Authentication Lab",
+    "label": "Animated project overview",
+    "duration": "0:12",
+    "src": "assets/generated/auth-and-authentication.mp4",
+    "poster": "assets/generated/auth-and-authentication.jpg",
+    "hasInterfacePreview": false,
+    "previewNote": "Workflow illustrated from local source review"
+  },
+  "career-ops": {
+    "title": "Career-Ops",
+    "label": "Animated project overview",
+    "duration": "0:12",
+    "src": "assets/generated/career-ops.mp4",
+    "poster": "assets/generated/career-ops.jpg",
+    "hasInterfacePreview": false,
+    "previewNote": "Workflow illustrated from local source review"
+  },
+  "child-ecommerce": {
+    "title": "KidCart",
+    "label": "Animated project overview",
+    "duration": "0:12",
+    "src": "assets/generated/child-ecommerce.mp4",
+    "poster": "assets/generated/child-ecommerce.jpg",
+    "hasInterfacePreview": true,
+    "previewNote": "Interface preview; backend not exercised"
+  },
+  "clinical-scores": {
+    "title": "Clinical Scores",
+    "label": "Animated project overview",
+    "duration": "0:12",
+    "src": "assets/generated/clinical-scores.mp4",
+    "poster": "assets/generated/clinical-scores.jpg",
+    "hasInterfacePreview": true,
+    "previewNote": "Interface preview; backend not exercised"
+  },
+  "lassi-fetcher": {
+    "title": "Lassi-Fetcher",
+    "label": "Animated project overview",
+    "duration": "0:12",
+    "src": "assets/generated/lassi-fetcher.mp4",
+    "poster": "assets/generated/lassi-fetcher.jpg",
+    "hasInterfacePreview": false,
+    "previewNote": "Workflow illustrated from local source review"
+  },
+  "llama-index": {
+    "title": "LlamaIndex RAG",
+    "label": "Animated project overview",
+    "duration": "0:12",
+    "src": "assets/generated/llama-index.mp4",
+    "poster": "assets/generated/llama-index.jpg",
+    "hasInterfacePreview": true,
+    "previewNote": "Interface preview; backend not exercised"
+  },
+  "mab-monorepo": {
+    "title": "MAB Analysis Workspace",
+    "label": "Animated project overview",
+    "duration": "0:12",
+    "src": "assets/generated/mab-monorepo.mp4",
+    "poster": "assets/generated/mab-monorepo.jpg",
+    "hasInterfacePreview": false,
+    "previewNote": "Workflow illustrated from local source review"
+  },
+  "music": {
+    "title": "GuitarSikho",
+    "label": "Animated project overview",
+    "duration": "0:12",
+    "src": "assets/generated/music.mp4",
+    "poster": "assets/generated/music.jpg",
+    "hasInterfacePreview": true,
+    "previewNote": "Interface preview; backend not exercised"
+  },
+  "mywebsite": {
+    "title": "Personal Portfolio",
+    "label": "Animated project overview",
+    "duration": "0:12",
+    "src": "assets/generated/mywebsite.mp4",
+    "poster": "assets/generated/mywebsite.jpg",
+    "hasInterfacePreview": false,
+    "previewNote": "Workflow illustrated from local source review"
+  },
+  "paddleocr-colab": {
+    "title": "PaddleOCR Notebooks",
+    "label": "Animated project overview",
+    "duration": "0:12",
+    "src": "assets/generated/paddleocr-colab.mp4",
+    "poster": "assets/generated/paddleocr-colab.jpg",
+    "hasInterfacePreview": false,
+    "previewNote": "Workflow illustrated from local source review"
+  },
+  "paddleocr-vl-lab": {
+    "title": "PaddleOCR Vision Lab",
+    "label": "Animated project overview",
+    "duration": "0:12",
+    "src": "assets/generated/paddleocr-vl-lab.mp4",
+    "poster": "assets/generated/paddleocr-vl-lab.jpg",
+    "hasInterfacePreview": true,
+    "previewNote": "Interface preview; backend not exercised"
+  },
+  "pinecone-rag-application": {
+    "title": "Pinecone RAG",
+    "label": "Animated project overview",
+    "duration": "0:12",
+    "src": "assets/generated/pinecone-rag-application.mp4",
+    "poster": "assets/generated/pinecone-rag-application.jpg",
+    "hasInterfacePreview": true,
+    "previewNote": "Interface preview; backend not exercised"
+  },
+  "screenshot-to-code": {
+    "title": "screenshot-to-code",
+    "label": "Animated project overview",
+    "duration": "0:12",
+    "src": "assets/generated/screenshot-to-code.mp4",
+    "poster": "assets/generated/screenshot-to-code.jpg",
+    "hasInterfacePreview": false,
+    "previewNote": "Workflow illustrated from local source review"
+  },
+  "sharepoint-rag-application": {
+    "title": "SharePoint RAG",
+    "label": "Animated project overview",
+    "duration": "0:12",
+    "src": "assets/generated/sharepoint-rag-application.mp4",
+    "poster": "assets/generated/sharepoint-rag-application.jpg",
+    "hasInterfacePreview": false,
+    "previewNote": "Workflow illustrated from local source review"
+  },
+  "games-skyriftunity": {
+    "title": "SKYRIFT · Unity",
+    "label": "Animated project overview",
+    "duration": "0:12",
+    "src": "assets/generated/games-skyriftunity.mp4",
+    "poster": "assets/generated/games-skyriftunity.jpg",
+    "hasInterfacePreview": false,
+    "previewNote": "Workflow illustrated from local source review"
+  },
+  "games-plane-simulation-game": {
+    "title": "Skyrift · Web",
+    "label": "Animated project overview",
+    "duration": "0:12",
+    "src": "assets/generated/games-plane-simulation-game.mp4",
+    "poster": "assets/generated/games-plane-simulation-game.jpg",
+    "hasInterfacePreview": false,
+    "previewNote": "Workflow illustrated from local source review"
+  },
+  "gokul-arima": {
+    "title": "Quantity Forecasting Lab",
+    "label": "Animated project overview",
+    "duration": "0:12",
+    "src": "assets/generated/gokul-arima.mp4",
+    "poster": "assets/generated/gokul-arima.jpg",
+    "hasInterfacePreview": false,
+    "previewNote": "Workflow illustrated from local source review"
+  },
+  "website-japan-tours": {
+    "title": "Japan Tours",
+    "label": "Animated project overview",
+    "duration": "0:12",
+    "src": "assets/generated/website-japan-tours.mp4",
+    "poster": "assets/generated/website-japan-tours.jpg",
+    "hasInterfacePreview": false,
+    "previewNote": "Workflow illustrated from local source review"
+  },
+  "healthcare-and-life-sciences-projects-fitterfly": {
+    "title": "Fitterfly · Meal Logging MVP",
+    "label": "Animated project overview",
+    "duration": "0:12",
+    "src": "assets/generated/healthcare-and-life-sciences-projects-fitterfly.mp4",
+    "poster": "assets/generated/healthcare-and-life-sciences-projects-fitterfly.jpg",
+    "hasInterfacePreview": true,
+    "previewNote": "Interface preview; backend not exercised"
+  }
+}

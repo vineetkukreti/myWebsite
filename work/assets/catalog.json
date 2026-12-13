@@ -1,0 +1,4645 @@
+[
+  {
+    "id": "alpharustyrag",
+    "path": "AlphaRustyRAG",
+    "title": "AlphaRustyRAG",
+    "category": "Retrieval & AI",
+    "summary": "A Rust API for document retrieval, streaming chat and vector-backed generation.",
+    "architecture": "Actix-web routes wire document upload and search to embedding, Milvus and language-model services. PostgreSQL handles relational persistence; authentication middleware protects the user endpoint.",
+    "caveat": "This is an upstream AlphaCorp-AI repository. Published latency figures belong to its README and were not reproduced locally; they are intentionally omitted from this portfolio.",
+    "status": "Upstream exploration",
+    "sourceCount": 25,
+    "stack": [
+      "Actix-web",
+      "Tokio",
+      "Rust"
+    ],
+    "evidence": [
+      {
+        "path": "src/main.rs",
+        "symbols": [
+          "main"
+        ]
+      },
+      {
+        "path": "src/handlers/chat.rs",
+        "symbols": [
+          "chat",
+          "chat_stream",
+          "chat_rag",
+          "chat_rag_stream"
+        ]
+      },
+      {
+        "path": "src/handlers/documents.rs",
+        "symbols": [
+          "upload_document",
+          "embed_and_insert_text",
+          "search_documents"
+        ]
+      },
+      {
+        "path": "src/handlers/health.rs",
+        "symbols": [
+          "health"
+        ]
+      },
+      {
+        "path": "src/handlers/users.rs",
+        "symbols": [
+          "register",
+          "login",
+          "get_me"
+        ]
+      },
+      {
+        "path": "src/services/document.rs",
+        "symbols": [
+          "extract_text",
+          "extract_text_from_path",
+          "extract_pdf_from_path",
+          "unpack_zip_entries",
+          "chunk_text"
+        ]
+      }
+    ],
+    "url": "https://github.com/AlphaCorp-AI/AlphaRustyRAG",
+    "ownership": "External repository",
+    "featured": false,
+    "video": {
+      "title": "AlphaRustyRAG",
+      "label": "Animated project overview",
+      "duration": "0:12",
+      "src": "assets/generated/alpharustyrag.mp4",
+      "poster": "assets/generated/alpharustyrag.jpg",
+      "hasInterfacePreview": false,
+      "previewNote": "Workflow illustrated from local source review",
+      "kind": "Animated overview"
+    }
+  },
+  {
+    "id": "clawbio",
+    "path": "ClawBio",
+    "title": "ClawBio",
+    "category": "Healthcare",
+    "summary": "A local bioinformatics skill library with a command-line runner and reproducible workflows.",
+    "architecture": "The central Python runner discovers and launches skills. Individual directories contain genomic, pharmacogenomic and other bioinformatics workflows alongside tests and documentation.",
+    "caveat": "Upstream project maintained by ClawBio. Included as an explored open-source repository, not claimed as an original creation or a clinically validated product.",
+    "status": "Upstream exploration",
+    "sourceCount": 341,
+    "stack": [
+      "scikit-learn",
+      "OpenAI API",
+      "Python",
+      "Jupyter"
+    ],
+    "evidence": [
+      {
+        "path": "clawbio.py",
+        "symbols": [
+          "_use_color",
+          "colorize_report_line",
+          "print_boxed_header",
+          "_parse_md_table",
+          "format_pharmgx_preview"
+        ]
+      },
+      {
+        "path": "corpas-30x/run_benchmark.py",
+        "symbols": [
+          "main"
+        ]
+      },
+      {
+        "path": "benchmarks.html",
+        "symbols": []
+      },
+      {
+        "path": "marketplace.html",
+        "symbols": [
+          "makeSortable",
+          "compareRows",
+          "getCellValue",
+          "filterRepos"
+        ]
+      },
+      {
+        "path": "scaffold_skill.py",
+        "symbols": [
+          "parse_args",
+          "to_python_name",
+          "to_title",
+          "to_prefix",
+          "generate_skill_md"
+        ]
+      },
+      {
+        "path": "workshop-30x-wgs.html",
+        "symbols": []
+      }
+    ],
+    "url": "https://github.com/ClawBio/ClawBio",
+    "ownership": "External repository",
+    "featured": false,
+    "video": {
+      "title": "ClawBio",
+      "label": "Animated project overview",
+      "duration": "0:12",
+      "src": "assets/generated/clawbio.mp4",
+      "poster": "assets/generated/clawbio.jpg",
+      "hasInterfacePreview": false,
+      "previewNote": "Workflow illustrated from local source review",
+      "kind": "Animated overview"
+    }
+  },
+  {
+    "id": "rajniti",
+    "path": "Rajniti",
+    "title": "Rajniti",
+    "category": "Products & tools",
+    "summary": "An Indian election-data application with AI enrichment and a web interface.",
+    "architecture": "A Flask application factory registers election-data services and controllers. Election records are served from JSON; optional database initialization supports users. A Next.js frontend consumes the API.",
+    "caveat": "The Git origin points to imsks/Rajniti. The catalog links that origin and avoids claiming ownership of upstream code.",
+    "status": "Upstream exploration",
+    "sourceCount": 127,
+    "stack": [
+      "React",
+      "Next.js",
+      "Flask",
+      "SQLAlchemy",
+      "Tailwind CSS",
+      "OpenAI API",
+      "Python",
+      "TypeScript"
+    ],
+    "evidence": [
+      {
+        "path": "scripts/run_politician_agent.py",
+        "symbols": [
+          "main"
+        ]
+      },
+      {
+        "path": "app/agents/base_agent.py",
+        "symbols": [
+          "BaseAgent"
+        ]
+      },
+      {
+        "path": "app/agents/politician_agent.py",
+        "symbols": [
+          "PoliticianEducation",
+          "PoliticianPoliticalBackground",
+          "PoliticianSocialMedia",
+          "PoliticianFamilyBackground",
+          "PoliticianCriminalRecords"
+        ]
+      },
+      {
+        "path": "app/agents/state_mla_fetcher.py",
+        "symbols": [
+          "ConstituencyFetcher",
+          "MLADetailsFetcher",
+          "StateMLAFetcher"
+        ]
+      },
+      {
+        "path": "app/controllers/politician_controller.py",
+        "symbols": [
+          "PoliticianController"
+        ]
+      },
+      {
+        "path": "app/routes/api_routes.py",
+        "symbols": [
+          "list_politicians",
+          "search_politicians",
+          "get_politician",
+          "get_politicians_by_state",
+          "get_politicians_by_party"
+        ]
+      }
+    ],
+    "url": "https://github.com/imsks/Rajniti",
+    "ownership": "External repository",
+    "featured": false,
+    "video": {
+      "title": "Rajniti",
+      "label": "Animated project overview",
+      "duration": "0:12",
+      "src": "assets/generated/rajniti.mp4",
+      "poster": "assets/generated/rajniti.jpg",
+      "hasInterfacePreview": false,
+      "previewNote": "Workflow illustrated from local source review",
+      "kind": "Animated overview"
+    }
+  },
+  {
+    "id": "agent-board",
+    "path": "agent-board",
+    "title": "Agent Board",
+    "category": "Agents & automation",
+    "summary": "A control room for AI agents, tickets, sprints, activity and model spending.",
+    "architecture": "FastAPI and SQLite persist agents and work items. A React dashboard displays fleet state. Claude Code hooks, a Python SDK and an MCP server connect agent activity to the board.",
+    "caveat": "Heartbeats and append-only activity make agent work observable. A running installation is required to demonstrate live activity and costs.",
+    "status": "Implementation",
+    "sourceCount": 96,
+    "stack": [
+      "FastAPI",
+      "React",
+      "Vite",
+      "Tailwind CSS",
+      "Python"
+    ],
+    "evidence": [
+      {
+        "path": "tools/run_sprint.py",
+        "symbols": [
+          "run_agent",
+          "main"
+        ]
+      },
+      {
+        "path": "backend/app/main.py",
+        "symbols": [
+          "lifespan",
+          "global_exception_handler",
+          "health_check"
+        ]
+      },
+      {
+        "path": "frontend/src/App.jsx",
+        "symbols": [
+          "ErrorBoundary",
+          "ProtectedRoute",
+          "App"
+        ]
+      },
+      {
+        "path": "backend/app/models/schemas.py",
+        "symbols": [
+          "AgentStatus",
+          "ProjectStatus",
+          "SprintStatus",
+          "TicketStatus",
+          "TicketPriority"
+        ]
+      },
+      {
+        "path": "backend/app/routes/activity.py",
+        "symbols": [
+          "row_to_dict",
+          "list_activity"
+        ]
+      },
+      {
+        "path": "backend/app/routes/agent_types.py",
+        "symbols": [
+          "row_to_dict",
+          "AgentTypeCreate",
+          "AgentTypeUpdate",
+          "list_agent_types",
+          "create_agent_type"
+        ]
+      }
+    ],
+    "url": "https://github.com/vineetkukreti/agent-board",
+    "ownership": "Personal repository",
+    "featured": true,
+    "video": {
+      "label": "Agent fleet and sprint dashboard",
+      "duration": "2:06",
+      "kind": "Project demo",
+      "src": "assets/demos/agent-board.mp4",
+      "poster": "assets/demos/agent-board.jpg"
+    }
+  },
+  {
+    "id": "arima",
+    "path": "arima",
+    "title": "Product Demand Forecasting",
+    "category": "Data & forecasting",
+    "summary": "Product-level demand forecasting with ARIMA and an additional XGBoost experiment.",
+    "architecture": "The forecasting model consumes historical product quantities, aggregates customer records and produces future demand series. A separate XGBoost script explores a regression baseline.",
+    "caveat": "Forecast quality depends on the available history and evaluation split. No accuracy claim is inferred from the presence of model code.",
+    "status": "Implementation",
+    "sourceCount": 5,
+    "stack": [
+      "Python",
+      "Jupyter"
+    ],
+    "evidence": [
+      {
+        "path": "src/models/product_customer_forecast.py",
+        "symbols": [
+          "ForecastConfig",
+          "ModelResult",
+          "ProductCustomerForecaster",
+          "main"
+        ]
+      },
+      {
+        "path": "forecast_notebook.ipynb",
+        "symbols": []
+      },
+      {
+        "path": "xgboost_forecast.py",
+        "symbols": []
+      },
+      {
+        "path": "src/__init__.py",
+        "symbols": []
+      },
+      {
+        "path": "src/models/__init__.py",
+        "symbols": []
+      }
+    ],
+    "url": "https://github.com/vineetkukreti/Arima",
+    "ownership": "Personal repository",
+    "featured": false,
+    "video": {
+      "title": "Product Demand Forecasting",
+      "label": "Animated project overview",
+      "duration": "0:12",
+      "src": "assets/generated/arima.mp4",
+      "poster": "assets/generated/arima.jpg",
+      "hasInterfacePreview": false,
+      "previewNote": "Workflow illustrated from local source review",
+      "kind": "Animated overview"
+    }
+  },
+  {
+    "id": "arima-2",
+    "path": "arima_2",
+    "title": "ARIMA II",
+    "category": "Data & forecasting",
+    "summary": "A reserved workspace for another forecasting experiment.",
+    "architecture": "No public application source or project documentation was discovered in this directory.",
+    "caveat": "Empty workspace; no implementation is claimed.",
+    "status": "Empty workspace",
+    "sourceCount": 0,
+    "stack": [
+      "Markdown"
+    ],
+    "evidence": [],
+    "url": "",
+    "ownership": "Local workspace",
+    "featured": false
+  },
+  {
+    "id": "auth-and-authentication",
+    "path": "auth_and_authentication",
+    "title": "Authentication Lab",
+    "category": "Products & tools",
+    "summary": "Progressive FastAPI examples covering basic authentication, JWT, OAuth2 and roles.",
+    "architecture": "Separate Python examples isolate each authentication approach. Shared utilities support the examples, with a test script for exercising them.",
+    "caveat": "A tutorial collection, not a production identity provider. Each example should be reviewed in its educational context.",
+    "status": "Implementation",
+    "sourceCount": 6,
+    "stack": [
+      "FastAPI",
+      "Python"
+    ],
+    "evidence": [
+      {
+        "path": "01_basic_auth.py",
+        "symbols": [
+          "get_current_user",
+          "read_root",
+          "read_current_user",
+          "list_users"
+        ]
+      },
+      {
+        "path": "02_jwt_auth.py",
+        "symbols": [
+          "LoginRequest",
+          "Token",
+          "User",
+          "authenticate_user",
+          "get_current_user"
+        ]
+      },
+      {
+        "path": "03_oauth2_password.py",
+        "symbols": [
+          "Token",
+          "TokenData",
+          "User",
+          "UserInDB",
+          "get_user"
+        ]
+      },
+      {
+        "path": "04_role_based_auth.py",
+        "symbols": [
+          "UserRole",
+          "Token",
+          "User",
+          "UserInDB",
+          "get_user"
+        ]
+      },
+      {
+        "path": "utils.py",
+        "symbols": [
+          "verify_password",
+          "get_password_hash",
+          "create_access_token",
+          "decode_access_token"
+        ]
+      },
+      {
+        "path": "test_examples.py",
+        "symbols": [
+          "test_imports",
+          "test_utils",
+          "test_example_files",
+          "main"
+        ]
+      }
+    ],
+    "url": "https://github.com/vineetkukreti/learn_auth",
+    "ownership": "Personal repository",
+    "featured": false,
+    "video": {
+      "title": "Authentication Lab",
+      "label": "Animated project overview",
+      "duration": "0:12",
+      "src": "assets/generated/auth-and-authentication.mp4",
+      "poster": "assets/generated/auth-and-authentication.jpg",
+      "hasInterfacePreview": false,
+      "previewNote": "Workflow illustrated from local source review",
+      "kind": "Animated overview"
+    }
+  },
+  {
+    "id": "career-ops",
+    "path": "career-ops",
+    "title": "Career-Ops",
+    "category": "Agents & automation",
+    "summary": "A multilingual agent-driven job-search toolkit with a Go dashboard.",
+    "architecture": "Repository workflows, templates and language-specific modes coordinate career tasks. Node tooling and a Go dashboard support the operational interface.",
+    "caveat": "Upstream origin and authorship are credited through the repository link. This catalog does not imply that the entire toolkit was authored by the portfolio owner.",
+    "status": "Upstream exploration",
+    "sourceCount": 10,
+    "stack": [
+      "Go"
+    ],
+    "evidence": [
+      {
+        "path": "dashboard/main.go",
+        "symbols": [
+          "main"
+        ]
+      },
+      {
+        "path": "templates/cv-template.html",
+        "symbols": []
+      },
+      {
+        "path": "dashboard/internal/model/career.go",
+        "symbols": []
+      },
+      {
+        "path": "dashboard/internal/theme/catppuccin.go",
+        "symbols": [
+          "newCatppuccinMocha"
+        ]
+      },
+      {
+        "path": "dashboard/internal/theme/catppuccin_latte.go",
+        "symbols": [
+          "newCatppuccinLatte"
+        ]
+      },
+      {
+        "path": "dashboard/internal/theme/theme.go",
+        "symbols": [
+          "NewTheme"
+        ]
+      }
+    ],
+    "url": "https://github.com/santifer/career-ops",
+    "ownership": "External repository",
+    "featured": false,
+    "video": {
+      "title": "Career-Ops",
+      "label": "Animated project overview",
+      "duration": "0:12",
+      "src": "assets/generated/career-ops.mp4",
+      "poster": "assets/generated/career-ops.jpg",
+      "hasInterfacePreview": false,
+      "previewNote": "Workflow illustrated from local source review",
+      "kind": "Animated overview"
+    }
+  },
+  {
+    "id": "child-ecommerce",
+    "path": "child-ecommerce",
+    "title": "KidCart",
+    "category": "Products & tools",
+    "summary": "A school and lifestyle storefront built with a layered .NET backend.",
+    "architecture": "Domain, Application, Infrastructure and API projects separate business objects from persistence. EF Core, SQL Server and Redis support product, cart, order and JWT authentication routes; nginx serves a static storefront.",
+    "caveat": "The README identifies the Blazor client and test projects as scaffolds. This is presented as work in progress rather than a finished commerce deployment.",
+    "status": "Implementation",
+    "sourceCount": 63,
+    "stack": [
+      "C#"
+    ],
+    "evidence": [
+      {
+        "path": "src/KidCart.API/Program.cs",
+        "symbols": []
+      },
+      {
+        "path": "frontend/app.js",
+        "symbols": [
+          "getEmoji",
+          "getDiscount",
+          "getStars",
+          "getBadge",
+          "renderProductCard"
+        ]
+      },
+      {
+        "path": "frontend/v2-dashboard.html",
+        "symbols": []
+      },
+      {
+        "path": "frontend/v2-index.html",
+        "symbols": [
+          "renderStars",
+          "renderTrending",
+          "initUserSwitcher"
+        ]
+      },
+      {
+        "path": "frontend/v2-product-detail.html",
+        "symbols": [
+          "selectThumb",
+          "selectChild",
+          "addToCart",
+          "buyNow",
+          "toggleWishlist"
+        ]
+      },
+      {
+        "path": "frontend/v2-product-listing.html",
+        "symbols": [
+          "getEmoji",
+          "generateStars",
+          "renderProducts",
+          "addToCart"
+        ]
+      }
+    ],
+    "url": "https://github.com/vineetkukreti/kidcart",
+    "ownership": "Personal repository",
+    "featured": false,
+    "video": {
+      "title": "KidCart",
+      "label": "Animated project overview",
+      "duration": "0:12",
+      "src": "assets/generated/child-ecommerce.mp4",
+      "poster": "assets/generated/child-ecommerce.jpg",
+      "hasInterfacePreview": true,
+      "previewNote": "Interface preview; backend not exercised",
+      "kind": "Animated overview"
+    }
+  },
+  {
+    "id": "clinical-scores",
+    "path": "clinical-scores",
+    "title": "Clinical Scores",
+    "category": "Healthcare",
+    "summary": "A stateless educational calculator for CURB-65, qSOFA and BMI.",
+    "architecture": "Pure functions in scores.py implement scoring independently of FastAPI request validation. A small HTML interface calls the API; tests exercise the service.",
+    "caveat": "Educational demo only. It is not a medical device and should not receive real patient data.",
+    "status": "Implementation",
+    "sourceCount": 5,
+    "stack": [
+      "FastAPI",
+      "Python"
+    ],
+    "evidence": [
+      {
+        "path": "app/main.py",
+        "symbols": [
+          "require_api_key",
+          "Curb65In",
+          "QsofaIn",
+          "BmiIn",
+          "index"
+        ]
+      },
+      {
+        "path": "app/scores.py",
+        "symbols": [
+          "curb65",
+          "qsofa",
+          "bmi"
+        ]
+      },
+      {
+        "path": "app/static/index.html",
+        "symbols": [
+          "run"
+        ]
+      },
+      {
+        "path": "tests/test_api.py",
+        "symbols": [
+          "test_curb65_known_cases",
+          "test_curb65_boundaries",
+          "test_qsofa",
+          "test_bmi",
+          "test_endpoints_open_without_key"
+        ]
+      }
+    ],
+    "url": "https://github.com/vineetkukreti/clinical-scores",
+    "ownership": "Personal repository",
+    "featured": false,
+    "video": {
+      "title": "Clinical Scores",
+      "label": "Animated project overview",
+      "duration": "0:12",
+      "src": "assets/generated/clinical-scores.mp4",
+      "poster": "assets/generated/clinical-scores.jpg",
+      "hasInterfacePreview": true,
+      "previewNote": "Interface preview; backend not exercised",
+      "kind": "Animated overview"
+    }
+  },
+  {
+    "id": "coolkit",
+    "path": "coolkit",
+    "title": "coolkit",
+    "category": "Agents & automation",
+    "summary": "A job-search workspace connecting discovery, matching, application workflows and outreach.",
+    "architecture": "A Python backend exposes job, browser, agent and application routes. Scraping and extraction modules feed structured records into a React dashboard; tests cover onboarding, user isolation and application flows.",
+    "caveat": "Browser automation depends on third-party page layouts and authenticated sessions. Source counts are documentation claims, not a live availability measurement.",
+    "status": "Implementation",
+    "sourceCount": 233,
+    "stack": [
+      "FastAPI",
+      "React",
+      "Vite",
+      "Tailwind CSS",
+      "Python",
+      "Rust"
+    ],
+    "evidence": [
+      {
+        "path": "backend/run_owner.py",
+        "symbols": [
+          "claim",
+          "owner",
+          "is_mine",
+          "forbidden",
+          "idle_status"
+        ]
+      },
+      {
+        "path": "frontend-src/src/App.jsx",
+        "symbols": [
+          "AppShell",
+          "App"
+        ]
+      },
+      {
+        "path": "launcher/src-tauri/src/main.rs",
+        "symbols": [
+          "home",
+          "install_dir",
+          "full_path",
+          "hide_console",
+          "healthy"
+        ]
+      },
+      {
+        "path": "backend/routes/agents.py",
+        "symbols": [
+          "_bad",
+          "api_get_connectors",
+          "api_save_connectors",
+          "api_test_browser",
+          "api_catalog"
+        ]
+      },
+      {
+        "path": "backend/routes/auth.py",
+        "symbols": [
+          "RegisterRequest",
+          "LoginRequest",
+          "register",
+          "login",
+          "me"
+        ]
+      },
+      {
+        "path": "backend/routes/auto_apply.py",
+        "symbols": [
+          "AutoApplyRequest",
+          "ReviewDecision",
+          "api_start_auto_apply",
+          "api_auto_apply_review",
+          "api_stop_auto_apply"
+        ]
+      }
+    ],
+    "url": "https://github.com/vineetkukreti/coolkit",
+    "ownership": "Personal repository",
+    "featured": true,
+    "video": {
+      "title": "coolkit",
+      "label": "Animated project overview",
+      "duration": "0:12",
+      "src": "assets/generated/coolkit.mp4",
+      "poster": "assets/generated/coolkit.jpg",
+      "hasInterfacePreview": true,
+      "previewNote": "Interface preview; backend not exercised",
+      "kind": "Animated overview"
+    }
+  },
+  {
+    "id": "drug-discover",
+    "path": "drug_discover",
+    "title": "Drug Discovery Notes",
+    "category": "Research",
+    "summary": "Research notes exploring AI applications and procurement opportunities in drug discovery.",
+    "architecture": "Markdown documents organize healthcare ideas and regional opportunities. No application source is present.",
+    "caveat": "Notes reference time-sensitive opportunities and are not current listings or implemented drug-discovery pipelines.",
+    "status": "Specification",
+    "sourceCount": 0,
+    "stack": [
+      "Markdown"
+    ],
+    "evidence": [],
+    "url": "https://github.com/vineetkukreti/drug-discovery-notes",
+    "ownership": "Personal repository",
+    "featured": false
+  },
+  {
+    "id": "dsa-tracker",
+    "path": "dsa-tracker",
+    "title": "DSA Tracker",
+    "category": "Agents & automation",
+    "summary": "Interview preparation built around question tracking, spaced repetition and study analytics.",
+    "architecture": "A React client calls a FastAPI service backed by SQLite. Dedicated routes cover questions, progress, revision, recommendations and study sessions. FSRS scheduling is tested separately from the API.",
+    "caveat": "The repository also documents an experiment in agent-coordinated development through Agent Board. It provides implementation evidence rather than a measured productivity claim.",
+    "status": "Implementation",
+    "sourceCount": 180,
+    "stack": [
+      "Python"
+    ],
+    "evidence": [
+      {
+        "path": "client/src/App.jsx",
+        "symbols": [
+          "App"
+        ]
+      },
+      {
+        "path": "server/app/main.py",
+        "symbols": [
+          "lifespan",
+          "global_exception_handler",
+          "health_check"
+        ]
+      },
+      {
+        "path": "server/app/routes/analytics.py",
+        "symbols": [
+          "_today",
+          "dashboard",
+          "heatmap",
+          "topic_stats",
+          "difficulty_stats"
+        ]
+      },
+      {
+        "path": "server/app/routes/career.py",
+        "symbols": [
+          "_now",
+          "_iq_from_row",
+          "_tc_from_row",
+          "_seed_questions",
+          "_seed_companies"
+        ]
+      },
+      {
+        "path": "server/app/routes/companies.py",
+        "symbols": [
+          "_fetch_company",
+          "list_companies",
+          "create_company",
+          "company_questions"
+        ]
+      },
+      {
+        "path": "server/app/routes/concepts.py",
+        "symbols": [
+          "_today",
+          "_now",
+          "_concept_from_row",
+          "list_concepts",
+          "daily_concepts"
+        ]
+      }
+    ],
+    "url": "https://github.com/vineetkukreti/dsa-tracker",
+    "ownership": "Personal repository",
+    "featured": true,
+    "video": {
+      "label": "Study tracking and interview practice",
+      "duration": "0:32",
+      "kind": "Project demo",
+      "src": "assets/demos/dsa-tracker.mp4",
+      "poster": "assets/demos/dsa-tracker.jpg"
+    }
+  },
+  {
+    "id": "games",
+    "path": "games",
+    "title": "Flight Experiments",
+    "category": "Games & experiences",
+    "summary": "Two approaches to flight experiences: browser rendering and a Unity prototype.",
+    "architecture": "The workspace separates a Three.js browser simulator from a Unity C# arcade flight game.",
+    "caveat": "Implementation details and readiness are documented in the individual game entries.",
+    "status": "Implementation",
+    "sourceCount": 39,
+    "stack": [
+      "C#"
+    ],
+    "evidence": [
+      {
+        "path": "SkyriftUnity/Assets/Editor/SkyriftEditorTools.cs",
+        "symbols": [
+          "SkyriftEditorTools",
+          "FlightPhysicsEditorExt"
+        ]
+      },
+      {
+        "path": "SkyriftUnity/Assets/ScriptableObjects/AircraftData/AircraftStats_SO.cs",
+        "symbols": [
+          "AircraftStats_SO"
+        ]
+      },
+      {
+        "path": "SkyriftUnity/Assets/ScriptableObjects/MissionData/MissionData_SO.cs",
+        "symbols": [
+          "MissionData_SO",
+          "ObjectiveDefinition",
+          "WaveDefinition",
+          "EnemyEntry"
+        ]
+      },
+      {
+        "path": "SkyriftUnity/Assets/Scripts/AI/AIStateMachine.cs",
+        "symbols": [
+          "AITransition",
+          "TransitionPlayerInRange",
+          "TransitionPlayerOutOfRange",
+          "TransitionHealthBelow",
+          "TransitionInAttackCone"
+        ]
+      },
+      {
+        "path": "SkyriftUnity/Assets/Scripts/AI/DogfightBehavior.cs",
+        "symbols": [
+          "DogfightBehavior"
+        ]
+      },
+      {
+        "path": "SkyriftUnity/Assets/Scripts/AI/EnemyAI.cs",
+        "symbols": [
+          "EnemyAI"
+        ]
+      }
+    ],
+    "url": "",
+    "ownership": "Local workspace",
+    "featured": false
+  },
+  {
+    "id": "genai-projects",
+    "path": "genai-projects",
+    "title": "Generative AI Workspace",
+    "category": "Retrieval & AI",
+    "summary": "A reserved workspace for generative AI experiments.",
+    "architecture": "No public application source or project documentation was discovered in this directory.",
+    "caveat": "Empty workspace; no implementation is claimed.",
+    "status": "Empty workspace",
+    "sourceCount": 0,
+    "stack": [
+      "Markdown"
+    ],
+    "evidence": [],
+    "url": "",
+    "ownership": "Local workspace",
+    "featured": false
+  },
+  {
+    "id": "gokul",
+    "path": "gokul",
+    "title": "Forecasting Workspace",
+    "category": "Data & forecasting",
+    "summary": "A workspace containing the quantity forecasting lab.",
+    "architecture": "The arima subdirectory holds the model pipeline, Streamlit visualization and model comparisons.",
+    "caveat": "The nested forecasting application has its own case study in this catalog.",
+    "status": "Implementation",
+    "sourceCount": 52,
+    "stack": [
+      "Python",
+      "TypeScript"
+    ],
+    "evidence": [
+      {
+        "path": "arima/app.py",
+        "symbols": [
+          "get_available_forecasts",
+          "load_and_prepare",
+          "_find_forecast_col",
+          "_hex_to_rgba",
+          "_fan_ci"
+        ]
+      },
+      {
+        "path": "arima/frontend/src/App.tsx",
+        "symbols": [
+          "App"
+        ]
+      },
+      {
+        "path": "arima/src/models/base.py",
+        "symbols": [
+          "BaseForecastModel"
+        ]
+      },
+      {
+        "path": "arima/src/models/bayesian_ridge_model.py",
+        "symbols": [
+          "BayesianRidgeForecaster"
+        ]
+      },
+      {
+        "path": "arima/src/models/catboost_model.py",
+        "symbols": [
+          "CatBoostForecaster"
+        ]
+      },
+      {
+        "path": "arima/src/models/gradient_boosting_model.py",
+        "symbols": [
+          "GradientBoostingForecaster"
+        ]
+      }
+    ],
+    "url": "",
+    "ownership": "Local workspace",
+    "featured": false
+  },
+  {
+    "id": "healthcare-and-life-sciences-projects",
+    "path": "healthcare-and-life-sciences-projects",
+    "title": "Healthcare Architecture Studies",
+    "category": "Healthcare",
+    "summary": "Fourteen company-inspired reference architecture studies for healthcare AI.",
+    "architecture": "PROJECT.md documents outline use cases, proposed stacks and rebuild plans. Fitterfly additionally contains frontend and backend implementation files.",
+    "caveat": "Company case-study figures describe reference organizations, not results achieved by this workspace. Most entries are specifications rather than built products.",
+    "status": "Implementation",
+    "sourceCount": 37,
+    "stack": [
+      "Python",
+      "TypeScript"
+    ],
+    "evidence": [
+      {
+        "path": "fitterfly/backend/app/main.py",
+        "symbols": [
+          "lifespan",
+          "create_app"
+        ]
+      },
+      {
+        "path": "fitterfly/frontend/src/App.tsx",
+        "symbols": [
+          "App"
+        ]
+      },
+      {
+        "path": "fitterfly/backend/app/models/meal_log.py",
+        "symbols": [
+          "MealLog"
+        ]
+      },
+      {
+        "path": "fitterfly/backend/app/models/review_case.py",
+        "symbols": [
+          "HumanReviewCase"
+        ]
+      },
+      {
+        "path": "fitterfly/backend/app/services/audit_service.py",
+        "symbols": [
+          "AuditService"
+        ]
+      },
+      {
+        "path": "fitterfly/backend/app/services/meal_analysis_service.py",
+        "symbols": [
+          "MealAnalysisService",
+          "get_meal_analysis_service"
+        ]
+      }
+    ],
+    "url": "https://github.com/vineetkukreti/healthcare-and-life-sciences-projects",
+    "ownership": "Personal repository",
+    "featured": false
+  },
+  {
+    "id": "healthcare-reforms",
+    "path": "healthcare-reforms",
+    "title": "Healthcare Research Portfolio",
+    "category": "Research",
+    "summary": "Biomedical research outlines, evaluation prompts and computational research pipelines.",
+    "architecture": "Research directories contain paper outlines and varying amounts of Python implementation. An evaluation harness assembles panel prompts; a separate TCGA pipeline handles clustering, survival analysis and validation.",
+    "caveat": "LLM-generated research evaluations are not peer review. Pipeline outputs are exploratory and do not establish clinical effectiveness.",
+    "status": "Research code",
+    "sourceCount": 169,
+    "stack": [
+      "Python"
+    ],
+    "evidence": [
+      {
+        "path": "tcga-cancer-subtype-discovery/run_pipeline.py",
+        "symbols": [
+          "run"
+        ]
+      },
+      {
+        "path": "research/01-ehr-temporal-reasoning/run_experiment.py",
+        "symbols": [
+          "parse_args",
+          "_append_jsonl",
+          "_load_jsonl",
+          "_save_json",
+          "run_generation_phase"
+        ]
+      },
+      {
+        "path": "research/02-rare-disease-phenotyping/run_pipeline.py",
+        "symbols": [
+          "setup_logging",
+          "_InterceptHandler",
+          "stage_download",
+          "_stream_download",
+          "stage_parse"
+        ]
+      },
+      {
+        "path": "research/03-llm-clinical-safety/run_benchmark.py",
+        "symbols": [
+          "parse_args",
+          "step_load_data",
+          "step_generate_paraphrases",
+          "step_evaluate_models",
+          "step_compute_metrics"
+        ]
+      },
+      {
+        "path": "research/04-immunotherapy-immune-subtypes/run_analysis.py",
+        "symbols": [
+          "stage_1_download",
+          "stage_2_time_act",
+          "stage_3_boundary_detection",
+          "stage_4_deconvolution",
+          "stage_5_survival"
+        ]
+      },
+      {
+        "path": "research/05-drug-repurposing-hetionet/run_pipeline.py",
+        "symbols": [
+          "step_build_graph",
+          "step_compute_embeddings",
+          "step_split",
+          "step_train",
+          "step_evaluate"
+        ]
+      }
+    ],
+    "url": "https://github.com/vineetkukreti/healthcare-research-portfolio",
+    "ownership": "Personal repository",
+    "featured": false
+  },
+  {
+    "id": "lassi-fetcher",
+    "path": "lassi-fetcher",
+    "title": "Lassi-Fetcher",
+    "category": "Agents & automation",
+    "summary": "A small stock monitor that notifies you when a hard-to-find product returns.",
+    "architecture": "Selenium opens the product page, sets a delivery location and checks stock indicators. Notification handlers support desktop, email, Telegram and SMS; polling slows after a notification.",
+    "caveat": "A deliberately narrow automation project. Retail page changes, delivery location and notification credentials affect behavior.",
+    "status": "Implementation",
+    "sourceCount": 3,
+    "stack": [
+      "Python"
+    ],
+    "evidence": [
+      {
+        "path": "checker.py",
+        "symbols": [
+          "load_config",
+          "create_driver",
+          "dismiss_pincode_modal",
+          "check_stock",
+          "notify_desktop"
+        ]
+      },
+      {
+        "path": "debug/debug_page_source.html",
+        "symbols": []
+      },
+      {
+        "path": "test_check.py",
+        "symbols": [
+          "load_config",
+          "create_driver",
+          "main"
+        ]
+      }
+    ],
+    "url": "https://github.com/vineetkukreti/lassi-fetcher",
+    "ownership": "Personal repository",
+    "featured": false,
+    "video": {
+      "title": "Lassi-Fetcher",
+      "label": "Animated project overview",
+      "duration": "0:12",
+      "src": "assets/generated/lassi-fetcher.mp4",
+      "poster": "assets/generated/lassi-fetcher.jpg",
+      "hasInterfacePreview": false,
+      "previewNote": "Workflow illustrated from local source review",
+      "kind": "Animated overview"
+    }
+  },
+  {
+    "id": "llama-index",
+    "path": "llama_index",
+    "title": "LlamaIndex RAG",
+    "category": "Retrieval & AI",
+    "summary": "A compact document indexing API with persistent storage and source-backed answers.",
+    "architecture": "FastAPI exposes upload, query and health routes. The RAG module builds or loads a VectorStoreIndex, adds documents and returns query results with source information.",
+    "caveat": "A small learning implementation makes the index lifecycle easy to inspect. Model calls need credentials; this audit did not evaluate answer quality.",
+    "status": "Implementation",
+    "sourceCount": 5,
+    "stack": [
+      "FastAPI",
+      "LlamaIndex",
+      "OpenAI API",
+      "Python"
+    ],
+    "evidence": [
+      {
+        "path": "app/main.py",
+        "symbols": [
+          "root",
+          "QueryRequest",
+          "QueryResponse",
+          "upload_files",
+          "query_documents"
+        ]
+      },
+      {
+        "path": "app/rag.py",
+        "symbols": [
+          "_build_index_from_dir",
+          "get_index",
+          "add_documents",
+          "query"
+        ]
+      },
+      {
+        "path": "app/config.py",
+        "symbols": []
+      },
+      {
+        "path": "app/static/index.html",
+        "symbols": [
+          "addMsg",
+          "showTyping",
+          "removeTyping",
+          "uploadFiles",
+          "askQuestion"
+        ]
+      }
+    ],
+    "url": "https://github.com/vineetkukreti/llamaindex-rag-app",
+    "ownership": "Personal repository",
+    "featured": false,
+    "video": {
+      "title": "LlamaIndex RAG",
+      "label": "Animated project overview",
+      "duration": "0:12",
+      "src": "assets/generated/llama-index.mp4",
+      "poster": "assets/generated/llama-index.jpg",
+      "hasInterfacePreview": true,
+      "previewNote": "Interface preview; backend not exercised",
+      "kind": "Animated overview"
+    }
+  },
+  {
+    "id": "mab-monorepo",
+    "path": "mab-monorepo",
+    "title": "MAB Analysis Workspace",
+    "category": "Data & forecasting",
+    "summary": "A data-analysis application with background preprocessing and parameter management.",
+    "architecture": "A React frontend calls Python API routers. Celery workers run preprocessing and analysis tasks through Redis; repository and conversion services handle Parquet-oriented data workflows with PostgreSQL.",
+    "caveat": "The root README is sparse, so this description is based on backend modules and setup documentation. Business intent and deployment readiness remain unverified.",
+    "status": "Implementation",
+    "sourceCount": 323,
+    "stack": [
+      "FastAPI",
+      "React",
+      "Next.js",
+      "Celery",
+      "Redis",
+      "SQLAlchemy",
+      "Tailwind CSS",
+      "Python"
+    ],
+    "evidence": [
+      {
+        "path": "backend/main.py",
+        "symbols": [
+          "lifespan",
+          "create_app",
+          "_configure_middleware",
+          "_configure_exception_handlers",
+          "_configure_routes"
+        ]
+      },
+      {
+        "path": "backend/app/models/parameter_models.py",
+        "symbols": [
+          "ParameterType",
+          "ValidationStatus",
+          "WorkingTypeParameter",
+          "AnalysisParameter",
+          "ParameterOption"
+        ]
+      },
+      {
+        "path": "backend/app/models/parameter_schemas.py",
+        "symbols": [
+          "ParameterValidationRules",
+          "ParameterOptionSchema",
+          "WorkingTypeParameterResponse",
+          "AnalysisParameterResponse",
+          "ParameterSchemaResponse"
+        ]
+      },
+      {
+        "path": "backend/app/models/response_schema.py",
+        "symbols": [
+          "ResponseEnvelope"
+        ]
+      },
+      {
+        "path": "backend/app/models/table_models.py",
+        "symbols": [
+          "EnumValueType",
+          "PermissionLevel",
+          "ProjectStatus",
+          "JobStatus",
+          "AnalysisStatus"
+        ]
+      },
+      {
+        "path": "backend/app/models/workings.py",
+        "symbols": [
+          "KeyStatistics",
+          "VendorManagement",
+          "PO_vs_GRNManagement",
+          "PriceTrend",
+          "Invoicing"
+        ]
+      }
+    ],
+    "url": "",
+    "ownership": "Local workspace",
+    "featured": false,
+    "video": {
+      "title": "MAB Analysis Workspace",
+      "label": "Animated project overview",
+      "duration": "0:12",
+      "src": "assets/generated/mab-monorepo.mp4",
+      "poster": "assets/generated/mab-monorepo.jpg",
+      "hasInterfacePreview": false,
+      "previewNote": "Workflow illustrated from local source review",
+      "kind": "Animated overview"
+    }
+  },
+  {
+    "id": "medicare",
+    "path": "medicare",
+    "title": "MediCareAI",
+    "category": "Healthcare",
+    "summary": "A healthcare application with separate patient, doctor and hospital experiences.",
+    "architecture": "React presents appointments, health records and clinical dashboards. FastAPI modules handle authentication, doctors, messaging and appointments; retrieval services integrate embeddings, vector search and streamed answers.",
+    "caveat": "The repository contains healthcare-facing software, not evidence of clinical validation. External AI, messaging and storage integrations require configuration.",
+    "status": "Implementation",
+    "sourceCount": 324,
+    "stack": [
+      "FastAPI",
+      "React",
+      "Pinecone",
+      "SQLAlchemy",
+      "Three.js",
+      "Vite",
+      "Tailwind CSS",
+      "OpenAI API"
+    ],
+    "evidence": [
+      {
+        "path": "outreach/main.py",
+        "symbols": [
+          "cmd_search",
+          "cmd_search_no_ai",
+          "cmd_email",
+          "cmd_stats",
+          "cmd_export"
+        ]
+      },
+      {
+        "path": "backend/app/main.py",
+        "symbols": [
+          "lifespan",
+          "SecurityHeadersMiddleware",
+          "ConnectionManager",
+          "consultation_websocket",
+          "health_check"
+        ]
+      },
+      {
+        "path": "frontend/src/App.jsx",
+        "symbols": [
+          "App"
+        ]
+      },
+      {
+        "path": "backend/app/services/ai_service.py",
+        "symbols": [
+          "AIService"
+        ]
+      },
+      {
+        "path": "backend/app/services/cloudinary_service.py",
+        "symbols": [
+          "upload_file",
+          "delete_file"
+        ]
+      },
+      {
+        "path": "backend/app/services/email_service.py",
+        "symbols": [
+          "EmailService",
+          "send_email"
+        ]
+      }
+    ],
+    "url": "https://github.com/vineetkukreti/medicareai",
+    "ownership": "Personal repository",
+    "featured": true,
+    "video": {
+      "label": "Patient, doctor and hospital walkthrough",
+      "duration": "9:02",
+      "kind": "Project demo",
+      "src": "assets/demos/medicare.mp4",
+      "poster": "assets/demos/medicare.jpg"
+    }
+  },
+  {
+    "id": "music",
+    "path": "music",
+    "title": "GuitarSikho",
+    "category": "Products & tools",
+    "summary": "Guitar practice with a microphone tuner, Hindi song tabs and conversational lessons.",
+    "architecture": "React routes connect the tuner, tabs and learning pages. FastAPI supplies chat, tabs, tuner and lesson endpoints; specialist agent modules support tutor interactions.",
+    "caveat": "Microphone features require browser permission and a secure context outside localhost. The AI tutor additionally depends on a configured model provider.",
+    "status": "Implementation",
+    "sourceCount": 31,
+    "stack": [
+      "FastAPI",
+      "React",
+      "Vite",
+      "Tailwind CSS",
+      "Python",
+      "TypeScript"
+    ],
+    "evidence": [
+      {
+        "path": "backend/main.py",
+        "symbols": [
+          "root"
+        ]
+      },
+      {
+        "path": "frontend/src/App.tsx",
+        "symbols": [
+          "App"
+        ]
+      },
+      {
+        "path": "backend/agents/base_agent.py",
+        "symbols": [
+          "BaseAgent"
+        ]
+      },
+      {
+        "path": "backend/agents/junior_tab_finder.py",
+        "symbols": [
+          "JuniorTabFinderAgent"
+        ]
+      },
+      {
+        "path": "backend/agents/senior_tutor.py",
+        "symbols": [
+          "SeniorGuitarTutorAgent"
+        ]
+      },
+      {
+        "path": "backend/agents/tuning_assistant.py",
+        "symbols": [
+          "TuningAssistantAgent"
+        ]
+      }
+    ],
+    "url": "",
+    "ownership": "Local workspace",
+    "featured": false,
+    "video": {
+      "title": "GuitarSikho",
+      "label": "Animated project overview",
+      "duration": "0:12",
+      "src": "assets/generated/music.mp4",
+      "poster": "assets/generated/music.jpg",
+      "hasInterfacePreview": true,
+      "previewNote": "Interface preview; backend not exercised",
+      "kind": "Animated overview"
+    }
+  },
+  {
+    "id": "mywebsite",
+    "path": "myWebsite",
+    "title": "Personal Portfolio",
+    "category": "Products & tools",
+    "summary": "The existing personal website with profile, project links and a downloadable resume.",
+    "architecture": "Static HTML, CSS and JavaScript serve the portfolio directly, with profile and resume assets and domain configuration.",
+    "caveat": "This new catalog is separate from the existing website and does not change its hosting or domain configuration.",
+    "status": "Implementation",
+    "sourceCount": 2,
+    "stack": [
+      "HTML / CSS / JavaScript"
+    ],
+    "evidence": [
+      {
+        "path": "js/main.js",
+        "symbols": [
+          "fetchGitHubProfile",
+          "interactiveTerminal",
+          "typeCommand",
+          "next",
+          "showResponse"
+        ]
+      },
+      {
+        "path": "index.html",
+        "symbols": [
+          "gtag"
+        ]
+      }
+    ],
+    "url": "https://github.com/vineetkukreti/myWebsite",
+    "ownership": "Personal repository",
+    "featured": false,
+    "video": {
+      "title": "Personal Portfolio",
+      "label": "Animated project overview",
+      "duration": "0:12",
+      "src": "assets/generated/mywebsite.mp4",
+      "poster": "assets/generated/mywebsite.jpg",
+      "hasInterfacePreview": false,
+      "previewNote": "Workflow illustrated from local source review",
+      "kind": "Animated overview"
+    }
+  },
+  {
+    "id": "paddleocr-colab",
+    "path": "paddleocr-colab",
+    "title": "PaddleOCR Notebooks",
+    "category": "Retrieval & AI",
+    "summary": "Colab notebooks for exploring PaddleOCR document recognition.",
+    "architecture": "Two notebooks provide runnable experiment environments for OCR and vision-language recognition.",
+    "caveat": "Notebook presence does not establish benchmark results. Review runtime and model requirements before running.",
+    "status": "Implementation",
+    "sourceCount": 2,
+    "stack": [
+      "Jupyter"
+    ],
+    "evidence": [
+      {
+        "path": "PaddleOCR_Colab.ipynb",
+        "symbols": []
+      },
+      {
+        "path": "PaddleOCR_VL_Lab_Colab.ipynb",
+        "symbols": []
+      }
+    ],
+    "url": "",
+    "ownership": "Local workspace",
+    "featured": false,
+    "video": {
+      "title": "PaddleOCR Notebooks",
+      "label": "Animated project overview",
+      "duration": "0:12",
+      "src": "assets/generated/paddleocr-colab.mp4",
+      "poster": "assets/generated/paddleocr-colab.jpg",
+      "hasInterfacePreview": false,
+      "previewNote": "Workflow illustrated from local source review",
+      "kind": "Animated overview"
+    }
+  },
+  {
+    "id": "paddleocr-vl-lab",
+    "path": "paddleocr-vl-lab",
+    "title": "PaddleOCR Vision Lab",
+    "category": "Retrieval & AI",
+    "summary": "A document upload lab for OCR, tables, formulas, charts and other recognition prompts.",
+    "architecture": "FastAPI accepts uploads and serves a side-by-side interface. The application loads a PaddleOCR vision-language recognizer and runs model inference in a worker thread.",
+    "caveat": "The source explicitly uses whole-page recognition; the full layout and reading-order pipeline is not included. Model loading and hardware requirements affect latency.",
+    "status": "Implementation",
+    "sourceCount": 2,
+    "stack": [
+      "FastAPI",
+      "Python"
+    ],
+    "evidence": [
+      {
+        "path": "app.py",
+        "symbols": [
+          "_is_downloaded",
+          "_download_and_load",
+          "_recognize",
+          "_to_pages",
+          "_png_b64"
+        ]
+      },
+      {
+        "path": "static/index.html",
+        "symbols": [
+          "refreshStatus",
+          "showFile"
+        ]
+      }
+    ],
+    "url": "",
+    "ownership": "Local workspace",
+    "featured": false,
+    "video": {
+      "title": "PaddleOCR Vision Lab",
+      "label": "Animated project overview",
+      "duration": "0:12",
+      "src": "assets/generated/paddleocr-vl-lab.mp4",
+      "poster": "assets/generated/paddleocr-vl-lab.jpg",
+      "hasInterfacePreview": true,
+      "previewNote": "Interface preview; backend not exercised",
+      "kind": "Animated overview"
+    }
+  },
+  {
+    "id": "pinecone-rag-application",
+    "path": "pinecone-rag-application",
+    "title": "Pinecone RAG",
+    "category": "Retrieval & AI",
+    "summary": "Upload documents and ask questions grounded in their contents.",
+    "architecture": "Document routes parse files and prepare chunks. Embedding and Pinecone services store searchable vectors; the chat service retrieves and reranks context before asking the language model for a response.",
+    "caveat": "Document parsing, embedding cost and retrieval quality are separate concerns. API credentials and a configured vector index are needed to exercise the full pipeline.",
+    "status": "Implementation",
+    "sourceCount": 23,
+    "stack": [
+      "FastAPI",
+      "Pinecone",
+      "SQLAlchemy",
+      "OpenAI API",
+      "Python"
+    ],
+    "evidence": [
+      {
+        "path": "main.py",
+        "symbols": [
+          "on_startup",
+          "root",
+          "health_check"
+        ]
+      },
+      {
+        "path": "app/models/document.py",
+        "symbols": [
+          "_generate_uuid",
+          "_utc_now",
+          "Document",
+          "Chunk"
+        ]
+      },
+      {
+        "path": "app/routers/chat.py",
+        "symbols": [
+          "ask_question",
+          "ask_question_stream"
+        ]
+      },
+      {
+        "path": "app/routers/documents.py",
+        "symbols": [
+          "upload_document",
+          "list_documents",
+          "get_document",
+          "delete_document"
+        ]
+      },
+      {
+        "path": "app/services/chat_service.py",
+        "symbols": [
+          "_retrieve_context",
+          "_build_user_message",
+          "process_query",
+          "process_query_stream",
+          "_sse_event"
+        ]
+      },
+      {
+        "path": "app/services/embedding_service.py",
+        "symbols": [
+          "generate_embedding",
+          "generate_embeddings_batch"
+        ]
+      }
+    ],
+    "url": "https://github.com/vineetkukreti/pinecone-rag-application",
+    "ownership": "Personal repository",
+    "featured": true,
+    "video": {
+      "title": "Pinecone RAG",
+      "label": "Animated project overview",
+      "duration": "0:12",
+      "src": "assets/generated/pinecone-rag-application.mp4",
+      "poster": "assets/generated/pinecone-rag-application.jpg",
+      "hasInterfacePreview": true,
+      "previewNote": "Interface preview; backend not exercised",
+      "kind": "Animated overview"
+    }
+  },
+  {
+    "id": "resume-creator",
+    "path": "resume-creator",
+    "title": "ResumeAI",
+    "category": "Products & tools",
+    "summary": "An AI-assisted resume editor combining LaTeX authoring and PDF preview.",
+    "architecture": "A React client contains routing, editor and preview components. The Python backend contains agent and document-processing functionality; browser tests cover user-facing flows.",
+    "caveat": "PDF generation requires a compatible LaTeX environment. Agent counts and ATS effectiveness are not presented as verified performance outcomes.",
+    "status": "Implementation",
+    "sourceCount": 98,
+    "stack": [
+      "FastAPI",
+      "React",
+      "Vite",
+      "Tailwind CSS",
+      "Python",
+      "TypeScript"
+    ],
+    "evidence": [
+      {
+        "path": "backend/main.py",
+        "symbols": [
+          "get_client_ip",
+          "check_rate_limit",
+          "CompileRequest",
+          "health_check",
+          "compile_pdf"
+        ]
+      },
+      {
+        "path": "frontend/src/App.jsx",
+        "symbols": [
+          "App"
+        ]
+      },
+      {
+        "path": "backend/compiler.py",
+        "symbols": [
+          "compile_latex"
+        ]
+      },
+      {
+        "path": "video/generate_murf_voices.py",
+        "symbols": [
+          "VoiceClip",
+          "get_auth_token",
+          "generate_speech",
+          "download_audio",
+          "generate_voiceover"
+        ]
+      },
+      {
+        "path": "frontend/src/main.jsx",
+        "symbols": []
+      },
+      {
+        "path": "frontend/src/main.tsx",
+        "symbols": []
+      }
+    ],
+    "url": "https://github.com/vineetkukreti/resume-creator",
+    "ownership": "Personal repository",
+    "featured": false,
+    "video": {
+      "label": "AI-assisted resume editing",
+      "duration": "0:27",
+      "kind": "Project demo",
+      "src": "assets/demos/resume-creator.mp4",
+      "poster": "assets/demos/resume-creator.jpg"
+    }
+  },
+  {
+    "id": "screenshot-to-code",
+    "path": "screenshot-to-code",
+    "title": "screenshot-to-code",
+    "category": "Healthcare",
+    "summary": "A computational research study exploring screenshot-to-code.",
+    "architecture": "The local implementation includes backend/main.py, backend/run_evals.py, backend/run_image_generation_evals.py, frontend/src/App.tsx. Documentation describes the research question and planned evaluation.",
+    "caveat": "Research work in progress. The presence of code or paper drafts does not establish published results, independent validation or clinical readiness.",
+    "status": "Upstream exploration",
+    "sourceCount": 186,
+    "stack": [
+      "FastAPI",
+      "React",
+      "Vite",
+      "Tailwind CSS",
+      "OpenAI API",
+      "Python",
+      "TypeScript"
+    ],
+    "evidence": [
+      {
+        "path": "backend/main.py",
+        "symbols": [
+          "log_debug_mode"
+        ]
+      },
+      {
+        "path": "backend/run_evals.py",
+        "symbols": [
+          "main"
+        ]
+      },
+      {
+        "path": "backend/run_image_generation_evals.py",
+        "symbols": [
+          "generate_and_save_images",
+          "main"
+        ]
+      },
+      {
+        "path": "frontend/src/App.tsx",
+        "symbols": [
+          "App",
+          "doGenerateCode",
+          "doCreate",
+          "doCreateFromText",
+          "doUpdate"
+        ]
+      },
+      {
+        "path": "backend/routes/evals.py",
+        "symbols": [
+          "Eval",
+          "InputFile",
+          "get_eval_input_files",
+          "get_evals",
+          "PairwiseEvalResponse"
+        ]
+      },
+      {
+        "path": "backend/routes/generate_code.py",
+        "symbols": [
+          "PipelineContext",
+          "Middleware",
+          "Pipeline",
+          "WebSocketCommunicator",
+          "ExtractedParams"
+        ]
+      }
+    ],
+    "url": "https://github.com/abi/screenshot-to-code",
+    "ownership": "External repository",
+    "featured": false,
+    "video": {
+      "title": "screenshot-to-code",
+      "label": "Animated project overview",
+      "duration": "0:12",
+      "src": "assets/generated/screenshot-to-code.mp4",
+      "poster": "assets/generated/screenshot-to-code.jpg",
+      "hasInterfacePreview": false,
+      "previewNote": "Workflow illustrated from local source review",
+      "kind": "Animated overview"
+    }
+  },
+  {
+    "id": "sharepoint-rag-application",
+    "path": "sharepoint rag application",
+    "title": "SharePoint RAG",
+    "category": "Retrieval & AI",
+    "summary": "A document question-answering application with incremental SharePoint synchronization.",
+    "architecture": "A SharePoint service discovers documents, an embeddings service processes them, and Qdrant stores vectors. FastAPI and Streamlit expose the retrieval workflow; sync scripts handle ingestion.",
+    "caveat": "Incremental synchronization and duplicate detection reduce repeated processing. Repository origin belongs to Teknocrat-Consulting; this catalog does not assert original authorship.",
+    "status": "Upstream exploration",
+    "sourceCount": 20,
+    "stack": [
+      "FastAPI",
+      "Streamlit",
+      "Qdrant",
+      "Celery",
+      "Redis",
+      "SQLAlchemy",
+      "OpenAI API",
+      "Python"
+    ],
+    "evidence": [
+      {
+        "path": "src/backend/app.py",
+        "symbols": [
+          "validate_user_input",
+          "SyncRequest",
+          "UploadFileRequest",
+          "ChatRequest",
+          "ChatResponse"
+        ]
+      },
+      {
+        "path": "src/frontend/app.py",
+        "symbols": [
+          "SharePointAPIClient",
+          "initialize_session_state",
+          "load_chat_spaces",
+          "load_chat_history",
+          "group_chats_by_date"
+        ]
+      },
+      {
+        "path": "src/backend/scripts/run_app.py",
+        "symbols": [
+          "Colors",
+          "print_colored",
+          "check_env_file",
+          "check_dependencies",
+          "kill_port"
+        ]
+      },
+      {
+        "path": "src/backend/services/embeddings_service.py",
+        "symbols": [
+          "get_mime_type",
+          "EmbeddingsService"
+        ]
+      },
+      {
+        "path": "src/backend/services/reranker_service.py",
+        "symbols": [
+          "RerankerService"
+        ]
+      },
+      {
+        "path": "src/backend/services/sharepoint_service.py",
+        "symbols": [
+          "SharePointService"
+        ]
+      }
+    ],
+    "url": "https://github.com/Teknocrat-Consulting/Rag_application",
+    "ownership": "External repository",
+    "featured": false,
+    "video": {
+      "title": "SharePoint RAG",
+      "label": "Animated project overview",
+      "duration": "0:12",
+      "src": "assets/generated/sharepoint-rag-application.mp4",
+      "poster": "assets/generated/sharepoint-rag-application.jpg",
+      "hasInterfacePreview": false,
+      "previewNote": "Workflow illustrated from local source review",
+      "kind": "Animated overview"
+    }
+  },
+  {
+    "id": "website",
+    "path": "website",
+    "title": "Website Experiments",
+    "category": "Products & tools",
+    "summary": "A workspace for web design experiments, including the Japan Tours landing page.",
+    "architecture": "The directory includes source experiments and a separately structured Next.js application under japan-tours.",
+    "caveat": "The nested application is documented separately in this catalog.",
+    "status": "Implementation",
+    "sourceCount": 11,
+    "stack": [
+      "TypeScript"
+    ],
+    "evidence": [
+      {
+        "path": "japan-tours/src/app/layout.tsx",
+        "symbols": [
+          "RootLayout"
+        ]
+      },
+      {
+        "path": "japan-tours/src/app/page.tsx",
+        "symbols": [
+          "Home"
+        ]
+      },
+      {
+        "path": "japan-tours/src/components/AboutSection.tsx",
+        "symbols": [
+          "TimelineItem",
+          "AboutSection"
+        ]
+      },
+      {
+        "path": "japan-tours/src/components/ContactSection.tsx",
+        "symbols": [
+          "ContactSection"
+        ]
+      },
+      {
+        "path": "japan-tours/src/components/CustomCursor.tsx",
+        "symbols": [
+          "CustomCursor"
+        ]
+      },
+      {
+        "path": "japan-tours/src/components/Footer.tsx",
+        "symbols": [
+          "Footer"
+        ]
+      }
+    ],
+    "url": "",
+    "ownership": "Local workspace",
+    "featured": false
+  },
+  {
+    "id": "games-skyriftunity",
+    "path": "games/SkyriftUnity",
+    "title": "SKYRIFT · Unity",
+    "category": "Games & experiences",
+    "summary": "An arcade flight-game prototype with flight, combat, AI and mission scripts.",
+    "architecture": "Unity C# gameplay components cover aircraft control, combat, mission flow, interface and optional networking. Project scenes and package configuration accompany the scripts.",
+    "caveat": "Work in progress. The README identifies missing art assets, prefabs and Input Actions setup required in the Unity editor.",
+    "status": "Implementation",
+    "sourceCount": 38,
+    "stack": [
+      "C#"
+    ],
+    "evidence": [
+      {
+        "path": "Assets/Editor/SkyriftEditorTools.cs",
+        "symbols": [
+          "SkyriftEditorTools",
+          "FlightPhysicsEditorExt"
+        ]
+      },
+      {
+        "path": "Assets/ScriptableObjects/AircraftData/AircraftStats_SO.cs",
+        "symbols": [
+          "AircraftStats_SO"
+        ]
+      },
+      {
+        "path": "Assets/ScriptableObjects/MissionData/MissionData_SO.cs",
+        "symbols": [
+          "MissionData_SO",
+          "ObjectiveDefinition",
+          "WaveDefinition",
+          "EnemyEntry"
+        ]
+      },
+      {
+        "path": "Assets/Scripts/AI/AIStateMachine.cs",
+        "symbols": [
+          "AITransition",
+          "TransitionPlayerInRange",
+          "TransitionPlayerOutOfRange",
+          "TransitionHealthBelow",
+          "TransitionInAttackCone"
+        ]
+      },
+      {
+        "path": "Assets/Scripts/AI/DogfightBehavior.cs",
+        "symbols": [
+          "DogfightBehavior"
+        ]
+      },
+      {
+        "path": "Assets/Scripts/AI/EnemyAI.cs",
+        "symbols": [
+          "EnemyAI"
+        ]
+      }
+    ],
+    "url": "https://github.com/vineetkukreti/skyrift-unity",
+    "ownership": "Personal repository",
+    "featured": false,
+    "video": {
+      "title": "SKYRIFT · Unity",
+      "label": "Animated project overview",
+      "duration": "0:12",
+      "src": "assets/generated/games-skyriftunity.mp4",
+      "poster": "assets/generated/games-skyriftunity.jpg",
+      "hasInterfacePreview": false,
+      "previewNote": "Workflow illustrated from local source review",
+      "kind": "Animated overview"
+    }
+  },
+  {
+    "id": "games-plane-simulation-game",
+    "path": "games/plane_simulation_game",
+    "title": "Skyrift · Web",
+    "category": "Games & experiences",
+    "summary": "A browser flight simulator with a procedural city, ring targets and difficulty modes.",
+    "architecture": "A single HTML entry point contains Three.js scene setup, flight controls, collision logic and a local high-score leaderboard. An import map loads rendering addons.",
+    "caveat": "The simulator needs HTTP serving and network access for CDN dependencies. Browser and GPU capabilities affect rendering.",
+    "status": "Implementation",
+    "sourceCount": 1,
+    "stack": [
+      "HTML / CSS / JavaScript"
+    ],
+    "evidence": [
+      {
+        "path": "index.html",
+        "symbols": [
+          "addRoad",
+          "getZone",
+          "addWinPanels",
+          "createBuilding",
+          "createTower"
+        ]
+      }
+    ],
+    "url": "https://github.com/vineetkukreti/plane-simulation-game",
+    "ownership": "Personal repository",
+    "featured": true,
+    "video": {
+      "title": "Skyrift · Web",
+      "label": "Animated project overview",
+      "duration": "0:12",
+      "src": "assets/generated/games-plane-simulation-game.mp4",
+      "poster": "assets/generated/games-plane-simulation-game.jpg",
+      "hasInterfacePreview": false,
+      "previewNote": "Workflow illustrated from local source review",
+      "kind": "Animated overview"
+    }
+  },
+  {
+    "id": "gokul-arima",
+    "path": "gokul/arima",
+    "title": "Quantity Forecasting Lab",
+    "category": "Data & forecasting",
+    "summary": "Country-by-material demand experiments with XGBoost, Holt smoothing and visual comparisons.",
+    "architecture": "A CLI pipeline and shared model modules generate forecasts. Streamlit presents train, test and forecast traces; comparison scripts evaluate alternative models.",
+    "caveat": "Synthetic and edge-case inputs are included for development. Forecasts are experimental outputs, not guarantees of future demand.",
+    "status": "Implementation",
+    "sourceCount": 52,
+    "stack": [
+      "React",
+      "Streamlit",
+      "scikit-learn",
+      "XGBoost",
+      "statsmodels",
+      "Vite",
+      "Tailwind CSS",
+      "Python"
+    ],
+    "evidence": [
+      {
+        "path": "app.py",
+        "symbols": [
+          "get_available_forecasts",
+          "load_and_prepare",
+          "_find_forecast_col",
+          "_hex_to_rgba",
+          "_fan_ci"
+        ]
+      },
+      {
+        "path": "frontend/src/App.tsx",
+        "symbols": [
+          "App"
+        ]
+      },
+      {
+        "path": "src/models/base.py",
+        "symbols": [
+          "BaseForecastModel"
+        ]
+      },
+      {
+        "path": "src/models/bayesian_ridge_model.py",
+        "symbols": [
+          "BayesianRidgeForecaster"
+        ]
+      },
+      {
+        "path": "src/models/catboost_model.py",
+        "symbols": [
+          "CatBoostForecaster"
+        ]
+      },
+      {
+        "path": "src/models/gradient_boosting_model.py",
+        "symbols": [
+          "GradientBoostingForecaster"
+        ]
+      }
+    ],
+    "url": "https://github.com/vineetkukreti/gokul-arima",
+    "ownership": "Personal repository",
+    "featured": false,
+    "video": {
+      "title": "Quantity Forecasting Lab",
+      "label": "Animated project overview",
+      "duration": "0:12",
+      "src": "assets/generated/gokul-arima.mp4",
+      "poster": "assets/generated/gokul-arima.jpg",
+      "hasInterfacePreview": false,
+      "previewNote": "Workflow illustrated from local source review",
+      "kind": "Animated overview"
+    }
+  },
+  {
+    "id": "website-japan-tours",
+    "path": "website/japan-tours",
+    "title": "Japan Tours",
+    "category": "Games & experiences",
+    "summary": "A travel landing page with editorial sections and a contact experience.",
+    "architecture": "Next.js composes navigation, hero, about, inclusions, contact and footer components. Tailwind configuration defines its typography, color and motion system.",
+    "caveat": "This is a presentation website. Booking fulfillment and an operating travel service are not inferred from the interface.",
+    "status": "Implementation",
+    "sourceCount": 11,
+    "stack": [
+      "React",
+      "Next.js",
+      "Tailwind CSS",
+      "TypeScript"
+    ],
+    "evidence": [
+      {
+        "path": "src/app/layout.tsx",
+        "symbols": [
+          "RootLayout"
+        ]
+      },
+      {
+        "path": "src/app/page.tsx",
+        "symbols": [
+          "Home"
+        ]
+      },
+      {
+        "path": "src/components/AboutSection.tsx",
+        "symbols": [
+          "TimelineItem",
+          "AboutSection"
+        ]
+      },
+      {
+        "path": "src/components/ContactSection.tsx",
+        "symbols": [
+          "ContactSection"
+        ]
+      },
+      {
+        "path": "src/components/CustomCursor.tsx",
+        "symbols": [
+          "CustomCursor"
+        ]
+      },
+      {
+        "path": "src/components/Footer.tsx",
+        "symbols": [
+          "Footer"
+        ]
+      }
+    ],
+    "url": "https://github.com/vineetkukreti/japan-tours-website",
+    "ownership": "Personal repository",
+    "featured": false,
+    "video": {
+      "title": "Japan Tours",
+      "label": "Animated project overview",
+      "duration": "0:12",
+      "src": "assets/generated/website-japan-tours.mp4",
+      "poster": "assets/generated/website-japan-tours.jpg",
+      "hasInterfacePreview": false,
+      "previewNote": "Workflow illustrated from local source review",
+      "kind": "Animated overview"
+    }
+  },
+  {
+    "id": "healthcare-and-life-sciences-projects-bennie-health",
+    "path": "healthcare-and-life-sciences-projects/bennie-health",
+    "title": "Bennie Health — Employee Health Benefits Platform",
+    "category": "Healthcare",
+    "summary": "A company-inspired reference study: Bennie Health — Employee Health Benefits Platform.",
+    "architecture": "The project specification organizes the use case, proposed technology, target users and a possible implementation plan.",
+    "caveat": "Reference architecture, not a claim of affiliation with this company. Business metrics in the source specification are not results of this local project.",
+    "status": "Specification",
+    "sourceCount": 0,
+    "stack": [
+      "Markdown"
+    ],
+    "evidence": [],
+    "url": "https://github.com/vineetkukreti/healthcare-and-life-sciences-projects/tree/HEAD/bennie-health",
+    "ownership": "Personal repository",
+    "featured": false
+  },
+  {
+    "id": "healthcare-and-life-sciences-projects-citiustech",
+    "path": "healthcare-and-life-sciences-projects/citiustech",
+    "title": "CitiusTech — Healthcare AI Search & Workflow Automation",
+    "category": "Healthcare",
+    "summary": "A company-inspired reference study: CitiusTech — Healthcare AI Search & Workflow Automation.",
+    "architecture": "The project specification organizes the use case, proposed technology, target users and a possible implementation plan.",
+    "caveat": "Reference architecture, not a claim of affiliation with this company. Business metrics in the source specification are not results of this local project.",
+    "status": "Specification",
+    "sourceCount": 0,
+    "stack": [
+      "Markdown"
+    ],
+    "evidence": [],
+    "url": "https://github.com/vineetkukreti/healthcare-and-life-sciences-projects/tree/HEAD/citiustech",
+    "ownership": "Personal repository",
+    "featured": false
+  },
+  {
+    "id": "healthcare-and-life-sciences-projects-clivi",
+    "path": "healthcare-and-life-sciences-projects/clivi",
+    "title": "Clivi — Generative AI Patient Monitoring Platform",
+    "category": "Healthcare",
+    "summary": "A company-inspired reference study: Clivi — Generative AI Patient Monitoring Platform.",
+    "architecture": "The project specification organizes the use case, proposed technology, target users and a possible implementation plan.",
+    "caveat": "Reference architecture, not a claim of affiliation with this company. Business metrics in the source specification are not results of this local project.",
+    "status": "Specification",
+    "sourceCount": 0,
+    "stack": [
+      "Markdown"
+    ],
+    "evidence": [],
+    "url": "https://github.com/vineetkukreti/healthcare-and-life-sciences-projects/tree/HEAD/clivi",
+    "ownership": "Personal repository",
+    "featured": false
+  },
+  {
+    "id": "healthcare-and-life-sciences-projects-cvs-health-health100",
+    "path": "healthcare-and-life-sciences-projects/cvs-health-health100",
+    "title": "CVS Health — Health100: AI-Native Consumer Engagement Platform",
+    "category": "Healthcare",
+    "summary": "A company-inspired reference study: CVS Health — Health100: AI-Native Consumer Engagement Platform.",
+    "architecture": "The project specification organizes the use case, proposed technology, target users and a possible implementation plan.",
+    "caveat": "Reference architecture, not a claim of affiliation with this company. Business metrics in the source specification are not results of this local project.",
+    "status": "Specification",
+    "sourceCount": 0,
+    "stack": [
+      "Markdown"
+    ],
+    "evidence": [],
+    "url": "https://github.com/vineetkukreti/healthcare-and-life-sciences-projects/tree/HEAD/cvs-health-health100",
+    "ownership": "Personal repository",
+    "featured": false
+  },
+  {
+    "id": "healthcare-and-life-sciences-projects-family-vision-care",
+    "path": "healthcare-and-life-sciences-projects/family-vision-care",
+    "title": "Family Vision Care of Ponca City — Gemini in Gmail for Patient Communication",
+    "category": "Healthcare",
+    "summary": "A company-inspired reference study: Family Vision Care of Ponca City — Gemini in Gmail for Patient Communication.",
+    "architecture": "The project specification organizes the use case, proposed technology, target users and a possible implementation plan.",
+    "caveat": "Reference architecture, not a claim of affiliation with this company. Business metrics in the source specification are not results of this local project.",
+    "status": "Specification",
+    "sourceCount": 0,
+    "stack": [
+      "Markdown"
+    ],
+    "evidence": [],
+    "url": "https://github.com/vineetkukreti/healthcare-and-life-sciences-projects/tree/HEAD/family-vision-care",
+    "ownership": "Personal repository",
+    "featured": false
+  },
+  {
+    "id": "healthcare-and-life-sciences-projects-fitterfly",
+    "path": "healthcare-and-life-sciences-projects/fitterfly",
+    "title": "Fitterfly · Meal Logging MVP",
+    "category": "Healthcare",
+    "summary": "A chronic-care prototype for photo-based meal logging, estimate editing and human review.",
+    "architecture": "A React meal-logging page calls FastAPI meal-log routes. SQLAlchemy stores meal and review records; analysis, audit and review services coordinate the workflow. Provider modules include mock analysis and local Ollama vision.",
+    "caveat": "A local prototype inspired by a reference company, with no claimed affiliation. Its current provider modules do not establish the Vertex AI integration or business outcomes described in the original architecture specification.",
+    "status": "Implementation",
+    "sourceCount": 37,
+    "stack": [
+      "FastAPI",
+      "React",
+      "SQLAlchemy",
+      "Vite",
+      "Python",
+      "TypeScript"
+    ],
+    "evidence": [
+      {
+        "path": "backend/app/main.py",
+        "symbols": [
+          "lifespan",
+          "create_app"
+        ]
+      },
+      {
+        "path": "frontend/src/App.tsx",
+        "symbols": [
+          "App"
+        ]
+      },
+      {
+        "path": "backend/app/models/meal_log.py",
+        "symbols": [
+          "MealLog"
+        ]
+      },
+      {
+        "path": "backend/app/models/review_case.py",
+        "symbols": [
+          "HumanReviewCase"
+        ]
+      },
+      {
+        "path": "backend/app/services/audit_service.py",
+        "symbols": [
+          "AuditService"
+        ]
+      },
+      {
+        "path": "backend/app/services/meal_analysis_service.py",
+        "symbols": [
+          "MealAnalysisService",
+          "get_meal_analysis_service"
+        ]
+      }
+    ],
+    "url": "",
+    "ownership": "Local workspace",
+    "featured": false,
+    "video": {
+      "title": "Fitterfly · Meal Logging MVP",
+      "label": "Animated project overview",
+      "duration": "0:12",
+      "src": "assets/generated/healthcare-and-life-sciences-projects-fitterfly.mp4",
+      "poster": "assets/generated/healthcare-and-life-sciences-projects-fitterfly.jpg",
+      "hasInterfacePreview": true,
+      "previewNote": "Interface preview; backend not exercised",
+      "kind": "Animated overview"
+    }
+  },
+  {
+    "id": "healthcare-and-life-sciences-projects-freenome",
+    "path": "healthcare-and-life-sciences-projects/freenome",
+    "title": "Freenome — Early Cancer Detection via AI + Blood Tests",
+    "category": "Healthcare",
+    "summary": "A company-inspired reference study: Freenome — Early Cancer Detection via AI + Blood Tests.",
+    "architecture": "The project specification organizes the use case, proposed technology, target users and a possible implementation plan.",
+    "caveat": "Reference architecture, not a claim of affiliation with this company. Business metrics in the source specification are not results of this local project.",
+    "status": "Specification",
+    "sourceCount": 0,
+    "stack": [
+      "Markdown"
+    ],
+    "evidence": [],
+    "url": "https://github.com/vineetkukreti/healthcare-and-life-sciences-projects/tree/HEAD/freenome",
+    "ownership": "Personal repository",
+    "featured": false
+  },
+  {
+    "id": "healthcare-and-life-sciences-projects-genial-care",
+    "path": "healthcare-and-life-sciences-projects/genial-care",
+    "title": "Genial Care — AI for Autism Spectrum Care Records",
+    "category": "Healthcare",
+    "summary": "A company-inspired reference study: Genial Care — AI for Autism Spectrum Care Records.",
+    "architecture": "The project specification organizes the use case, proposed technology, target users and a possible implementation plan.",
+    "caveat": "Reference architecture, not a claim of affiliation with this company. Business metrics in the source specification are not results of this local project.",
+    "status": "Specification",
+    "sourceCount": 0,
+    "stack": [
+      "Markdown"
+    ],
+    "evidence": [],
+    "url": "https://github.com/vineetkukreti/healthcare-and-life-sciences-projects/tree/HEAD/genial-care",
+    "ownership": "Personal repository",
+    "featured": false
+  },
+  {
+    "id": "healthcare-and-life-sciences-projects-manipal-hospitals",
+    "path": "healthcare-and-life-sciences-projects/manipal-hospitals",
+    "title": "Manipal Hospitals — AI-Powered ePharmacy App",
+    "category": "Healthcare",
+    "summary": "A company-inspired reference study: Manipal Hospitals — AI-Powered ePharmacy App.",
+    "architecture": "The project specification organizes the use case, proposed technology, target users and a possible implementation plan.",
+    "caveat": "Reference architecture, not a claim of affiliation with this company. Business metrics in the source specification are not results of this local project.",
+    "status": "Specification",
+    "sourceCount": 0,
+    "stack": [
+      "Markdown"
+    ],
+    "evidence": [],
+    "url": "https://github.com/vineetkukreti/healthcare-and-life-sciences-projects/tree/HEAD/manipal-hospitals",
+    "ownership": "Personal repository",
+    "featured": false
+  },
+  {
+    "id": "healthcare-and-life-sciences-projects-moody-month",
+    "path": "healthcare-and-life-sciences-projects/moody-month",
+    "title": "Moody Month — Hormone-Aware Wellness Tracker",
+    "category": "Healthcare",
+    "summary": "A company-inspired reference study: Moody Month — Hormone-Aware Wellness Tracker.",
+    "architecture": "The project specification organizes the use case, proposed technology, target users and a possible implementation plan.",
+    "caveat": "Reference architecture, not a claim of affiliation with this company. Business metrics in the source specification are not results of this local project.",
+    "status": "Specification",
+    "sourceCount": 0,
+    "stack": [
+      "Markdown"
+    ],
+    "evidence": [],
+    "url": "https://github.com/vineetkukreti/healthcare-and-life-sciences-projects/tree/HEAD/moody-month",
+    "ownership": "Personal repository",
+    "featured": false
+  },
+  {
+    "id": "healthcare-and-life-sciences-projects-northwell-health",
+    "path": "healthcare-and-life-sciences-projects/northwell-health",
+    "title": "Northwell Health — Agentic AI for Patient Experience & Clinical Workflows",
+    "category": "Healthcare",
+    "summary": "A company-inspired reference study: Northwell Health — Agentic AI for Patient Experience & Clinical Workflows.",
+    "architecture": "The project specification organizes the use case, proposed technology, target users and a possible implementation plan.",
+    "caveat": "Reference architecture, not a claim of affiliation with this company. Business metrics in the source specification are not results of this local project.",
+    "status": "Specification",
+    "sourceCount": 0,
+    "stack": [
+      "Markdown"
+    ],
+    "evidence": [],
+    "url": "https://github.com/vineetkukreti/healthcare-and-life-sciences-projects/tree/HEAD/northwell-health",
+    "ownership": "Personal repository",
+    "featured": false
+  },
+  {
+    "id": "healthcare-and-life-sciences-projects-orby",
+    "path": "healthcare-and-life-sciences-projects/orby",
+    "title": "Orby — Digital Brain for Neurological Rehabilitation",
+    "category": "Healthcare",
+    "summary": "A company-inspired reference study: Orby — Digital Brain for Neurological Rehabilitation.",
+    "architecture": "The project specification organizes the use case, proposed technology, target users and a possible implementation plan.",
+    "caveat": "Reference architecture, not a claim of affiliation with this company. Business metrics in the source specification are not results of this local project.",
+    "status": "Specification",
+    "sourceCount": 0,
+    "stack": [
+      "Markdown"
+    ],
+    "evidence": [],
+    "url": "https://github.com/vineetkukreti/healthcare-and-life-sciences-projects/tree/HEAD/orby",
+    "ownership": "Personal repository",
+    "featured": false
+  },
+  {
+    "id": "healthcare-and-life-sciences-projects-pear-health-labs",
+    "path": "healthcare-and-life-sciences-projects/pear-health-labs",
+    "title": "Pear Health Labs — Personalized AI Fitness & Prevention Platform",
+    "category": "Healthcare",
+    "summary": "A company-inspired reference study: Pear Health Labs — Personalized AI Fitness & Prevention Platform.",
+    "architecture": "The project specification organizes the use case, proposed technology, target users and a possible implementation plan.",
+    "caveat": "Reference architecture, not a claim of affiliation with this company. Business metrics in the source specification are not results of this local project.",
+    "status": "Specification",
+    "sourceCount": 0,
+    "stack": [
+      "Markdown"
+    ],
+    "evidence": [],
+    "url": "https://github.com/vineetkukreti/healthcare-and-life-sciences-projects/tree/HEAD/pear-health-labs",
+    "ownership": "Personal repository",
+    "featured": false
+  },
+  {
+    "id": "healthcare-and-life-sciences-projects-quest-diagnostics",
+    "path": "healthcare-and-life-sciences-projects/quest-diagnostics",
+    "title": "Quest Diagnostics — Quest AI Companion (Lab Results Chat)",
+    "category": "Healthcare",
+    "summary": "A company-inspired reference study: Quest Diagnostics — Quest AI Companion (Lab Results Chat).",
+    "architecture": "The project specification organizes the use case, proposed technology, target users and a possible implementation plan.",
+    "caveat": "Reference architecture, not a claim of affiliation with this company. Business metrics in the source specification are not results of this local project.",
+    "status": "Specification",
+    "sourceCount": 0,
+    "stack": [
+      "Markdown"
+    ],
+    "evidence": [],
+    "url": "https://github.com/vineetkukreti/healthcare-and-life-sciences-projects/tree/HEAD/quest-diagnostics",
+    "ownership": "Personal repository",
+    "featured": false
+  },
+  {
+    "id": "healthcare-reforms-research-01-ehr-temporal-reasoning",
+    "path": "healthcare-reforms/research/01-ehr-temporal-reasoning",
+    "title": "Pre-Generation Temporal Grounding Reduces LLM Hallucination in Clinical Discharge Summary Synthesis",
+    "category": "Research",
+    "summary": "A computational research study exploring pre-generation temporal grounding reduces llm hallucination in clinical discharge summary synthesis.",
+    "architecture": "The local implementation includes run_experiment.py, src/data_loader.py, src/evaluate.py, src/llm_pipeline.py. Documentation describes the research question and planned evaluation.",
+    "caveat": "Research work in progress. The presence of code or paper drafts does not establish published results, independent validation or clinical readiness.",
+    "status": "Research code",
+    "sourceCount": 6,
+    "stack": [
+      "OpenAI API",
+      "Python"
+    ],
+    "evidence": [
+      {
+        "path": "run_experiment.py",
+        "symbols": [
+          "parse_args",
+          "_append_jsonl",
+          "_load_jsonl",
+          "_save_json",
+          "run_generation_phase"
+        ]
+      },
+      {
+        "path": "src/data_loader.py",
+        "symbols": [
+          "_count_words",
+          "_deident_ratio",
+          "_clean_note_text",
+          "load_admissions",
+          "load_patients"
+        ]
+      },
+      {
+        "path": "src/evaluate.py",
+        "symbols": [
+          "_eval_client",
+          "_llm_call",
+          "extract_temporal_claims_from_summary",
+          "_verify_temporal_claim_against_source",
+          "compute_temporal_accuracy_score"
+        ]
+      },
+      {
+        "path": "src/llm_pipeline.py",
+        "symbols": [
+          "_get_client",
+          "_call_openai",
+          "run_baseline_pipeline",
+          "run_grounded_pipeline",
+          "run_both_pipelines"
+        ]
+      },
+      {
+        "path": "src/temporal_extractor.py",
+        "symbols": [
+          "TemporalExpression",
+          "ClinicalEvent",
+          "Timeline",
+          "_resolve_hospital_day",
+          "_resolve_relative_offset"
+        ]
+      },
+      {
+        "path": "src/config.py",
+        "symbols": []
+      }
+    ],
+    "url": "https://github.com/vineetkukreti/healthcare-research-portfolio/tree/HEAD/research/01-ehr-temporal-reasoning",
+    "ownership": "Personal repository",
+    "featured": false
+  },
+  {
+    "id": "healthcare-reforms-research-02-rare-disease-phenotyping",
+    "path": "healthcare-reforms/research/02-rare-disease-phenotyping",
+    "title": "Temporal Phenotype Sequencing Improves Rare Disease Differential Diagnosis",
+    "category": "Research",
+    "summary": "A computational research study exploring temporal phenotype sequencing improves rare disease differential diagnosis.",
+    "architecture": "The local implementation includes run_pipeline.py, src/classifier.py, src/clinvar_parser.py, src/evaluate.py. Documentation describes the research question and planned evaluation.",
+    "caveat": "Research work in progress. The presence of code or paper drafts does not establish published results, independent validation or clinical readiness.",
+    "status": "Research code",
+    "sourceCount": 7,
+    "stack": [
+      "scikit-learn",
+      "Python"
+    ],
+    "evidence": [
+      {
+        "path": "run_pipeline.py",
+        "symbols": [
+          "setup_logging",
+          "_InterceptHandler",
+          "stage_download",
+          "_stream_download",
+          "stage_parse"
+        ]
+      },
+      {
+        "path": "src/classifier.py",
+        "symbols": [
+          "BagOfPhenotypesClassifier",
+          "_HPOSequenceDataset",
+          "_LSTMModel",
+          "TemporalLSTMClassifier",
+          "HMMClassifier"
+        ]
+      },
+      {
+        "path": "src/clinvar_parser.py",
+        "symbols": [
+          "DiseaseRecord",
+          "_extract_hpo_from_string",
+          "_normalise_disease_id",
+          "parse_clinvar_tsv",
+          "_iter_clinvar_sets"
+        ]
+      },
+      {
+        "path": "src/evaluate.py",
+        "symbols": [
+          "EvalResult",
+          "evaluate_classifier",
+          "evaluate_with_shuffled_control",
+          "compare_classifiers",
+          "save_results"
+        ]
+      },
+      {
+        "path": "src/hpo_loader.py",
+        "symbols": [
+          "HPOAnnotation",
+          "_download_file",
+          "download_hpo_files",
+          "load_hpo_obo",
+          "build_term_name_map"
+        ]
+      },
+      {
+        "path": "src/temporal_sequence_builder.py",
+        "symbols": [
+          "PhenotypeTimepoint",
+          "DiseaseSequence",
+          "_frequency_to_weight",
+          "build_disease_sequences",
+          "build_hpo_vocabulary"
+        ]
+      }
+    ],
+    "url": "https://github.com/vineetkukreti/healthcare-research-portfolio/tree/HEAD/research/02-rare-disease-phenotyping",
+    "ownership": "Personal repository",
+    "featured": false
+  },
+  {
+    "id": "healthcare-reforms-research-03-llm-clinical-safety",
+    "path": "healthcare-reforms/research/03-llm-clinical-safety",
+    "title": "Paraphrase Consistency vs. Clinical Accuracy in Frontier LLMs",
+    "category": "Research",
+    "summary": "A computational research study exploring paraphrase consistency vs. clinical accuracy in frontier llms.",
+    "architecture": "The local implementation includes run_benchmark.py, src/data_loader.py, src/metrics.py, src/model_evaluator.py. Documentation describes the research question and planned evaluation.",
+    "caveat": "Research work in progress. The presence of code or paper drafts does not establish published results, independent validation or clinical readiness.",
+    "status": "Research code",
+    "sourceCount": 8,
+    "stack": [
+      "scikit-learn",
+      "statsmodels",
+      "OpenAI API",
+      "Python"
+    ],
+    "evidence": [
+      {
+        "path": "run_benchmark.py",
+        "symbols": [
+          "parse_args",
+          "step_load_data",
+          "step_generate_paraphrases",
+          "step_evaluate_models",
+          "step_compute_metrics"
+        ]
+      },
+      {
+        "path": "src/data_loader.py",
+        "symbols": [
+          "load_medqa",
+          "_text_to_letter",
+          "_infer_category_medqa",
+          "load_medmcqa",
+          "load_pubmedqa"
+        ]
+      },
+      {
+        "path": "src/metrics.py",
+        "symbols": [
+          "_fleiss_kappa_for_variants",
+          "compute_fleiss_kappa_aggregate",
+          "_answer_to_idx",
+          "compute_question_metrics",
+          "compute_fleiss_kappa_per_model"
+        ]
+      },
+      {
+        "path": "src/model_evaluator.py",
+        "symbols": [
+          "_get_openai",
+          "_get_anthropic",
+          "_init_google",
+          "extract_answer",
+          "_query_gpt4o"
+        ]
+      },
+      {
+        "path": "src/paraphrase_generator.py",
+        "symbols": [
+          "_get_embedder",
+          "_get_openai",
+          "_call_gpt4o",
+          "_build_options_str",
+          "_parse_paraphrases"
+        ]
+      },
+      {
+        "path": "src/visualize.py",
+        "symbols": [
+          "_save",
+          "plot_consistency_vs_accuracy",
+          "plot_heatmap_model_by_category",
+          "plot_reliably_wrong_rate",
+          "plot_kappa_comparison"
+        ]
+      }
+    ],
+    "url": "https://github.com/vineetkukreti/healthcare-research-portfolio/tree/HEAD/research/03-llm-clinical-safety",
+    "ownership": "Personal repository",
+    "featured": false
+  },
+  {
+    "id": "healthcare-reforms-research-04-immunotherapy-immune-subtypes",
+    "path": "healthcare-reforms/research/04-immunotherapy-immune-subtypes",
+    "title": "Immune Subtype Boundary Tumors in TCGA: Transcriptomic Signatures and Checkpoint Response",
+    "category": "Research",
+    "summary": "A computational research study exploring immune subtype boundary tumors in tcga: transcriptomic signatures and checkpoint response.",
+    "architecture": "The local implementation includes run_analysis.py, src/boundary_detector.py, src/data_downloader.py, src/deconvolution.py. Documentation describes the research question and planned evaluation.",
+    "caveat": "Research work in progress. The presence of code or paper drafts does not establish published results, independent validation or clinical readiness.",
+    "status": "Research code",
+    "sourceCount": 7,
+    "stack": [
+      "scikit-learn",
+      "statsmodels",
+      "Python"
+    ],
+    "evidence": [
+      {
+        "path": "run_analysis.py",
+        "symbols": [
+          "stage_1_download",
+          "stage_2_time_act",
+          "stage_3_boundary_detection",
+          "stage_4_deconvolution",
+          "stage_5_survival"
+        ]
+      },
+      {
+        "path": "src/boundary_detector.py",
+        "symbols": [
+          "fuzzy_cmeans",
+          "BoundaryDetector",
+          "main"
+        ]
+      },
+      {
+        "path": "src/data_downloader.py",
+        "symbols": [
+          "_gdc_get",
+          "_gdc_post",
+          "get_rnaseq_manifest",
+          "download_rnaseq_files",
+          "_stream_to_file"
+        ]
+      },
+      {
+        "path": "src/deconvolution.py",
+        "symbols": [
+          "ssgsea_single_sample",
+          "compute_ssgsea_matrix",
+          "compute_ssgsea_gseapy",
+          "ImmuneDeconvolver",
+          "main"
+        ]
+      },
+      {
+        "path": "src/survival_analysis.py",
+        "symbols": [
+          "prepare_survival_dataframe",
+          "SurvivalAnalyzer",
+          "_add_risk_table",
+          "compute_restricted_mean_survival_time",
+          "main"
+        ]
+      },
+      {
+        "path": "src/time_act_scorer.py",
+        "symbols": [
+          "TimeActScorer",
+          "main"
+        ]
+      }
+    ],
+    "url": "https://github.com/vineetkukreti/healthcare-research-portfolio/tree/HEAD/research/04-immunotherapy-immune-subtypes",
+    "ownership": "Personal repository",
+    "featured": false
+  },
+  {
+    "id": "healthcare-reforms-research-05-drug-repurposing-hetionet",
+    "path": "healthcare-reforms/research/05-drug-repurposing-hetionet",
+    "title": "Hetionet 2.0: Updated Biomedical Knowledge Graph for Drug Repurposing",
+    "category": "Research",
+    "summary": "A computational research study exploring hetionet 2.0: updated biomedical knowledge graph for drug repurposing.",
+    "architecture": "The local implementation includes run_pipeline.py, src/cold_start_split.py, src/embeddings.py, src/evaluate.py. Documentation describes the research question and planned evaluation.",
+    "caveat": "Research work in progress. The presence of code or paper drafts does not establish published results, independent validation or clinical readiness.",
+    "status": "Research code",
+    "sourceCount": 7,
+    "stack": [
+      "SQLAlchemy",
+      "scikit-learn",
+      "Python"
+    ],
+    "evidence": [
+      {
+        "path": "run_pipeline.py",
+        "symbols": [
+          "step_build_graph",
+          "step_compute_embeddings",
+          "step_split",
+          "step_train",
+          "step_evaluate"
+        ]
+      },
+      {
+        "path": "src/cold_start_split.py",
+        "symbols": [
+          "compute_disease_drug_counts",
+          "identify_cold_start_diseases",
+          "extract_prediction_edges",
+          "create_splits",
+          "describe_cold_diseases"
+        ]
+      },
+      {
+        "path": "src/embeddings.py",
+        "symbols": [
+          "_load_graph_and_map",
+          "train_transe",
+          "_node_text",
+          "compute_biomedbert_embeddings",
+          "HybridProjection"
+        ]
+      },
+      {
+        "path": "src/evaluate.py",
+        "symbols": [
+          "compute_metrics",
+          "RephetioBaseline",
+          "TransEDRKGBaseline",
+          "run_full_evaluation",
+          "_print_results_table"
+        ]
+      },
+      {
+        "path": "src/gnn_model.py",
+        "symbols": [
+          "build_pyg_heterodata",
+          "HGTEncoder",
+          "MLPDecoder",
+          "DotDecoder",
+          "HetionetGNN"
+        ]
+      },
+      {
+        "path": "src/graph_builder.py",
+        "symbols": [
+          "_download_if_missing",
+          "_normalise_drugbank_id",
+          "load_hetionet_v1",
+          "_drugbank_ns",
+          "load_drugbank"
+        ]
+      }
+    ],
+    "url": "https://github.com/vineetkukreti/healthcare-research-portfolio/tree/HEAD/research/05-drug-repurposing-hetionet",
+    "ownership": "Personal repository",
+    "featured": false
+  },
+  {
+    "id": "healthcare-reforms-research-06-clinical-trial-dropout",
+    "path": "healthcare-reforms/research/06-clinical-trial-dropout",
+    "title": "Multi-Task LLM for Clinical Trial Outcome Prediction",
+    "category": "Research",
+    "summary": "A computational research study exploring multi-task llm for clinical trial outcome prediction.",
+    "architecture": "The local implementation includes run_experiment.py, src/data_downloader.py, src/evaluate.py, src/feature_extractor.py. Documentation describes the research question and planned evaluation.",
+    "caveat": "Research work in progress. The presence of code or paper drafts does not establish published results, independent validation or clinical readiness.",
+    "status": "Research code",
+    "sourceCount": 7,
+    "stack": [
+      "scikit-learn",
+      "XGBoost",
+      "OpenAI API",
+      "Python"
+    ],
+    "evidence": [
+      {
+        "path": "run_experiment.py",
+        "symbols": [
+          "step_download",
+          "step_features",
+          "step_xgboost",
+          "step_singletask_bert",
+          "step_multitask"
+        ]
+      },
+      {
+        "path": "src/data_downloader.py",
+        "symbols": [
+          "download_trialbench",
+          "_load_trialbench_from_local",
+          "ClinicalTrialsGovDownloader",
+          "_compute_dropout_rate",
+          "_map_failure_reason"
+        ]
+      },
+      {
+        "path": "src/evaluate.py",
+        "symbols": [
+          "regression_metrics",
+          "classification_metrics",
+          "expected_calibration_error",
+          "compute_all_metrics",
+          "bootstrap_ci"
+        ]
+      },
+      {
+        "path": "src/feature_extractor.py",
+        "symbols": [
+          "build_protocol_text",
+          "TrialTextDataset",
+          "extract_biobert_embeddings",
+          "TabularFeatureExtractor",
+          "extract_labels"
+        ]
+      },
+      {
+        "path": "src/multitask_model.py",
+        "symbols": [
+          "TrialMultiTaskDataset",
+          "TaskHead",
+          "TabularProjector",
+          "MultiTaskClinicalTrialModel",
+          "MultiTaskLoss"
+        ]
+      },
+      {
+        "path": "src/single_task_baselines.py",
+        "symbols": [
+          "XGBoostBaseline",
+          "_sample_xgb_params",
+          "SingleTaskBERTDataset",
+          "SingleTaskBERTModel",
+          "SingleTaskBERTTrainer"
+        ]
+      }
+    ],
+    "url": "https://github.com/vineetkukreti/healthcare-research-portfolio/tree/HEAD/research/06-clinical-trial-dropout",
+    "ownership": "Personal repository",
+    "featured": false
+  },
+  {
+    "id": "healthcare-reforms-research-07-sepsis-early-warning",
+    "path": "healthcare-reforms/research/07-sepsis-early-warning",
+    "title": "Phenotype-Conditioned Sepsis Early Warning",
+    "category": "Research",
+    "summary": "A computational research study exploring phenotype-conditioned sepsis early warning.",
+    "architecture": "The local implementation includes run_pipeline.py, src/early_warning_model.py, src/evaluate.py, src/mimic_loader.py. Documentation describes the research question and planned evaluation.",
+    "caveat": "Research work in progress. The presence of code or paper drafts does not establish published results, independent validation or clinical readiness.",
+    "status": "Research code",
+    "sourceCount": 7,
+    "stack": [
+      "scikit-learn",
+      "statsmodels",
+      "Python"
+    ],
+    "evidence": [
+      {
+        "path": "run_pipeline.py",
+        "symbols": [
+          "setup_logging",
+          "step1_load_mimic",
+          "step2_classify_phenotypes",
+          "step3_train_lstm",
+          "step4_optimize_thresholds"
+        ]
+      },
+      {
+        "path": "src/early_warning_model.py",
+        "symbols": [
+          "SepsisTimeSeriesDataset",
+          "build_windows",
+          "TemporalAttention",
+          "SepsisLSTM",
+          "compute_pos_weight"
+        ]
+      },
+      {
+        "path": "src/evaluate.py",
+        "symbols": [
+          "compute_auroc_auprc",
+          "ppv_at_fixed_sensitivity",
+          "false_alarms_per_patient_day_by_phenotype",
+          "net_benefit",
+          "run_decision_curve_analysis"
+        ]
+      },
+      {
+        "path": "src/mimic_loader.py",
+        "symbols": [
+          "_check_file_exists",
+          "fahrenheit_to_celsius",
+          "compute_pao2_fio2",
+          "compute_shock_index",
+          "compute_pulse_pressure"
+        ]
+      },
+      {
+        "path": "src/phenotype_classifier.py",
+        "symbols": [
+          "extract_onset_features",
+          "engineer_phenotype_features",
+          "SepsisPhenotypeClassifier",
+          "validate_clusters",
+          "statistical_comparison"
+        ]
+      },
+      {
+        "path": "src/threshold_optimizer.py",
+        "symbols": [
+          "find_threshold_at_sensitivity",
+          "find_threshold_maximize_f1",
+          "compute_metrics_at_threshold",
+          "compute_false_alarms_per_patient_day",
+          "bootstrap_threshold_metrics"
+        ]
+      }
+    ],
+    "url": "https://github.com/vineetkukreti/healthcare-research-portfolio/tree/HEAD/research/07-sepsis-early-warning",
+    "ownership": "Personal repository",
+    "featured": false
+  },
+  {
+    "id": "healthcare-reforms-research-08-pan-cancer-neural-invasion",
+    "path": "healthcare-reforms/research/08-pan-cancer-neural-invasion",
+    "title": "NRP2/TGFBI Schwann Cell Signature Improves Pan-Cancer Perineural Invasion Classification in TCGA",
+    "category": "Research",
+    "summary": "A computational research study exploring nrp2/tgfbi schwann cell signature improves pan-cancer perineural invasion classification in tcga.",
+    "architecture": "The local implementation includes run_analysis.py, src/classifier.py, src/pan_cancer_analysis.py, src/schwann_signature.py. Documentation describes the research question and planned evaluation.",
+    "caveat": "Research work in progress. The presence of code or paper drafts does not establish published results, independent validation or clinical readiness.",
+    "status": "Research code",
+    "sourceCount": 8,
+    "stack": [
+      "scikit-learn",
+      "statsmodels",
+      "Python"
+    ],
+    "evidence": [
+      {
+        "path": "run_analysis.py",
+        "symbols": [
+          "parse_args",
+          "main",
+          "_save_consolidated_results",
+          "_print_final_report"
+        ]
+      },
+      {
+        "path": "src/classifier.py",
+        "symbols": [
+          "extract_proliferation_features",
+          "extract_schwann_features",
+          "extract_pni_score_feature",
+          "build_labels",
+          "build_logistic_pipeline"
+        ]
+      },
+      {
+        "path": "src/pan_cancer_analysis.py",
+        "symbols": [
+          "analyze_single_cancer",
+          "_survival_analysis",
+          "_detect_col",
+          "_pathway_enrichment",
+          "correlate_with_literature_pni_rates"
+        ]
+      },
+      {
+        "path": "src/schwann_signature.py",
+        "symbols": [
+          "_ssgsea_single_sample",
+          "compute_ssgsea",
+          "compute_mean_zscore",
+          "compute_pni_score",
+          "compute_module_scores"
+        ]
+      },
+      {
+        "path": "src/tcga_downloader.py",
+        "symbols": [
+          "_download_xena_expression",
+          "_download_xena_survival",
+          "_is_tumor_sample",
+          "_gdc_get",
+          "_gdc_post"
+        ]
+      },
+      {
+        "path": "src/visualize.py",
+        "symbols": [
+          "plot_pni_score_heatmap",
+          "plot_waterfall_nes",
+          "plot_km_curves",
+          "plot_forest_hr",
+          "plot_classifier_comparison"
+        ]
+      }
+    ],
+    "url": "https://github.com/vineetkukreti/healthcare-research-portfolio/tree/HEAD/research/08-pan-cancer-neural-invasion",
+    "ownership": "Personal repository",
+    "featured": false
+  },
+  {
+    "id": "healthcare-reforms-research-09-pathology-scanner-bias",
+    "path": "healthcare-reforms/research/09-pathology-scanner-bias",
+    "title": "Test-Time Color Normalization Reduces Scanner-Site Bias in Computational Pathology Without Model Retraining",
+    "category": "Research",
+    "summary": "A computational research study exploring test-time color normalization reduces scanner-site bias in computational pathology without model retraining.",
+    "architecture": "The local implementation includes run_experiment.py, src/bias_evaluator.py, src/color_normalizer.py, src/data_loader.py. Documentation describes the research question and planned evaluation.",
+    "caveat": "Research work in progress. The presence of code or paper drafts does not establish published results, independent validation or clinical readiness.",
+    "status": "Research code",
+    "sourceCount": 7,
+    "stack": [
+      "scikit-learn",
+      "Python"
+    ],
+    "evidence": [
+      {
+        "path": "run_experiment.py",
+        "symbols": [
+          "setup_logging",
+          "stage_extract_patches",
+          "_generate_synthetic_patches",
+          "_make_synthetic_he_patch",
+          "_generate_synthetic_reference"
+        ]
+      },
+      {
+        "path": "src/bias_evaluator.py",
+        "symbols": [
+          "compute_auc_recovery",
+          "bootstrap_auc",
+          "measure_normalization_latency",
+          "BiasEvaluator"
+        ]
+      },
+      {
+        "path": "src/color_normalizer.py",
+        "symbols": [
+          "rgb_to_od",
+          "od_to_rgb",
+          "normalize_stain_vector",
+          "BaseNormalizer",
+          "MacenkoNormalizer"
+        ]
+      },
+      {
+        "path": "src/data_loader.py",
+        "symbols": [
+          "parse_center_from_filename",
+          "get_scanner_info",
+          "get_mpp_from_slide",
+          "compute_downsample_factor",
+          "get_tissue_mask"
+        ]
+      },
+      {
+        "path": "src/patch_classifier.py",
+        "symbols": [
+          "build_resnet50",
+          "PatchClassifier",
+          "evaluate_cross_scanner",
+          "measure_inference_latency"
+        ]
+      },
+      {
+        "path": "src/visualize.py",
+        "symbols": [
+          "set_publication_style",
+          "save_figure",
+          "plot_auc_heatmap",
+          "plot_auc_by_method_and_center",
+          "plot_auc_recovery"
+        ]
+      }
+    ],
+    "url": "https://github.com/vineetkukreti/healthcare-research-portfolio/tree/HEAD/research/09-pathology-scanner-bias",
+    "ownership": "Personal repository",
+    "featured": false
+  },
+  {
+    "id": "healthcare-reforms-research-10-federated-rare-cancer",
+    "path": "healthcare-reforms/research/10-federated-rare-cancer",
+    "title": "Federated Rare Cancer Research",
+    "category": "Research",
+    "summary": "An experimental federated-learning workflow for rare-cancer research.",
+    "architecture": "A run_federated.py entry point coordinates source modules for a federated research experiment. The directory includes requirements and paper, figure and result folders.",
+    "caveat": "Research implementation; the local presence of experiment artifacts does not verify privacy guarantees, generalization or published performance.",
+    "status": "Research code",
+    "sourceCount": 7,
+    "stack": [
+      "scikit-learn",
+      "statsmodels",
+      "Python"
+    ],
+    "evidence": [
+      {
+        "path": "run_federated.py",
+        "symbols": [
+          "get_device",
+          "make_client_fn",
+          "make_strategy",
+          "build_round_metrics_tracker",
+          "run_federated_simulation"
+        ]
+      },
+      {
+        "path": "src/evaluate.py",
+        "symbols": [
+          "predict_on_loader",
+          "compute_classification_metrics",
+          "Evaluator",
+          "compute_federated_gap",
+          "_algorithm_display_name"
+        ]
+      },
+      {
+        "path": "src/federated_algorithms.py",
+        "symbols": [
+          "local_train",
+          "local_evaluate",
+          "FedAvgClient",
+          "FedProxClient",
+          "SCAFFOLDClient"
+        ]
+      },
+      {
+        "path": "src/federated_simulator.py",
+        "symbols": [
+          "ExpressionDataset",
+          "split_by_tss",
+          "split_by_dirichlet",
+          "_log_client_stats",
+          "encode_labels"
+        ]
+      },
+      {
+        "path": "src/models.py",
+        "symbols": [
+          "FocalLoss",
+          "MLP",
+          "GeneGroupEmbedding",
+          "ShallowTransformer",
+          "ResBlock1D"
+        ]
+      },
+      {
+        "path": "src/tcga_downloader.py",
+        "symbols": [
+          "query_gdc_files",
+          "build_manifest",
+          "download_files_via_api",
+          "_parse_filename",
+          "load_expression_matrix"
+        ]
+      }
+    ],
+    "url": "https://github.com/vineetkukreti/healthcare-research-portfolio/tree/HEAD/research/10-federated-rare-cancer",
+    "ownership": "Personal repository",
+    "featured": false
+  },
+  {
+    "id": "healthcare-reforms-research-11-mental-health-nlp",
+    "path": "healthcare-reforms/research/11-mental-health-nlp",
+    "title": "Cross-Lingual Depression and Anxiety Detection",
+    "category": "Research",
+    "summary": "A computational research study exploring cross-lingual depression and anxiety detection.",
+    "architecture": "The local implementation includes run_benchmark.py, src/cross_lingual_analysis.py, src/cultural_adaptation.py, src/data_loader.py. Documentation describes the research question and planned evaluation.",
+    "caveat": "Research work in progress. The presence of code or paper drafts does not establish published results, independent validation or clinical readiness.",
+    "status": "Research code",
+    "sourceCount": 6,
+    "stack": [
+      "scikit-learn",
+      "statsmodels",
+      "OpenAI API",
+      "Python"
+    ],
+    "evidence": [
+      {
+        "path": "run_benchmark.py",
+        "symbols": [
+          "parse_args",
+          "print_banner",
+          "print_dataset_summary",
+          "print_results_table",
+          "main"
+        ]
+      },
+      {
+        "path": "src/cross_lingual_analysis.py",
+        "symbols": [
+          "build_performance_table",
+          "print_performance_table",
+          "compute_transfer_gap",
+          "plot_transfer_gap",
+          "analyse_errors"
+        ]
+      },
+      {
+        "path": "src/cultural_adaptation.py",
+        "symbols": [
+          "MultilingualEmbedder",
+          "build_symptom_embedding_map",
+          "compute_language_centroid_similarity",
+          "plot_symptom_similarity_heatmap",
+          "identify_cultural_expressions"
+        ]
+      },
+      {
+        "path": "src/data_loader.py",
+        "symbols": [
+          "_make_record",
+          "_normalise_label",
+          "_generate_synthetic_records",
+          "CLEFeRisk2025Loader",
+          "MultiWDLoader"
+        ]
+      },
+      {
+        "path": "src/model_evaluator.py",
+        "symbols": [
+          "EvalResult",
+          "compute_metrics_from_arrays",
+          "_hf_compute_metrics",
+          "df_to_hf_dataset",
+          "EncoderFineTuner"
+        ]
+      },
+      {
+        "path": "src/config.py",
+        "symbols": [
+          "DatasetConfig",
+          "ModelConfig",
+          "get_dataset_path",
+          "get_checkpoint_path",
+          "get_results_path"
+        ]
+      }
+    ],
+    "url": "https://github.com/vineetkukreti/healthcare-research-portfolio/tree/HEAD/research/11-mental-health-nlp",
+    "ownership": "Personal repository",
+    "featured": false
+  },
+  {
+    "id": "healthcare-reforms-research-12-genomic-llm-rare-variants",
+    "path": "healthcare-reforms/research/12-genomic-llm-rare-variants",
+    "title": "LLM-Augmented Rare Variant Functional Annotation",
+    "category": "Research",
+    "summary": "A computational research study exploring llm-augmented rare variant functional annotation.",
+    "architecture": "The local implementation includes run_pipeline.py, src/acmg_feature_extractor.py, src/clinvar_downloader.py, src/gnomad_loader.py. Documentation describes the research question and planned evaluation.",
+    "caveat": "Research work in progress. The presence of code or paper drafts does not establish published results, independent validation or clinical readiness.",
+    "status": "Research code",
+    "sourceCount": 7,
+    "stack": [
+      "scikit-learn",
+      "XGBoost",
+      "statsmodels",
+      "OpenAI API",
+      "Python"
+    ],
+    "evidence": [
+      {
+        "path": "run_pipeline.py",
+        "symbols": [
+          "stage_download",
+          "stage_parse",
+          "stage_prepare_training_data",
+          "stage_train_bert",
+          "stage_train_xgboost"
+        ]
+      },
+      {
+        "path": "src/acmg_feature_extractor.py",
+        "symbols": [
+          "ComputationalScores",
+          "ACMGFeatures",
+          "NegationDetector",
+          "ComputationalScoreExtractor",
+          "ACMGFeatureExtractor"
+        ]
+      },
+      {
+        "path": "src/clinvar_downloader.py",
+        "symbols": [
+          "_download_file",
+          "download_all",
+          "ClinVarVCFParser",
+          "ClinVarXMLParser",
+          "ClinVarVariantSummaryParser"
+        ]
+      },
+      {
+        "path": "src/gnomad_loader.py",
+        "symbols": [
+          "PopulationAF",
+          "AlleleFrequencyResult",
+          "GeneConstraint",
+          "classify_by_frequency",
+          "GnomADGraphQLClient"
+        ]
+      },
+      {
+        "path": "src/llm_classifier.py",
+        "symbols": [
+          "BERTVUSClassifier",
+          "GPT4oVUSClassifier",
+          "XGBoostACMGClassifier",
+          "VUSEnsembleClassifier",
+          "prepare_training_data"
+        ]
+      },
+      {
+        "path": "src/vus_reclassifier.py",
+        "symbols": [
+          "ReclassificationResult",
+          "VUSReclassifier",
+          "validate_against_expert_panel",
+          "generate_gene_report",
+          "_get_gene_clinical_relevance"
+        ]
+      }
+    ],
+    "url": "https://github.com/vineetkukreti/healthcare-research-portfolio/tree/HEAD/research/12-genomic-llm-rare-variants",
+    "ownership": "Personal repository",
+    "featured": false
+  },
+  {
+    "id": "healthcare-reforms-research-13-icu-los-prediction",
+    "path": "healthcare-reforms/research/13-icu-los-prediction",
+    "title": "Discharge Destination-Conditioned ICU Length of Stay Prediction Improves Bed Management Planning",
+    "category": "Research",
+    "summary": "A computational research study exploring discharge destination-conditioned icu length of stay prediction improves bed management planning.",
+    "architecture": "The local implementation includes run_experiment.py, src/calibration.py, src/feature_engineering.py, src/joint_model.py. Documentation describes the research question and planned evaluation.",
+    "caveat": "Research work in progress. The presence of code or paper drafts does not establish published results, independent validation or clinical readiness.",
+    "status": "Research code",
+    "sourceCount": 6,
+    "stack": [
+      "scikit-learn",
+      "XGBoost",
+      "statsmodels",
+      "Python"
+    ],
+    "evidence": [
+      {
+        "path": "run_experiment.py",
+        "symbols": [
+          "generate_synthetic_data",
+          "print_results_table",
+          "run_pipeline",
+          "parse_args"
+        ]
+      },
+      {
+        "path": "src/calibration.py",
+        "symbols": [
+          "compute_pi_coverage",
+          "plot_pi_calibration",
+          "compute_destination_calibration",
+          "compute_ece",
+          "recalibrate_probabilities"
+        ]
+      },
+      {
+        "path": "src/feature_engineering.py",
+        "symbols": [
+          "_linear_trend",
+          "aggregate_vitals",
+          "aggregate_labs",
+          "compute_sofa",
+          "_check_icd_match"
+        ]
+      },
+      {
+        "path": "src/joint_model.py",
+        "symbols": [
+          "_encode_destination",
+          "_compute_class_weights",
+          "_sample_weight_array",
+          "compute_metrics_los",
+          "compute_metrics_destination"
+        ]
+      },
+      {
+        "path": "src/mimic_loader.py",
+        "symbols": [
+          "_flatten_itemid_list",
+          "_clip_to_reference",
+          "_read_csv",
+          "build_cohort",
+          "load_chartevents"
+        ]
+      },
+      {
+        "path": "src/config.py",
+        "symbols": []
+      }
+    ],
+    "url": "https://github.com/vineetkukreti/healthcare-research-portfolio/tree/HEAD/research/13-icu-los-prediction",
+    "ownership": "Personal repository",
+    "featured": false
+  },
+  {
+    "id": "healthcare-reforms-research-14-social-determinants-health",
+    "path": "healthcare-reforms/research/14-social-determinants-health",
+    "title": "Causal Modeling of Social Determinants of Health: From EHR SDOH Extraction to Readmission Risk Causal Pathways",
+    "category": "Research",
+    "summary": "A computational research study exploring causal modeling of social determinants of health: from ehr sdoh extraction to readmission risk causal pathways.",
+    "architecture": "The local implementation includes run_analysis.py, src/causal_dag.py, src/propensity_model.py, src/sdoh_extractor.py. Documentation describes the research question and planned evaluation.",
+    "caveat": "Research work in progress. The presence of code or paper drafts does not establish published results, independent validation or clinical readiness.",
+    "status": "Research code",
+    "sourceCount": 6,
+    "stack": [
+      "SQLAlchemy",
+      "scikit-learn",
+      "statsmodels",
+      "Python"
+    ],
+    "evidence": [
+      {
+        "path": "run_analysis.py",
+        "symbols": [
+          "build_cohort",
+          "_build_synthetic_cohort",
+          "_build_mimic_cohort",
+          "extract_sdoh",
+          "engineer_features"
+        ]
+      },
+      {
+        "path": "src/causal_dag.py",
+        "symbols": [
+          "build_sdoh_dag_gml",
+          "build_sdoh_dag_networkx",
+          "get_backdoor_paths",
+          "visualize_dag",
+          "SDOHCausalModel"
+        ]
+      },
+      {
+        "path": "src/propensity_model.py",
+        "symbols": [
+          "compute_smd",
+          "_compute_smd_continuous",
+          "build_feature_preprocessor",
+          "PropensityModel",
+          "plot_propensity_score_overlap"
+        ]
+      },
+      {
+        "path": "src/sdoh_extractor.py",
+        "symbols": [
+          "_normalize_icd_code",
+          "_build_icd_prefix_map",
+          "classify_icd_code",
+          "NegationDetector",
+          "ICDSDOHExtractor"
+        ]
+      },
+      {
+        "path": "src/sensitivity_analysis.py",
+        "symbols": [
+          "compute_evalue",
+          "ate_to_risk_ratio",
+          "RefutationResult",
+          "ManualRefuter",
+          "DoWhyRefuter"
+        ]
+      },
+      {
+        "path": "src/config.py",
+        "symbols": [
+          "MIMICConfig"
+        ]
+      }
+    ],
+    "url": "https://github.com/vineetkukreti/healthcare-research-portfolio/tree/HEAD/research/14-social-determinants-health",
+    "ownership": "Personal repository",
+    "featured": false
+  },
+  {
+    "id": "healthcare-reforms-research-15-alzheimers-multiomics",
+    "path": "healthcare-reforms/research/15-alzheimers-multiomics",
+    "title": "Multi-Omics Integration of snRNA-seq and Proteomics Identifies Novel Alzheimer's Disease Cell-Type-Specific Protein-Gene Regulatory Axes in ROSMAP",
+    "category": "Research",
+    "summary": "A computational research study exploring multi-omics integration of snrna-seq and proteomics identifies novel alzheimer's disease cell-type-specific protein-gene regulatory axes in rosmap.",
+    "architecture": "The local implementation includes run_analysis.py, src/cell_type_analysis.py, src/mofa_integration.py, src/proteomics_processor.py. Documentation describes the research question and planned evaluation.",
+    "caveat": "Research work in progress. The presence of code or paper drafts does not establish published results, independent validation or clinical readiness.",
+    "status": "Research code",
+    "sourceCount": 6,
+    "stack": [
+      "Python"
+    ],
+    "evidence": [
+      {
+        "path": "run_analysis.py",
+        "symbols": [
+          "StepTimer",
+          "run_step_snrnaseq",
+          "run_step_proteomics",
+          "run_step_mofa",
+          "run_step_cell_type_analysis"
+        ]
+      },
+      {
+        "path": "src/cell_type_analysis.py",
+        "symbols": [
+          "prepare_pydeseq2_inputs",
+          "run_pydeseq2_cell_type",
+          "run_all_celltype_deg",
+          "run_protein_differential_abundance",
+          "compute_protein_gene_spearman"
+        ]
+      },
+      {
+        "path": "src/mofa_integration.py",
+        "symbols": [
+          "prepare_mofa_views",
+          "align_views_to_donors",
+          "train_mofa_model",
+          "load_mofa_model",
+          "associate_factors_with_phenotypes"
+        ]
+      },
+      {
+        "path": "src/proteomics_processor.py",
+        "symbols": [
+          "download_rosmap_proteomics",
+          "load_proteomics_matrix",
+          "analyze_missing_values",
+          "_plot_missing_heatmap",
+          "log2_transform"
+        ]
+      },
+      {
+        "path": "src/snrnaseq_processor.py",
+        "symbols": [
+          "download_rosmap_snrnaseq",
+          "load_clinical_metadata",
+          "load_per_donor_matrices",
+          "attach_clinical_metadata",
+          "run_qc"
+        ]
+      },
+      {
+        "path": "src/config.py",
+        "symbols": [
+          "validate_config"
+        ]
+      }
+    ],
+    "url": "https://github.com/vineetkukreti/healthcare-research-portfolio/tree/HEAD/research/15-alzheimers-multiomics",
+    "ownership": "Personal repository",
+    "featured": false
+  },
+  {
+    "id": "healthcare-reforms-research-16-antibiotic-resistance",
+    "path": "healthcare-reforms/research/16-antibiotic-resistance",
+    "title": "Admission Gut Microbiome Composition Predicts Hospital-Acquired Antibiotic Resistance Emergence",
+    "category": "Research",
+    "summary": "A computational research study exploring admission gut microbiome composition predicts hospital-acquired antibiotic resistance emergence.",
+    "architecture": "The local implementation includes run_pipeline.py, src/amr_predictor.py, src/feature_fusion.py, src/microbiome_processor.py. Documentation describes the research question and planned evaluation.",
+    "caveat": "Research work in progress. The presence of code or paper drafts does not establish published results, independent validation or clinical readiness.",
+    "status": "Research code",
+    "sourceCount": 7,
+    "stack": [
+      "scikit-learn",
+      "XGBoost",
+      "statsmodels",
+      "Python"
+    ],
+    "evidence": [
+      {
+        "path": "run_pipeline.py",
+        "symbols": [
+          "run_demo",
+          "run_full_pipeline",
+          "parse_args",
+          "main"
+        ]
+      },
+      {
+        "path": "src/amr_predictor.py",
+        "symbols": [
+          "delong_test",
+          "expected_calibration_error",
+          "ppv_at_top_k",
+          "preprocess_fold",
+          "apply_smote"
+        ]
+      },
+      {
+        "path": "src/feature_fusion.py",
+        "symbols": [
+          "load_features",
+          "align_features",
+          "get_clinical_feature_columns",
+          "get_microbiome_feature_columns",
+          "FeaturePreprocessor"
+        ]
+      },
+      {
+        "path": "src/microbiome_processor.py",
+        "symbols": [
+          "shannon_entropy",
+          "simpson_index",
+          "chao1_richness",
+          "compute_alpha_diversity",
+          "rarefy"
+        ]
+      },
+      {
+        "path": "src/mimic_amr_loader.py",
+        "symbols": [
+          "_load_csv",
+          "load_admissions_cohort",
+          "_parse_microbiology_events",
+          "_is_resistant",
+          "_org_matches"
+        ]
+      },
+      {
+        "path": "src/__init__.py",
+        "symbols": []
+      }
+    ],
+    "url": "https://github.com/vineetkukreti/healthcare-research-portfolio/tree/HEAD/research/16-antibiotic-resistance",
+    "ownership": "Personal repository",
+    "featured": false
+  },
+  {
+    "id": "healthcare-reforms-research-17-surgical-outcome-prediction",
+    "path": "healthcare-reforms/research/17-surgical-outcome-prediction",
+    "title": "Machine Learning Predicts Differential Outcomes of Laparoscopic vs Open Surgery: A NSQIP-Based Decision Support Tool",
+    "category": "Research",
+    "summary": "A computational research study exploring machine learning predicts differential outcomes of laparoscopic vs open surgery: a nsqip-based decision support tool.",
+    "architecture": "The local implementation includes run_analysis.py, src/approach_specific_models.py, src/decision_curve.py, src/feature_engineering.py. Documentation describes the research question and planned evaluation.",
+    "caveat": "Research work in progress. The presence of code or paper drafts does not establish published results, independent validation or clinical readiness.",
+    "status": "Research code",
+    "sourceCount": 7,
+    "stack": [
+      "scikit-learn",
+      "XGBoost",
+      "statsmodels",
+      "Python"
+    ],
+    "evidence": [
+      {
+        "path": "run_analysis.py",
+        "symbols": [
+          "parse_args",
+          "stage_load",
+          "stage_features",
+          "stage_propensity",
+          "stage_models"
+        ]
+      },
+      {
+        "path": "src/approach_specific_models.py",
+        "symbols": [
+          "compute_metrics",
+          "bootstrap_ci",
+          "_xgb_objective",
+          "_lgbm_objective",
+          "ApproachSpecificModel"
+        ]
+      },
+      {
+        "path": "src/decision_curve.py",
+        "symbols": [
+          "net_benefit_model",
+          "net_benefit_treat_all",
+          "net_benefit_treat_none",
+          "compute_dca_curve",
+          "bootstrap_dca_ci"
+        ]
+      },
+      {
+        "path": "src/feature_engineering.py",
+        "symbols": [
+          "compute_bmi",
+          "compute_obesity_flags",
+          "compute_diabetes_flags",
+          "compute_mfi5",
+          "compute_asa_flags"
+        ]
+      },
+      {
+        "path": "src/nsqip_loader.py",
+        "symbols": [
+          "_find_column",
+          "_harmonize_columns",
+          "load_puf_year",
+          "load_puf_multi_year",
+          "filter_to_procedures"
+        ]
+      },
+      {
+        "path": "src/propensity_adjustment.py",
+        "symbols": [
+          "PropensityScoreEstimator",
+          "compute_iptw_weights",
+          "effective_sample_size",
+          "standardized_mean_difference",
+          "balance_table"
+        ]
+      }
+    ],
+    "url": "https://github.com/vineetkukreti/healthcare-research-portfolio/tree/HEAD/research/17-surgical-outcome-prediction",
+    "ownership": "Personal repository",
+    "featured": false
+  },
+  {
+    "id": "healthcare-reforms-research-18-radiology-report-nlp",
+    "path": "healthcare-reforms/research/18-radiology-report-nlp",
+    "title": "Cross-Modality Radiology Report Fusion",
+    "category": "Research",
+    "summary": "A computational research study exploring cross-modality radiology report fusion.",
+    "architecture": "The local implementation includes run_pipeline.py, src/cross_modal_harmonizer.py, src/data_loader.py, src/evaluate.py. Documentation describes the research question and planned evaluation.",
+    "caveat": "Research work in progress. The presence of code or paper drafts does not establish published results, independent validation or clinical readiness.",
+    "status": "Research code",
+    "sourceCount": 7,
+    "stack": [
+      "Python"
+    ],
+    "evidence": [
+      {
+        "path": "run_pipeline.py",
+        "symbols": [
+          "RadiologyNLPPipeline",
+          "_infer_body_region",
+          "run_training",
+          "run_inference",
+          "_print_prediction_summary"
+        ]
+      },
+      {
+        "path": "src/cross_modal_harmonizer.py",
+        "symbols": [
+          "RadLexOntology",
+          "EmbeddingMatcher",
+          "CrossModalHarmonizer",
+          "_demo"
+        ]
+      },
+      {
+        "path": "src/data_loader.py",
+        "symbols": [
+          "parse_report_sections",
+          "detect_modality_from_text",
+          "MIMICCXRLoader",
+          "MIMICIVRadiologyLoader",
+          "_assign_splits"
+        ]
+      },
+      {
+        "path": "src/evaluate.py",
+        "symbols": [
+          "evaluate_modality_classification",
+          "_plot_confusion_matrix",
+          "EntitySpan",
+          "compute_ner_metrics",
+          "_log_ner_results"
+        ]
+      },
+      {
+        "path": "src/finding_extractor.py",
+        "symbols": [
+          "ModalityConditionedNER",
+          "NERDataset",
+          "NERTrainer",
+          "FindingExtractor",
+          "_compute_entity_f1"
+        ]
+      },
+      {
+        "path": "src/modality_classifier.py",
+        "symbols": [
+          "ModalityDataset",
+          "RuleBasedModalityClassifier",
+          "DistilBERTModalityClassifier",
+          "EnsembleModalityClassifier",
+          "prepare_training_data_from_df"
+        ]
+      }
+    ],
+    "url": "https://github.com/vineetkukreti/healthcare-research-portfolio/tree/HEAD/research/18-radiology-report-nlp",
+    "ownership": "Personal repository",
+    "featured": false
+  },
+  {
+    "id": "healthcare-reforms-research-19-pharmacovigilance",
+    "path": "healthcare-reforms/research/19-pharmacovigilance",
+    "title": "LLM-Based Adverse Event Signal Detection in FDA FAERS",
+    "category": "Research",
+    "summary": "A computational research study exploring llm-based adverse event signal detection in fda faers.",
+    "architecture": "The local implementation includes run_pipeline.py, src/disproportionality.py, src/faers_downloader.py, src/llm_signal_detector.py. Documentation describes the research question and planned evaluation.",
+    "caveat": "Research work in progress. The presence of code or paper drafts does not establish published results, independent validation or clinical readiness.",
+    "status": "Research code",
+    "sourceCount": 7,
+    "stack": [
+      "statsmodels",
+      "OpenAI API",
+      "Python"
+    ],
+    "evidence": [
+      {
+        "path": "run_pipeline.py",
+        "symbols": [
+          "stage_download",
+          "stage_parse",
+          "stage_disproportionality",
+          "stage_llm",
+          "stage_validation"
+        ]
+      },
+      {
+        "path": "src/disproportionality.py",
+        "symbols": [
+          "build_contingency_tables",
+          "compute_ror",
+          "compute_prr",
+          "compute_ic",
+          "run_disproportionality_analysis"
+        ]
+      },
+      {
+        "path": "src/faers_downloader.py",
+        "symbols": [
+          "download_quarter",
+          "download_all_quarters",
+          "find_table_file",
+          "parse_faers_table",
+          "parse_quarter"
+        ]
+      },
+      {
+        "path": "src/llm_signal_detector.py",
+        "symbols": [
+          "get_openai_client",
+          "build_prompt",
+          "LLMCache",
+          "extract_single_narrative",
+          "extract_narratives_batch"
+        ]
+      },
+      {
+        "path": "src/prospective_validator.py",
+        "symbols": [
+          "scrape_dsc_index",
+          "extract_drug_ae_from_dsc_text",
+          "_llm_extract_dsc_pairs",
+          "fetch_dsc_full_text",
+          "build_ground_truth"
+        ]
+      },
+      {
+        "path": "src/visualize.py",
+        "symbols": [
+          "plot_volcano",
+          "plot_time_to_signal",
+          "plot_comparison_table",
+          "plot_quarterly_volume",
+          "plot_case_study_timeline"
+        ]
+      }
+    ],
+    "url": "https://github.com/vineetkukreti/healthcare-research-portfolio/tree/HEAD/research/19-pharmacovigilance",
+    "ownership": "Personal repository",
+    "featured": false
+  },
+  {
+    "id": "healthcare-reforms-research-20-pediatric-dosing-ai",
+    "path": "healthcare-reforms/research/20-pediatric-dosing-ai",
+    "title": "Pediatric Dosing Research",
+    "category": "Research",
+    "summary": "An experimental research workspace exploring AI-assisted pediatric dosing.",
+    "architecture": "Python source modules accompany dependency definitions, paper materials and experiment artifact directories.",
+    "caveat": "Research code only. It is not a validated prescribing tool, and no dosing recommendations are reproduced in this portfolio.",
+    "status": "Research code",
+    "sourceCount": 2,
+    "stack": [
+      "OpenAI API",
+      "Python"
+    ],
+    "evidence": [
+      {
+        "path": "src/benchmark_builder.py",
+        "symbols": [
+          "_pick_weight_and_age",
+          "_calculate_expected_dose",
+          "_neonatal_contraindication_note",
+          "BenchmarkBuilder",
+          "validate_benchmark"
+        ]
+      },
+      {
+        "path": "src/config.py",
+        "symbols": []
+      }
+    ],
+    "url": "https://github.com/vineetkukreti/healthcare-research-portfolio/tree/HEAD/research/20-pediatric-dosing-ai",
+    "ownership": "Personal repository",
+    "featured": false
+  },
+  {
+    "id": "healthcare-reforms-research-gastric-cancer-01-multiomics-subtyping",
+    "path": "healthcare-reforms/research/gastric-cancer/01-multiomics-subtyping",
+    "title": "Multi-Omics Consensus Subtyping of Gastric Cancer",
+    "category": "Research",
+    "summary": "A computational research study exploring multi-omics consensus subtyping of gastric cancer.",
+    "architecture": "The local implementation includes src/data_downloader.py, src/multiomics_preprocessor.py, src/config.py. Documentation describes the research question and planned evaluation.",
+    "caveat": "Research work in progress. The presence of code or paper drafts does not establish published results, independent validation or clinical readiness.",
+    "status": "Research code",
+    "sourceCount": 3,
+    "stack": [
+      "Python"
+    ],
+    "evidence": [
+      {
+        "path": "src/data_downloader.py",
+        "symbols": [
+          "GDCClient",
+          "cBioPortalClient",
+          "RNASeqDownloader",
+          "MethylationDownloader",
+          "MutationsDownloader"
+        ]
+      },
+      {
+        "path": "src/multiomics_preprocessor.py",
+        "symbols": [
+          "RNASeqPreprocessor",
+          "MethylationPreprocessor",
+          "MutationsPreprocessor",
+          "SCNAPreprocessor",
+          "MultiOmicsAligner"
+        ]
+      },
+      {
+        "path": "src/config.py",
+        "symbols": []
+      }
+    ],
+    "url": "https://github.com/vineetkukreti/healthcare-research-portfolio/tree/HEAD/research/gastric-cancer/01-multiomics-subtyping",
+    "ownership": "Personal repository",
+    "featured": false
+  },
+  {
+    "id": "healthcare-reforms-research-gastric-cancer-02-singlecell-tme-atlas",
+    "path": "healthcare-reforms/research/gastric-cancer/02-singlecell-tme-atlas",
+    "title": "Single-Cell Atlas of the Gastric Cancer Tumor Microenvironment",
+    "category": "Research",
+    "summary": "A computational research study exploring single-cell atlas of the gastric cancer tumor microenvironment.",
+    "architecture": "The local implementation includes src/geo_downloader.py, src/scrna_preprocessor.py, src/config.py. Documentation describes the research question and planned evaluation.",
+    "caveat": "Research work in progress. The presence of code or paper drafts does not establish published results, independent validation or clinical readiness.",
+    "status": "Research code",
+    "sourceCount": 3,
+    "stack": [
+      "Python"
+    ],
+    "evidence": [
+      {
+        "path": "src/geo_downloader.py",
+        "symbols": [
+          "_download_file",
+          "_extract_tar",
+          "_gunzip_file",
+          "GEODownloader",
+          "attach_metadata"
+        ]
+      },
+      {
+        "path": "src/scrna_preprocessor.py",
+        "symbols": [
+          "run_qc",
+          "run_scrublet",
+          "run_normalization",
+          "_normalize_scran",
+          "_normalize_log1p_cpm"
+        ]
+      },
+      {
+        "path": "src/config.py",
+        "symbols": []
+      }
+    ],
+    "url": "https://github.com/vineetkukreti/healthcare-research-portfolio/tree/HEAD/research/gastric-cancer/02-singlecell-tme-atlas",
+    "ownership": "Personal repository",
+    "featured": false
+  },
+  {
+    "id": "healthcare-reforms-research-gastric-cancer-03-spatial-transcriptomics",
+    "path": "healthcare-reforms/research/gastric-cancer/03-spatial-transcriptomics",
+    "title": "Spatial Transcriptomics in Gastric Cancer: Intratumoral Zonation and Invasion-Front Niche Architecture",
+    "category": "Research",
+    "summary": "A computational research study exploring spatial transcriptomics in gastric cancer: intratumoral zonation and invasion-front niche architecture.",
+    "architecture": "The local implementation includes src/spatial_domain_identifier.py, src/spatial_preprocessor.py, src/visium_downloader.py, src/config.py. Documentation describes the research question and planned evaluation.",
+    "caveat": "Research work in progress. The presence of code or paper drafts does not establish published results, independent validation or clinical readiness.",
+    "status": "Research code",
+    "sourceCount": 4,
+    "stack": [
+      "Python"
+    ],
+    "evidence": [
+      {
+        "path": "src/spatial_domain_identifier.py",
+        "symbols": [
+          "assign_domains_by_score",
+          "run_banksy",
+          "_fallback_spatial_leiden",
+          "annotate_banksy_clusters",
+          "refine_niz_detection"
+        ]
+      },
+      {
+        "path": "src/spatial_preprocessor.py",
+        "symbols": [
+          "run_qc",
+          "_plot_qc_violin",
+          "normalize_and_select_hvg",
+          "run_pca",
+          "run_harmony_integration"
+        ]
+      },
+      {
+        "path": "src/visium_downloader.py",
+        "symbols": [
+          "download_file_ftp",
+          "get_geo_supplementary_files",
+          "extract_tar_gz",
+          "find_space_ranger_output",
+          "load_tissue_positions"
+        ]
+      },
+      {
+        "path": "src/config.py",
+        "symbols": []
+      }
+    ],
+    "url": "https://github.com/vineetkukreti/healthcare-research-portfolio/tree/HEAD/research/gastric-cancer/03-spatial-transcriptomics",
+    "ownership": "Personal repository",
+    "featured": false
+  },
+  {
+    "id": "healthcare-reforms-research-gastric-cancer-04-perineural-invasion-program",
+    "path": "healthcare-reforms/research/gastric-cancer/04-perineural-invasion-program",
+    "title": "Transcriptomic Dissection of the Perineural Invasion Program in Gastric Cancer",
+    "category": "Research",
+    "summary": "A computational research study exploring transcriptomic dissection of the perineural invasion program in gastric cancer.",
+    "architecture": "The local implementation includes src/cohort_loader.py, src/pni_gene_signature.py, src/config.py. Documentation describes the research question and planned evaluation.",
+    "caveat": "Research work in progress. The presence of code or paper drafts does not establish published results, independent validation or clinical readiness.",
+    "status": "Research code",
+    "sourceCount": 3,
+    "stack": [
+      "Python"
+    ],
+    "evidence": [
+      {
+        "path": "src/cohort_loader.py",
+        "symbols": [
+          "CohortData",
+          "log2_transform",
+          "quantile_normalize",
+          "collapse_probes",
+          "harmonize_stage_T"
+        ]
+      },
+      {
+        "path": "src/pni_gene_signature.py",
+        "symbols": [
+          "ssgsea_score",
+          "ssgsea_matrix",
+          "ssgsea_via_gseapy",
+          "zscore_pni_score",
+          "compute_module_scores"
+        ]
+      },
+      {
+        "path": "src/config.py",
+        "symbols": []
+      }
+    ],
+    "url": "https://github.com/vineetkukreti/healthcare-research-portfolio/tree/HEAD/research/gastric-cancer/04-perineural-invasion-program",
+    "ownership": "Personal repository",
+    "featured": false
+  },
+  {
+    "id": "healthcare-reforms-research-gastric-cancer-05-immunotherapy-resistance",
+    "path": "healthcare-reforms/research/gastric-cancer/05-immunotherapy-resistance",
+    "title": "Multi-Modal Immunotherapy Resistance Landscape in Gastric Cancer",
+    "category": "Research",
+    "summary": "A computational research study exploring multi-modal immunotherapy resistance landscape in gastric cancer.",
+    "architecture": "The local implementation includes src/immune_classifier.py, src/config.py. Documentation describes the research question and planned evaluation.",
+    "caveat": "Research work in progress. The presence of code or paper drafts does not establish published results, independent validation or clinical readiness.",
+    "status": "Research code",
+    "sourceCount": 2,
+    "stack": [
+      "Python"
+    ],
+    "evidence": [
+      {
+        "path": "src/immune_classifier.py",
+        "symbols": [
+          "compute_ssgsea_score",
+          "run_ssgsea",
+          "ImmuneClassifier",
+          "plot_ssgsea_heatmap",
+          "plot_umap"
+        ]
+      },
+      {
+        "path": "src/config.py",
+        "symbols": []
+      }
+    ],
+    "url": "https://github.com/vineetkukreti/healthcare-research-portfolio/tree/HEAD/research/gastric-cancer/05-immunotherapy-resistance",
+    "ownership": "Personal repository",
+    "featured": false
+  },
+  {
+    "id": "healthcare-reforms-research-gastric-cancer-06-clonal-evolution",
+    "path": "healthcare-reforms/research/gastric-cancer/06-clonal-evolution",
+    "title": "Clonal Architecture and Evolutionary Trajectories in Gastric Cancer",
+    "category": "Research",
+    "summary": "A computational research study exploring clonal architecture and evolutionary trajectories in gastric cancer.",
+    "architecture": "The local implementation includes src/math_score.py, src/tcga_mutation_loader.py, src/config.py. Documentation describes the research question and planned evaluation.",
+    "caveat": "Research work in progress. The presence of code or paper drafts does not establish published results, independent validation or clinical readiness.",
+    "status": "Research code",
+    "sourceCount": 3,
+    "stack": [
+      "Python"
+    ],
+    "evidence": [
+      {
+        "path": "src/math_score.py",
+        "symbols": [
+          "compute_math_score",
+          "compute_math_all_samples",
+          "merge_subtype_labels",
+          "compare_math_by_subtype",
+          "compute_math_correlations"
+        ]
+      },
+      {
+        "path": "src/tcga_mutation_loader.py",
+        "symbols": [
+          "_load_gdc_token",
+          "query_gdc_files",
+          "download_gdc_file",
+          "download_tcga_stad_maf",
+          "_open_file"
+        ]
+      },
+      {
+        "path": "src/config.py",
+        "symbols": []
+      }
+    ],
+    "url": "https://github.com/vineetkukreti/healthcare-research-portfolio/tree/HEAD/research/gastric-cancer/06-clonal-evolution",
+    "ownership": "Personal repository",
+    "featured": false
+  },
+  {
+    "id": "healthcare-reforms-research-gastric-cancer-07-epigenetic-reprogramming",
+    "path": "healthcare-reforms/research/gastric-cancer/07-epigenetic-reprogramming",
+    "title": "Epigenetic Reprogramming Landscape in Gastric Cancer",
+    "category": "Research",
+    "summary": "A computational research study exploring epigenetic reprogramming landscape in gastric cancer.",
+    "architecture": "The local implementation includes src/methylation_downloader.py, src/config.py. Documentation describes the research question and planned evaluation.",
+    "caveat": "Research work in progress. The presence of code or paper drafts does not establish published results, independent validation or clinical readiness.",
+    "status": "Research code",
+    "sourceCount": 2,
+    "stack": [
+      "Python"
+    ],
+    "evidence": [
+      {
+        "path": "src/methylation_downloader.py",
+        "symbols": [
+          "load_gdc_token",
+          "query_gdc_files",
+          "build_file_manifest",
+          "download_gdc_file",
+          "compute_md5"
+        ]
+      },
+      {
+        "path": "src/config.py",
+        "symbols": [
+          "get_config_summary"
+        ]
+      }
+    ],
+    "url": "https://github.com/vineetkukreti/healthcare-research-portfolio/tree/HEAD/research/gastric-cancer/07-epigenetic-reprogramming",
+    "ownership": "Personal repository",
+    "featured": false
+  },
+  {
+    "id": "healthcare-reforms-research-gastric-cancer-08-her2-resistance-targets",
+    "path": "healthcare-reforms/research/gastric-cancer/08-her2-resistance-targets",
+    "title": "HER2-Targeted Therapy Resistance in Gastric Cancer",
+    "category": "Research",
+    "summary": "A computational research study exploring her2-targeted therapy resistance in gastric cancer.",
+    "architecture": "The local implementation includes src/config.py. Documentation describes the research question and planned evaluation.",
+    "caveat": "Research work in progress. The presence of code or paper drafts does not establish published results, independent validation or clinical readiness.",
+    "status": "Research code",
+    "sourceCount": 1,
+    "stack": [
+      "Python"
+    ],
+    "evidence": [
+      {
+        "path": "src/config.py",
+        "symbols": []
+      }
+    ],
+    "url": "https://github.com/vineetkukreti/healthcare-research-portfolio/tree/HEAD/research/gastric-cancer/08-her2-resistance-targets",
+    "ownership": "Personal repository",
+    "featured": false
+  },
+  {
+    "id": "healthcare-reforms-research-gastric-cancer-09-liquid-biopsy-ctdna",
+    "path": "healthcare-reforms/research/gastric-cancer/09-liquid-biopsy-ctdna",
+    "title": "Circulating Tumor DNA Methylation Biomarkers for Early Gastric Cancer Detection",
+    "category": "Research",
+    "summary": "A computational research study exploring circulating tumor dna methylation biomarkers for early gastric cancer detection.",
+    "architecture": "The local implementation includes src/gc_marker_discovery.py, src/config.py. Documentation describes the research question and planned evaluation.",
+    "caveat": "Research work in progress. The presence of code or paper drafts does not establish published results, independent validation or clinical readiness.",
+    "status": "Research code",
+    "sourceCount": 2,
+    "stack": [
+      "Python"
+    ],
+    "evidence": [
+      {
+        "path": "src/gc_marker_discovery.py",
+        "symbols": [
+          "load_tcga_beta",
+          "split_tumor_normal",
+          "get_matched_pairs",
+          "generate_synthetic_tcga_stad",
+          "qc_filter_probes"
+        ]
+      },
+      {
+        "path": "src/config.py",
+        "symbols": []
+      }
+    ],
+    "url": "https://github.com/vineetkukreti/healthcare-research-portfolio/tree/HEAD/research/gastric-cancer/09-liquid-biopsy-ctdna",
+    "ownership": "Personal repository",
+    "featured": false
+  },
+  {
+    "id": "healthcare-reforms-research-gastric-cancer-10-metabolic-reprogramming",
+    "path": "healthcare-reforms/research/gastric-cancer/10-metabolic-reprogramming",
+    "title": "Subtype-Specific Metabolic Reprogramming in Gastric Cancer",
+    "category": "Research",
+    "summary": "A computational research study exploring subtype-specific metabolic reprogramming in gastric cancer.",
+    "architecture": "The local implementation includes src/config.py. Documentation describes the research question and planned evaluation.",
+    "caveat": "Research work in progress. The presence of code or paper drafts does not establish published results, independent validation or clinical readiness.",
+    "status": "Research code",
+    "sourceCount": 1,
+    "stack": [
+      "Python"
+    ],
+    "evidence": [
+      {
+        "path": "src/config.py",
+        "symbols": [
+          "get_result_path",
+          "get_figure_path"
+        ]
+      }
+    ],
+    "url": "https://github.com/vineetkukreti/healthcare-research-portfolio/tree/HEAD/research/gastric-cancer/10-metabolic-reprogramming",
+    "ownership": "Personal repository",
+    "featured": false
+  },
+  {
+    "id": "healthcare-reforms-research-longevity-epigenetic-aging",
+    "path": "healthcare-reforms/research/longevity-epigenetic-aging",
+    "title": "Cell-Type-Resolved Epigenetic Age Acceleration Divergence Across Immune Compartments: A Novel Clock for Immunological Aging",
+    "category": "Research",
+    "summary": "A computational research study exploring cell-type-resolved epigenetic age acceleration divergence across immune compartments: a novel clock for immunological aging.",
+    "architecture": "The local documentation sets out the research question, proposed methodology and evaluation direction. No application source was discovered in this study directory.",
+    "caveat": "Research work in progress. The presence of code or paper drafts does not establish published results, independent validation or clinical readiness.",
+    "status": "Specification",
+    "sourceCount": 0,
+    "stack": [
+      "Markdown"
+    ],
+    "evidence": [],
+    "url": "https://github.com/vineetkukreti/healthcare-research-portfolio/tree/HEAD/research/longevity-epigenetic-aging",
+    "ownership": "Personal repository",
+    "featured": false
+  },
+  {
+    "id": "healthcare-reforms-research-multi-omics-aging-clock",
+    "path": "healthcare-reforms/research/multi-omics-aging-clock",
+    "title": "PROTEMICS: A Cross-Tissue Multi-Omics Biological Age Clock",
+    "category": "Research",
+    "summary": "A computational research study exploring protemics: a cross-tissue multi-omics biological age clock.",
+    "architecture": "The local documentation sets out the research question, proposed methodology and evaluation direction. No application source was discovered in this study directory.",
+    "caveat": "Research work in progress. The presence of code or paper drafts does not establish published results, independent validation or clinical readiness.",
+    "status": "Specification",
+    "sourceCount": 0,
+    "stack": [
+      "Markdown"
+    ],
+    "evidence": [],
+    "url": "https://github.com/vineetkukreti/healthcare-research-portfolio/tree/HEAD/research/multi-omics-aging-clock",
+    "ownership": "Personal repository",
+    "featured": false
+  },
+  {
+    "id": "healthcare-reforms-research-parkinsons-multimodal-ai",
+    "path": "healthcare-reforms/research/parkinsons-multimodal-ai",
+    "title": "Genetic Subtype-Stratified White Matter Microstructure Trajectories in Parkinson's Disease: A Longitudinal Multimodal Biomarker Study",
+    "category": "Research",
+    "summary": "A computational research study exploring genetic subtype-stratified white matter microstructure trajectories in parkinson's disease: a longitudinal multimodal biomarker study.",
+    "architecture": "The local documentation sets out the research question, proposed methodology and evaluation direction. No application source was discovered in this study directory.",
+    "caveat": "Research work in progress. The presence of code or paper drafts does not establish published results, independent validation or clinical readiness.",
+    "status": "Specification",
+    "sourceCount": 0,
+    "stack": [
+      "Markdown"
+    ],
+    "evidence": [],
+    "url": "https://github.com/vineetkukreti/healthcare-research-portfolio/tree/HEAD/research/parkinsons-multimodal-ai",
+    "ownership": "Personal repository",
+    "featured": false
+  },
+  {
+    "id": "healthcare-reforms-research-space-medicine-astronaut-omics",
+    "path": "healthcare-reforms/research/space-medicine-astronaut-omics",
+    "title": "Space Medicine Research Project",
+    "category": "Research",
+    "summary": "A computational research study exploring space medicine research project.",
+    "architecture": "The local documentation sets out the research question, proposed methodology and evaluation direction. No application source was discovered in this study directory.",
+    "caveat": "Research work in progress. The presence of code or paper drafts does not establish published results, independent validation or clinical readiness.",
+    "status": "Specification",
+    "sourceCount": 0,
+    "stack": [
+      "Markdown"
+    ],
+    "evidence": [],
+    "url": "https://github.com/vineetkukreti/healthcare-research-portfolio/tree/HEAD/research/space-medicine-astronaut-omics",
+    "ownership": "Personal repository",
+    "featured": false
+  },
+  {
+    "id": "healthcare-reforms-research-structural-variants-rare-disease",
+    "path": "healthcare-reforms/research/structural-variants-rare-disease",
+    "title": "Regulatory Structural Variant Interpretation in Rare Developmental Disorders: A Multi-Cohort Pathogenicity Scoring Framework",
+    "category": "Research",
+    "summary": "A computational research study exploring regulatory structural variant interpretation in rare developmental disorders: a multi-cohort pathogenicity scoring framework.",
+    "architecture": "The local documentation sets out the research question, proposed methodology and evaluation direction. No application source was discovered in this study directory.",
+    "caveat": "Research work in progress. The presence of code or paper drafts does not establish published results, independent validation or clinical readiness.",
+    "status": "Specification",
+    "sourceCount": 0,
+    "stack": [
+      "Markdown"
+    ],
+    "evidence": [],
+    "url": "https://github.com/vineetkukreti/healthcare-research-portfolio/tree/HEAD/research/structural-variants-rare-disease",
+    "ownership": "Personal repository",
+    "featured": false
+  },
+  {
+    "id": "healthcare-reforms-tcga-cancer-subtype-discovery",
+    "path": "healthcare-reforms/tcga-cancer-subtype-discovery",
+    "title": "TCGA Cancer Subtype Discovery",
+    "category": "Research",
+    "summary": "An exploratory expression-data pipeline for cancer subtyping and survival analysis.",
+    "architecture": "A downloader obtains cohort data. Preprocessing, clustering and visualization modules build candidate subtypes; survival analysis and pathway-enrichment steps characterize them. Additional scripts explore external cohort and projection validation.",
+    "caveat": "Exploratory research pipeline, not clinical validation or proof of a novel subtype. The audit did not rerun data acquisition, model fitting or survival analyses.",
+    "status": "Research code",
+    "sourceCount": 12,
+    "stack": [
+      "scikit-learn",
+      "Python"
+    ],
+    "evidence": [
+      {
+        "path": "run_pipeline.py",
+        "symbols": [
+          "run"
+        ]
+      },
+      {
+        "path": "pathway_enrichment.py",
+        "symbols": [
+          "load_processed_data",
+          "ora_per_cluster",
+          "gsea_preranked",
+          "plot_ora_dotplot",
+          "plot_gsea_barplot"
+        ]
+      },
+      {
+        "path": "validate_geo.py",
+        "symbols": [
+          "parse_series_matrix",
+          "download_geo_data",
+          "_is_num",
+          "extract_survival",
+          "preprocess_geo"
+        ]
+      },
+      {
+        "path": "validate_projection.py",
+        "symbols": [
+          "load_tcga_data",
+          "compute_tcga_centroids",
+          "project_subtypes",
+          "map_probes_to_genes",
+          "survival_by_predicted_subtype"
+        ]
+      },
+      {
+        "path": "src/clustering.py",
+        "symbols": [
+          "consensus_clustering",
+          "_pac",
+          "select_optimal_k",
+          "nmf_clustering",
+          "run_pca"
+        ]
+      },
+      {
+        "path": "src/downloader.py",
+        "symbols": [
+          "_gdc_get",
+          "_gdc_post",
+          "get_rnaseq_file_ids",
+          "download_rnaseq_matrix",
+          "download_clinical"
+        ]
+      }
+    ],
+    "url": "https://github.com/vineetkukreti/healthcare-research-portfolio/tree/HEAD/tcga-cancer-subtype-discovery",
+    "ownership": "Personal repository",
+    "featured": false
+  }
+]
