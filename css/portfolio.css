@@ -51,3 +51,36 @@
   .studies article a{display:inline-block}
   .section-shell{padding-block:40px}
 }
+
+.kafal-banner{
+  width:min(1100px,90%);margin:24px auto 0;padding:20px 28px;display:flex;
+  align-items:center;gap:24px;background:#10372c;color:#fff;border-radius:6px
+}
+.kafal-banner img{border-radius:50%}
+.kafal-banner div{flex:1}
+.kafal-banner strong{font:32px Georgia;letter-spacing:-1px}
+.kafal-banner p{color:#cce4d4}
+.kafal-banner a{text-decoration:underline;text-underline-offset:4px}
+.kafal-banner a:last-child{background:#e4efdc;color:#10372c;padding:10px 16px;border-radius:4px;text-decoration:none}
+.kafal-study img{width:100%;margin-top:24px;border-radius:4px}
+#currently p+p{margin-top:16px}
+.records{border-top:1px solid var(--line);align-items:start}
+.records h2+p{margin:20px 0;max-width:36ch;font-size:16px}
+.records .patent-list article>span{font:14px Arial;letter-spacing:0;color:var(--muted)}
+.records h3 a:hover{text-decoration:underline;text-underline-offset:4px}
+.records h3{line-height:1.35}
+.records ul{padding:0;margin:0;list-style:none}
+.records li{font-size:17px;padding:16px 0;border-bottom:1px solid var(--line)}
+.records li:first-child{padding-top:0}
+.all-work-bar .text-button{font-size:14px;text-decoration:underline;text-underline-offset:4px}
+#command-actions{max-height:52vh;overflow-y:auto}
+@media(max-width:1210px){.site-nav{gap:12px;font-size:13px}.site-header .command-trigger span{display:none}}
+@media(max-width:920px){.site-nav{display:none}.menu-toggle{display:block}.mobile-navigation:not([hidden]){display:flex;flex-direction:column;max-height:80vh;overflow:auto}}
+@media(max-width:760px){
+  .kafal-banner{display:grid;grid-template-columns:1fr 1fr;gap:12px;padding:16px;font-size:14px;margin-top:12px}
+  .kafal-banner img{display:none}.kafal-banner div{grid-column:span 2}
+  .kafal-banner strong{font-size:26px}.kafal-banner a:last-child{text-align:center;padding:8px 4px}
+  .kafal-study img{margin:0 0 16px}
+  .all-work-bar{flex-wrap:wrap;gap:16px}
+  .hero-links{flex-wrap:wrap}
+}

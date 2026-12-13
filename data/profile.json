@@ -70,35 +70,30 @@
     },
     {
       "degree": "B.Tech (Hons.) in Computer Science Engineering",
-      "institution": "Graphic Era University, Dehradun",
+      "institution": "Graphic Era Hill University, Dehradun",
       "date": "Aug 2020 - Jun 2024",
-      "grade": "8.5 CGPA",
+      "grade": "8.40 CGPA",
       "specialization": "Machine Learning & Artificial Intelligence"
     }
   ],
   "achievements": [
     {
-      "text": "Published 3 research papers in IEEE International Conferences on AI & Machine Learning",
-      "icon": "fas fa-file-alt"
+      "text": "I built the official website for the 22nd Asian Physics Olympiad. The 2022 online edition hosted 224 students from more than 27 countries."
     },
     {
-      "text": "Hold 3 patents in AI/ML applications developed during undergraduate research",
-      "icon": "fas fa-lightbulb"
-    },
-    {
-      "text": "Awarded PMSS Scholarship (Prime Minister's Scholarship Scheme) for academic excellence",
+      "text": "I received the Prime Minister’s Scholarship Scheme (PMSS) award.",
       "icon": "fas fa-award"
     },
     {
-      "text": "Vice President, IEEE Student Branch at Graphic Era Hill University",
+      "text": "I served as vice president of the IEEE Student Branch at Graphic Era Hill University.",
       "icon": "fas fa-users"
     },
     {
-      "text": "Co-founder & Technical Head, Shikar Club — entrepreneurship & innovation community",
+      "text": "I co-founded Shikar Club and led its technical team to support student entrepreneurship.",
       "icon": "fas fa-rocket"
     },
     {
-      "text": "Kaggle Notebooks Expert — published notebooks on water potability prediction (91% accuracy), MNIST deep learning, and NLP embeddings",
+      "text": "I earned Kaggle Notebooks Expert status with notebooks on water potability, handwritten digit recognition and language embeddings.",
       "icon": "fab fa-kaggle"
     }
   ],
@@ -875,7 +870,7 @@
     {
       "title": "Water Breeze Model",
       "number": "202211004912 A",
-      "description": "Revolutionary system that harnesses condensation to provide a sustainable source of clean drinking water from sea or air.",
+      "description": "A design for collecting drinking water through condensation from air or seawater.",
       "tags": [
         "Sustainability",
         "IoT"
@@ -1027,6 +1022,23 @@
         "multiprocessing"
       ],
       "featuredId": "forecasting"
+    }
+  ],
+  "papers": [
+    {
+      "title": "Optimizing Farm Insect Image Classification: A Transfer Learning Approach with Model Selection",
+      "doi": "10.1109/ICICT60155.2024.10544571",
+      "venue": "IEEE ICICT 2024"
+    },
+    {
+      "title": "Prediction of Turkey Forest Fire using Random Forest Regressor",
+      "doi": "10.1109/ICIDCA56705.2023.10099565",
+      "venue": "IEEE ICIDCA 2023"
+    },
+    {
+      "title": "A Stock Market Trends Analysis of Reliance using Machine Learning Techniques",
+      "doi": "10.1109/ISCON57294.2023.10112145",
+      "venue": "IEEE ISCON 2023"
     }
   ]
 }
