@@ -14,7 +14,7 @@
   window.gtag?.('event','video_play',{project:b.dataset.filmTitle});
   if(b.dataset.film!=='assets/intro.mp4'&&!/^work\/assets\/(demos|generated|showcase)\/[a-z0-9.-]+\.mp4$/.test(b.dataset.film))return;
   document.querySelector('#film-title').textContent=b.dataset.filmTitle||'Project demo';document.querySelector('#film-kind').textContent=b.dataset.filmKind||'Project demo';
-  document.querySelector('#film-note').textContent=b.dataset.filmKind==='Animated overview'?'Animated project explanation, not a live application recording.':(b.dataset.film==='assets/intro.mp4'?'Narrated with ElevenLabs':'Project video.');
+  document.querySelector('#film-note').textContent=b.dataset.filmKind==='Animated overview'?'Animated project explanation, not a live application recording.':(b.dataset.film==='assets/intro.mp4'?'Narrated with Sarvam AI':'Project video.');
   player.src=b.dataset.film;player.poster=b.dataset.poster||'';film.showModal();player.play().catch(()=>{});
  }));
  const closeFilm=()=>{player.pause();film.close()};document.querySelector('[data-close-film]').addEventListener('click',closeFilm);
