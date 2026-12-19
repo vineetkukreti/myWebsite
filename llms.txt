@@ -1,0 +1,9 @@
+# Vineet Kukreti
+
+> AI/ML engineer (Gurugram, India) building production healthcare GenAI: AI medical scribe live in 30 hospitals (85+ languages), voice dictation, clinical OCR and summarisation, RAG and Neo4j knowledge graphs, and AI agent systems. 3 IEEE papers, 3 Indian patent applications, Kaggle Notebooks Expert.
+
+- [Portfolio home](https://www.vineetkukreti.in/)
+- [All projects](https://www.vineetkukreti.in/work/)
+- [GitHub](https://github.com/vineetkukreti)
+- [LinkedIn](https://www.linkedin.com/in/vineetkukretii/)
+- [Kaggle](https://www.kaggle.com/vineetkukreti)
