@@ -42,7 +42,6 @@ page=f'''<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="
 </section>
 <section class="experience-section section-shell" id="experience"><div class="section-top"><h2>Experience</h2></div><div class="experience-list">{''.join(experience(e) for e in profile['experiences'][:3])}<details class="earlier-roles"><summary>Earlier roles, teaching & web development <span>+</span></summary>{''.join(experience(e) for e in profile['experiences'][3:])}</details></div></section>
 <section class="selected-section section-shell" id="projects"><div class="section-top"><h2>Selected work</h2><a class="inline-link" href="work/">All {len(catalog)} entries</a></div><div class="selected-grid"> {case('medicare','MediCareAI','Patients and doctors share appointment schedules and medical records.',True)}
-{case('coolkit','coolkit','Match job listings to a résumé and track applications.')}
 {case('agent-board','Agent Board','Track the tickets assigned to AI agents and see how much each model costs.')}</div>
 <div class="all-work-bar"><button class="text-button" data-film="work/assets/showcase/working-on.mp4" data-poster="work/assets/showcase/working-on.jpg" data-film-title="Project tour" data-film-kind="30 seconds">Watch the project tour</button><span>{sum(bool(p.get('video')) for p in catalog)} project videos</span><a class="button button-outline" href="work/">Project explorer</a></div></section>
 {(ROOT/'components/desktop.html').read_text()}

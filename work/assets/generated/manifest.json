@@ -1,13 +1,4 @@
 {
-  "coolkit": {
-    "title": "coolkit",
-    "label": "Animated project overview",
-    "duration": "0:12",
-    "src": "assets/generated/coolkit.mp4",
-    "poster": "assets/generated/coolkit.jpg",
-    "hasInterfacePreview": true,
-    "previewNote": "Interface preview; backend not exercised"
-  },
   "alpharustyrag": {
     "title": "AlphaRustyRAG",
     "label": "Animated project overview",
